@@ -614,24 +614,27 @@ print('extras: merged', n_em, 'added as new', len(final_extras))
 
 # ----------------------------------------------------------------------------- glitches (research/glitches.json)
 glitch_markers, glitch_unplaced = [], []
+TRK_GLITCH = False
 gp = os.path.join(HERE, 'research', 'glitches.json')
 if os.path.exists(gp):
     GJ = json.load(open(gp, encoding='utf8'))
     patch = (GJ.get('patches') or [{}])[-1]
     patch_txt = f"{patch.get('version', '')} от {patch.get('date', '')}".strip(' от')
-    ANCH = [('apollo aggregates', 'Vapid Rumpo'), ('donnie', "Donnie's Trailer")]
+    ANCH = [('apollo aggregates', 'Vapid Rumpo', None), ('donnie', "Donnie's Trailer", None), ('leonida auto world', 'Randy', 'contact')]
 
     def anchor(text):
         low = text.lower()
-        for kw, nm in ANCH:
+        for kw, nm, cat in ANCH:
             if kw in low:
                 for q in ign_markers:
-                    if nm.lower() in q['n'].lower():
+                    if nm.lower() in q['n'].lower() and (cat is None or q['c'] == cat):
                         return q
         return None
+    TRK_GLITCH = any(it.get('kind') == 'tracker' and it.get('status') == 'working' for it in GJ.get('items', []))
     GK = {'money': 'Денежный глитч', 'duplication': 'Дюп', 'out_of_bounds': 'Выход за карту', 'safe_spot': 'Безопасная точка',
-          'infinite': 'Бесконечный ресурс', 'physics': 'Физика', 'interior': 'Закрытый интерьер', 'other': 'Баг'}
-    GN = [('stash bag', 'Дюп сумки с добычей (Stash Bag)'), ('character-switch', 'Глитч Apollo Aggregates: смена персонажа'), ('van drive', 'Глитч Apollo Aggregates: уехать на фургоне'),
+          'infinite': 'Бесконечный ресурс', 'physics': 'Физика', 'interior': 'Закрытый интерьер', 'other': 'Баг',
+          'tracker': 'Обход трекера'}
+    GN = [('stash bag', 'Дюп сумки с добычей (Stash Bag)'), ('advanced tracker bypass', 'Обход красного трекера: Jason едет за Lucia'), ('character-switch', 'Глитч Apollo Aggregates: смена персонажа'), ('van drive', 'Глитч Apollo Aggregates: уехать на фургоне'),
           ('save and reload', 'Денежный глитч Apollo Aggregates: сохранение и загрузка'),
           ("donnie's payment", 'Баг: плата Донни не появляется у трейлера')]
 
@@ -694,7 +697,7 @@ def requirements(mk):
         elif trk == 'Standard':
             q.append(['tracker', 'y', 'Жёлтый трекер (стандартный)', M['trk_std']])
         elif trk == 'Advanced':
-            q.append(['tracker', 'r', 'Красный трекер (продвинутый)', M['trk_adv']])
+            q.append(['tracker', 'r', 'Красный трекер (продвинутый)', M['trk_adv'] + (' ' + M['trk_adv_glitch'] if TRK_GLITCH else '')])
         elif trk == 'Tracker':
             q.append(['tracker', 'y', 'Есть трекер (тип не указан)', M['trk_std']])
         fm = mk.get('_fldm') or {}
