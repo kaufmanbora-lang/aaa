@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-11-29",
+  "last_checked": "2026-11-30",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -45,6 +45,11 @@
     "date": "2026-11-29",
     "searches": 6,
     "result": "No update newer than 01.002.002. Stash bag duplication still unpatched (a 29 November fact-check found no Rockstar statement). New glitch added: Advanced Tracker bypass with Jason following Lucia (Vice, Izoate, gta6.house). Nothing found on the Missing Persons softlock. No new location-based secrets."
+   },
+   {
+    "date": "2026-11-30",
+    "searches": 5,
+    "result": "No update newer than 01.002.002. Stash bag duplication and the Apollo Aggregates respawn still reported working on 29 November; some players cannot reproduce the stash bag trick. New secret added to extras_manual.json: Undead Nightmare painting in a garage on the Rialto Islands (TheGamer, VGTimes, both relaying one player, so marked as a single source)."
    }
   ]
  },
@@ -95,7 +100,7 @@
    "gives": "Repeatable cash: about $8,000-11,000 per run reported (higher claims of $12,000-15,000; PC Gamer reports about $50,000 in 15 minutes).",
    "status": "working",
    "status_basis": "post_patch_reports",
-   "last_confirmed": "2026-11-27",
+   "last_confirmed": "2026-11-29",
    "version": "01.002.002",
    "patched_in": null,
    "sources": [
@@ -283,10 +288,12 @@
     "https://gamerant.com/gta-6-unlimited-money-glitch-stash-bag-duplication-grand-theft-auto-6/",
     "https://www.sportskeeda.com/esports/new-gta-6-money-duplication-glitch-can-net-600k-three-minutes",
     "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/",
-    "https://gtasix.org/en/news/gta6-stash-bag-money-glitch-duplication/"
+    "https://gtasix.org/en/news/gta6-stash-bag-money-glitch-duplication/",
+    "https://powerupgaming.co.uk/2026/11/28/gta-6-players-are-exploiting-a-stash-bag-glitch-to-make-easy-money/",
+    "https://playday.one/2026/11/29/gta-6-stash-bag-infinite-money-glitch-2/"
    ],
    "verified": true,
-   "desc_ru": "Дюп сумки с добычей: держа заполненную сумку (Stash Bag), присядьте, выбросьте её через раздел предметов в колесе оружия и подберите снова, двигая только камеру, — по сообщениям, при каждом подборе к сумме добавляется исходная стоимость сумки. Трюк не привязан к месту: метка стоит у склада Apollo Aggregates, потому что гайды советуют делать его там, где сумки легко наполнить. Пределы в гайдах расходятся — 8–12 повторов на сумку, потолок от $130 000 до $277 200 на сумку; заявленный доход — от $600 000 за три минуты до $1,5 млн за пять. Сумки затем продают скупщику. На 29.11.2026 не исправлено (версия 01.002.002), но Rockstar может закрыть его в любой момент.",
+   "desc_ru": "Дюп сумки с добычей: держа заполненную сумку (Stash Bag), присядьте, выбросьте её через раздел предметов в колесе оружия и подберите снова, двигая только камеру, — по сообщениям, при каждом подборе к сумме добавляется исходная стоимость сумки. Трюк не привязан к месту: метка стоит у склада Apollo Aggregates, потому что гайды советуют делать его там, где сумки легко наполнить. Пределы в гайдах расходятся — 8–12 повторов на сумку, потолок от $130 000 до $277 200 на сумку; заявленный доход — от $600 000 за три минуты до $1,5 млн за пять. Сумки затем продают скупщику. У части игроков трюк не выходит: пропадает подсказка подобрать сумку. На 29.11.2026 не исправлено (версия 01.002.002), но Rockstar может закрыть его в любой момент.",
    "notes": "Added 2026-11-28 from search-result summaries of four outlets; no page was opened. One site (217gs.com) describes a different mechanism and a patch date that no other source repeats - not used. Yields are unverified claims."
   },
   {

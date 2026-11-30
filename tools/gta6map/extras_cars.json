@@ -2521,8 +2521,8 @@
   "c": "veh_standout",
   "r": 3,
   "sub": "Редкая машина (по гайдам)",
-  "x": 1739,
-  "y": 760,
+  "x": 1743,
+  "y": 761,
   "t": "На вертолётной площадке на крыше прибрежного отеля в Оушен-Бич стоит вертолёт — по одному источнику тёмный Buckingham SuperVolito, запертый. Спавн не гарантирован: площадка может быть пустой.",
   "u": [
    [
@@ -2687,9 +2687,14 @@
   "f": []
  },
  {
-  "merge_any": "o-standout-vehicle-240",
+  "id": "xcr318-83131",
   "n": "Pegassi Gold Rush Tempesta",
   "c": "veh_standout",
+  "r": 3,
+  "sub": "Редкая машина (по гайдам)",
+  "x": 1609,
+  "y": 2511,
+  "t": "Золотой Pegassi Gold Rush Tempesta стоит у ресторана Cirque de Cuisine на Shore Drive на востоке Оушен-Бич либо у кондоминиумов Crimson Palms в Вашингтон-Бич (верхняя парковка, заезд по пандусу). Нужен Key Cloner.",
   "u": [
    [
     "keengamer.com",
@@ -2702,13 +2707,58 @@
    [
     "gtabase.com",
     "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+   ],
+   [
+    "games.gg",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/"
+   ],
+   [
+    "gtabay.com",
+    "https://gtabay.com/en/guides/gta-6-rare-cars-locations"
+   ],
+   [
+    "game8.co",
+    "https://game8.co/games/GTA-6/archives/639137"
+   ],
+   [
+    "sportskeeda.com",
+    "https://www.sportskeeda.com/gta/how-get-golden-lamborghini-urus-huracan-gta-6"
+   ],
+   [
+    "gameshorizon.com",
+    "https://gameshorizon.com/guides/gta-6-all-randys-wishlist-cars-locations/"
+   ],
+   [
+    "gta-xtreme.com",
+    "https://www.gta-xtreme.com/en/gta-6-pegassi-tempesta-location"
+   ],
+   [
+    "khelnow.com",
+    "https://khelnow.com/gaming/all-randys-wishlist-cars-in-gta-6-202611"
+   ],
+   [
+    "sportskeeda.com",
+    "https://www.sportskeeda.com/gta/where-find-pegassi-tempesta-gta-6-lamborghini-huracan-inspired-supercar"
    ]
+  ],
+  "f": [
+   [
+    "Привязка на карте",
+    "Crimson Palms Condominiums"
+   ],
+   [
+    "Расхождение в гайдах",
+    "встречаются и другие места появления — см. источники"
+   ]
+  ],
+  "s": [
+   "web"
   ],
   "v": 3,
   "fld": {
    "Access": "Key Cloner"
   },
-  "f": []
+  "force_new": 1
  },
  {
   "merge_any": "i1091117",
@@ -2742,8 +2792,8 @@
   "c": "veh_standout",
   "r": 3,
   "sub": "Редкая машина (по гайдам)",
-  "x": 425,
-  "y": 2482,
+  "x": 450,
+  "y": 2505,
   "t": "Mamba GT стоит у особняка в Лиф-Линкс; задание начинается со звонка Рэнди. Ключ клонировать нельзя: нужно вскрыть дом (Snap Gun) и взять ключ из чаши на столе за диваном. На машине трекер.",
   "u": [
    [
@@ -4561,70 +4611,6 @@
   "v": 3,
   "fld": {},
   "f": []
- },
- {
-  "id": "xcs15-5212d",
-  "n": "Pegassi Gold Rush Tempesta",
-  "c": "veh_standout",
-  "r": 4,
-  "sub": "Редкая машина (по гайдам)",
-  "x": 1641,
-  "y": 2513,
-  "t": "Золотой Pegassi Gold Rush Tempesta стоит под навесом наверху изогнутого пандуса паркинга высотки Crimson Palms Condominiums в Washington Beach. Нужен Key Cloner (3-я глава).",
-  "u": [
-   [
-    "games.gg",
-    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-luxury-car-locations-how-to-get-them/"
-   ],
-   [
-    "gtabay.com",
-    "https://gtabay.com/en/guides/gta-6-rare-cars-locations"
-   ],
-   [
-    "detonated.com",
-    "https://detonated.com/gta-6-best-car-locations/"
-   ],
-   [
-    "sportskeeda.com",
-    "https://www.sportskeeda.com/gta/how-get-golden-lamborghini-urus-huracan-gta-6"
-   ],
-   [
-    "game8.co",
-    "https://game8.co/games/GTA-6/archives/639137"
-   ],
-   [
-    "gameshorizon.com",
-    "https://gameshorizon.com/guides/gta-6-all-randys-wishlist-cars-locations/"
-   ],
-   [
-    "gta-xtreme.com",
-    "https://www.gta-xtreme.com/en/gta-6-pegassi-tempesta-location"
-   ],
-   [
-    "khelnow.com",
-    "https://khelnow.com/gaming/all-randys-wishlist-cars-in-gta-6-202611"
-   ],
-   [
-    "sportskeeda.com",
-    "https://www.sportskeeda.com/gta/where-find-pegassi-tempesta-gta-6-lamborghini-huracan-inspired-supercar"
-   ]
-  ],
-  "f": [
-   [
-    "Привязка на карте",
-    "Crimson Palms Base Jump"
-   ],
-   [
-    "Расхождение в гайдах",
-    "встречаются и другие места появления — см. источники"
-   ]
-  ],
-  "s": [
-   "web"
-  ],
-  "v": 3,
-  "fld": {},
-  "force_new": 1
  },
  {
   "id": "xl19",

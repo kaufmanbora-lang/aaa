@@ -168,5 +168,40 @@
     "в ритуальной комнате стоит ящик примерно с $67 200"
    ]
   ]
+ },
+ {
+  "id": "xm-rdr-painting",
+  "n": "Картина из Undead Nightmare (отсылка к Red Dead Redemption)",
+  "c": "secret",
+  "r": 3,
+  "x": 520,
+  "y": 1472,
+  "ap": 1,
+  "sub": "Пасхалка",
+  "s": [
+   "web"
+  ],
+  "v": 2,
+  "u": [
+   [
+    "thegamer.com",
+    "https://www.thegamer.com/gta-6-red-dead-redemption-undead-nightmare-easter-egg/"
+   ],
+   [
+    "vgtimes.com",
+    "https://vgtimes.com/gaming-news/176143-gta-6-fans-find-an-undead-nightmare-easter-egg-in-a-garage.html"
+   ]
+  ],
+  "t": "В гараже самого северного здания на Rialto Islands висит картина с Ayauhtéotl — богиней с нефритовой маской из Red Dead Redemption: Undead Nightmare. Ту же картину можно было встретить в GTA Online. Находку показал игрок Synth Potato; издания пересказывают его пост, поэтому здание на карте отмечено приблизительно.",
+  "f": [
+   [
+    "Привязка на карте",
+    "северная оконечность Rialto Islands, самое северное здание"
+   ],
+   [
+    "Проверка",
+    "два издания пересказывают одну находку игрока"
+   ]
+  ]
  }
 ]
