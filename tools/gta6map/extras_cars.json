@@ -514,6 +514,24 @@
   "ap": 1
  },
  {
+  "merge_any": "o-vehicle-spawn-112",
+  "n": "Benefactor Dubsta",
+  "c": "veh_standout",
+  "u": [
+   [
+    "playstationtrophies.org",
+    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ],
+   [
+    "xboxachievements.com",
+    "https://www.xboxachievements.com/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ]
+  ],
+  "v": 2,
+  "fld": {},
+  "f": []
+ },
+ {
   "merge_any": "o-vehicle-spawn-010",
   "n": "Pfister Neon",
   "c": "veh_standout",
@@ -2521,8 +2539,8 @@
   "c": "veh_standout",
   "r": 3,
   "sub": "Редкая машина (по гайдам)",
-  "x": 1743,
-  "y": 761,
+  "x": 1742,
+  "y": 841,
   "t": "На вертолётной площадке на крыше прибрежного отеля в Оушен-Бич стоит вертолёт — по одному источнику тёмный Buckingham SuperVolito, запертый. Спавн не гарантирован: площадка может быть пустой.",
   "u": [
    [

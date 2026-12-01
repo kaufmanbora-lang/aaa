@@ -203,5 +203,52 @@
     "два издания пересказывают одну находку игрока"
    ]
   ]
+ },
+ {
+  "id": "xm-tmnt",
+  "n": "Убежище «Черепашек-ниндзя» в ливневом стоке",
+  "c": "secret",
+  "r": 4,
+  "x": -1315,
+  "y": 6940,
+  "ap": 1,
+  "sub": "Пасхалка",
+  "s": [
+   "web"
+  ],
+  "v": 3,
+  "u": [
+   [
+    "vice.com",
+    "https://www.vice.com/en/article/gta-6-tmnt-easter-egg-location/"
+   ],
+   [
+    "khelnow.com",
+    "https://khelnow.com/gaming/gta-6-ninja-turtle-easter-egg-location-secret-storm-drain-more-details"
+   ],
+   [
+    "duuro.net",
+    "https://duuro.net/blog/gta-6-ninja-turtles-easter-egg"
+   ],
+   [
+    "howtogta6.com",
+    "https://howtogta6.com/news/gta-6-ninja-turtles-easter-egg-where-to-find-the-storm-drain-near-millport"
+   ]
+  ],
+  "t": "Отсылка к «Черепашкам-ниндзя»: в бетонном ливневом стоке между Millport и Lake Tallaloko, рядом с плотиной и насосной станцией, сидят четыре черепашки, рядом две коробки пиццы, светящаяся зелёная жижа и крыса — намёк на Master Splinter. Приходите ночью: гайды называют время после 19:00 или после 22:00. Зелёную слизь здесь же сканируют в WAiNK (метка Intriguing Substance).",
+  "f": [
+   [
+    "Привязка на карте",
+    "у метки Intriguing Substance и плотины к северу от Millport"
+   ],
+   [
+    "Когда",
+    "ночью (по гайдам — после 19:00 или после 22:00)"
+   ],
+   [
+    "Расхождение в гайдах",
+    "точное место описывают по-разному: севернее Millport у плотины либо в стоках к югу от Lake Tallaloko"
+   ]
+  ]
  }
 ]

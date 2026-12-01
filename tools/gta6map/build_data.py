@@ -630,7 +630,10 @@ if os.path.exists(gp):
                     if nm.lower() in q['n'].lower() and (cat is None or q['c'] == cat):
                         return q
         return None
-    TRK_GLITCH = any(it.get('kind') == 'tracker' and it.get('status') == 'working' for it in GJ.get('items', []))
+    def stale(it):      # reported working, but not confirmed again since the latest patch
+        return it.get('status') == 'working' and bool(patch.get('date')) and str(it.get('last_confirmed') or '') < str(patch['date'])
+    _trk = [it for it in GJ.get('items', []) if it.get('kind') == 'tracker' and it.get('status') == 'working']
+    TRK_GLITCH = 'stale' if _trk and all(stale(it) for it in _trk) else bool(_trk)
     GK = {'money': 'Денежный глитч', 'duplication': 'Дюп', 'out_of_bounds': 'Выход за карту', 'safe_spot': 'Безопасная точка',
           'infinite': 'Бесконечный ресурс', 'physics': 'Физика', 'interior': 'Закрытый интерьер', 'other': 'Баг',
           'tracker': 'Обход трекера'}
@@ -650,8 +653,11 @@ if os.path.exists(gp):
         if not a:
             glitch_unplaced.append({'k': 'glitch', 'n': it['name'], 't': it.get('desc_ru'), 'u': links[:2]})
             continue
+        if stale(it):
+            st = 'stale'
         facts = [['Тип', GK.get(it.get('kind'), 'Баг')],
-                 ['Статус', ('работает' if st == 'working' else 'неясно') + (f' (последний патч {patch_txt})' if patch_txt else '')]]
+                 ['Статус', {'working': 'работает', 'stale': 'работал до последнего патча, после него не перепроверен'}.get(st, 'неясно')
+                  + (f' (последний патч {patch_txt})' if patch_txt else '')]]
         if it.get('last_confirmed'):
             facts.append(['Последняя проверка', str(it['last_confirmed'])])
         ang = i * 2.1
@@ -697,7 +703,7 @@ def requirements(mk):
         elif trk == 'Standard':
             q.append(['tracker', 'y', 'Жёлтый трекер (стандартный)', M['trk_std']])
         elif trk == 'Advanced':
-            q.append(['tracker', 'r', 'Красный трекер (продвинутый)', M['trk_adv'] + (' ' + M['trk_adv_glitch'] if TRK_GLITCH else '')])
+            q.append(['tracker', 'r', 'Красный трекер (продвинутый)', M['trk_adv'] + (' ' + M['trk_adv_glitch_stale'] if TRK_GLITCH == 'stale' else ' ' + M['trk_adv_glitch'] if TRK_GLITCH else '')])
         elif trk == 'Tracker':
             q.append(['tracker', 'y', 'Есть трекер (тип не указан)', M['trk_std']])
         fm = mk.get('_fldm') or {}
@@ -803,7 +809,9 @@ def requirements(mk):
         q.append(['dice', 'b', 'Случайное событие', M['event']])
     elif c == 'glitch':
         st = mk.get('_gst')
-        q.append(['bug', 'g' if st == 'working' else 'y', 'Баг пока работает' if st == 'working' else 'Статус неясен', M['glitch']])
+        q.append(['bug', 'g' if st == 'working' else 'y',
+                  {'working': 'Баг пока работает', 'stale': 'После свежего патча не перепроверен'}.get(st, 'Статус неясен'),
+                  M['glitch_stale'] if st == 'stale' else M['glitch']])
     elif c == 'safehouse':
         q.append(['homelock', 'b', 'Открывается по сюжету', M['safehouse']])
     return q, summary

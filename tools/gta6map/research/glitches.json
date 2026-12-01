@@ -2,7 +2,7 @@
  "meta": {
   "generated": "2026-11-24",
   "game": "Grand Theft Auto VI (PS5 / Xbox Series X|S), story mode, released 2026-11-19",
-  "latest_patch": "01.002.002 (2026-11-23)",
+  "latest_patch": "01.003.000 (2026-11-30)",
   "method": "40 web searches. Everything below is compiled from search-result summaries only; no source page was opened, so wording, dates and details were not checked against the pages themselves.",
   "status_rule": "working = reported working after 01.002.002, or not mentioned in any patch notes (see status_basis for which); patched = fixed in a named update; unclear = mixed or conflicting reports, or only a headline is known.",
   "status_basis_values": {
@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-11-30",
+  "last_checked": "2026-12-01",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -50,6 +50,11 @@
     "date": "2026-11-30",
     "searches": 5,
     "result": "No update newer than 01.002.002. Stash bag duplication and the Apollo Aggregates respawn still reported working on 29 November; some players cannot reproduce the stash bag trick. New secret added to extras_manual.json: Undead Nightmare painting in a garage on the Rialto Islands (TheGamer, VGTimes, both relaying one player, so marked as a single source)."
+   },
+   {
+    "date": "2026-12-01",
+    "searches": 7,
+    "result": "New update 01.003.000 on 30 November (about 117 fixes). Patched: Chapter 3 character-switch lock ('Missing Tourists', listed here as Missing Persons), first-person camera glitch, Xbox frame-rate unlock. Still working after the patch: stash bag duplication (several outlets), Apollo Aggregates respawn (one report). No post-patch report yet for the Apollo variants, Donnie's payment and the Advanced Tracker bypass. New secret added: Ninja Turtles storm drain between Millport and Lake Tallaloko (Vice, Khel Now, Duuro Plays, howtogta6)."
    }
   ]
  },
@@ -86,6 +91,18 @@
     "https://www.techloy.com/gta-6-update-01-002-002-patch-notes/",
     "https://mp1st.com/title-updates-and-patches/gta-6-first-update-1-002-002-released-on-november-23"
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "version": "01.003.000 (1.0.3.0 on Xbox)",
+   "notes": "Second post-launch title update (Rockstar: Title Update 930.087.001), about 117 fixes, no new content. As relayed by outlets from the notes on Rockstar Support: progress blockers across all chapters and story missions that would not appear or finish; a Chapter 3 bug where finishing 'Missing Tourists' could permanently disable switching between Jason and Lucia; the Catering Truck mission appearing twice; the 'It's a Date' map marker disappearing; weather that got stuck or changed too fast; crashes and black screens; missing or out-of-sync audio; incorrect autosave warnings; GPS problems; an Xbox frame-rate bug after resuming; BuckMe interest payments being blocked; owned clothing disappearing from the wardrobe; forced or blocked character swaps and partner behaviour. Reported side effects: the first-person camera glitch and the Xbox unlocked-frame-rate trick no longer work. NOT mentioned in the notes: the Apollo Aggregates loot respawn, the stash bag duplication, the Advanced Tracker bypass, Donnie's payment. Reported size about 1.18 GB on PS5 and 2.34 GB on Xbox Series X|S.",
+   "sources": [
+    "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/",
+    "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
+    "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/",
+    "https://insider-gaming.com/gta-6-patch-notes-today-update/",
+    "https://www.forbes.com/sites/paultassi/2026/11/30/new-gta-6-patch-notes-weather-progression-framerate-money-fixes/"
+   ]
   }
  ],
  "items": [
@@ -100,8 +117,8 @@
    "gives": "Repeatable cash: about $8,000-11,000 per run reported (higher claims of $12,000-15,000; PC Gamer reports about $50,000 in 15 minutes).",
    "status": "working",
    "status_basis": "post_patch_reports",
-   "last_confirmed": "2026-11-29",
-   "version": "01.002.002",
+   "last_confirmed": "2026-11-30",
+   "version": "01.003.000",
    "patched_in": null,
    "sources": [
     "https://www.notebookcheck.net/New-GTA-6-update-leaves-infinite-money-glitch-untouched.1457986.0.html",
@@ -123,10 +140,12 @@
     "https://retrobroker.com/en-US/us/blog/gta-6-teddy-bear-van-money-glitch-guide",
     "https://www.gamespot.com/articles/gta-6-infinite-cash-money-cheat-exploit/",
     "https://gta6bugs.com/bugs/gta-6-money-glitch-apollo-aggregates-warehouse",
-    "https://duuro.net/blog/gta-6-infinite-money-glitch"
+    "https://duuro.net/blog/gta-6-infinite-money-glitch",
+    "https://stupiddope.com/2026/11/gta-vi-money-glitch-still-works-after-patch-01-003-000-stash-bag-test-on-november-30/",
+    "https://tldrdailynews.com/news/technology/gaming/gta-6-money-glitch-survives-latest-patch-allowing-players-to-duplicate-millions-efslobqh19"
    ],
    "verified": true,
-   "desc_ru": "Денежный глитч на складе Apollo Aggregates («красный амбар») к востоку от Хэмлета, севернее Ки-Ленто. Соберите кокаин и наличку в сумки, сложите их в багажник личной машины Джейсона, сделайте ручное сохранение и загрузите его — добыча на складе появится снова, а сумки останутся в машине (примерно $8–11 тыс. за заход). По сообщениям игроков, работает после патча 01.002.002 от 23.11.2026, но Rockstar может исправить его в любой момент.",
+   "desc_ru": "Денежный глитч на складе Apollo Aggregates («красный амбар») к востоку от Хэмлета, севернее Ки-Ленто. Соберите кокаин и наличку в сумки, сложите их в багажник личной машины Джейсона, сделайте ручное сохранение и загрузите его — добыча на складе появится снова, а сумки останутся в машине (примерно $8–11 тыс. за заход). Патч 01.003.000 от 30.11.2026 его не упоминает, и по сообщениям после патча глитч всё ещё работает, но Rockstar может исправить его в любой момент.",
    "notes": "Location naming differs between sources and is assumed, not proven, to be one site: 'abandoned red barn northeast of Hamlet' (Notebookcheck and news outlets), 'Apollo Aggregates warehouse east of Hamlet in South Vice-Dale County' (guides), 'Hamlet industrial area, north of Key Lento' (PC Gamer), 'Dale County' (MMOExp). One map database (gta6carte.com) files Apollo Aggregates under Peregrine Bay with its own map coordinates x -1837, y -2876. Post-patch status rests on player reports relayed by outlets, not on a Rockstar statement; Comicbook notes it is not established that those players had fully closed and relaunched the game on the new version. Respawn is inconsistent: the centre cash bag, first-room cocaine and counting-machine money may not come back, and one guide says the safe respawns only once per in-game day while the van cocaine respawns every time. Guides say money held at the end of Chapter 1 is lost, so farm from Chapter 2; Kotaku adds that story progress can cut off access to your money. Payment from Brian's Lockup arrives later via Jason's mailbox, and some players report it not arriving."
   },
   {
@@ -206,11 +225,11 @@
    "spot": null,
    "steps": "Finishing the Kelly County Missing Persons case early in Chapter 3 leaves Jason greyed out on the character wheel: no switching, he does not answer calls and Lucia gets no story mission. Avoid it by doing the case in Chapter 2 or making a manual save before starting; a player-reported workaround is calling Jason from Lucia's phone to hang out.",
    "gives": "Nothing - it is a progression lock (a hazard to warn about, not an exploit).",
-   "status": "working",
-   "status_basis": "post_patch_reports",
+   "status": "patched",
+   "status_basis": "patch_notes",
    "last_confirmed": "2026-11-23",
    "version": "01.002.002",
-   "patched_in": null,
+   "patched_in": "01.003.000",
    "sources": [
     "https://www.ibtimes.co.uk/gta-6-patch-chapter-3-softlock-red-barn-exploit-1834362",
     "https://gta6bugs.com/bugs/gta-6-chapter-3-jason-greyed-out-softlock-after-missing-persons",
@@ -219,7 +238,7 @@
    ],
    "verified": true,
    "desc_ru": "Опасный баг: если пройти дело «Missing Persons» в округе Келли в начале 3-й главы, Джейсон остаётся недоступным (серый на колесе персонажей) и сюжет не продвигается. Проходите дело во 2-й главе или сделайте перед ним ручное сохранение. Патч 01.002.002 баг не исправил; возможно, его починят позже.",
-   "notes": "Bug, not an exploit; included because it is tied to a mission location. Exact start point within Kelly County was not given in the results. Rockstar has not acknowledged it."
+   "notes": "Bug, not an exploit; included because it is tied to a mission location. Exact start point within Kelly County was not given in the results. Rockstar has not acknowledged it. 2026-12-01: update 01.003.000 lists a fix for a Chapter 3 bug where finishing 'Missing Tourists' could permanently disable switching between Jason and Lucia - taken to be this bug (guides called the mission 'Missing Persons')."
   },
   {
    "name": "Donnie's payment does not appear at the trailer",
@@ -279,8 +298,8 @@
    "gives": "Claims range from about $600,000 in under three minutes (two bags) to over $1.5 million in five minutes. Limits conflict between guides: about 8-12 repeats per bag; per-bag caps reported from about $130,000 (ComicBook) to $277,200 (Vice).",
    "status": "working",
    "status_basis": "post_patch_reports",
-   "last_confirmed": "2026-11-29",
-   "version": "01.002.002",
+   "last_confirmed": "2026-12-01",
+   "version": "01.003.000",
    "patched_in": null,
    "sources": [
     "https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/",
@@ -290,10 +309,12 @@
     "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/",
     "https://gtasix.org/en/news/gta6-stash-bag-money-glitch-duplication/",
     "https://powerupgaming.co.uk/2026/11/28/gta-6-players-are-exploiting-a-stash-bag-glitch-to-make-easy-money/",
-    "https://playday.one/2026/11/29/gta-6-stash-bag-infinite-money-glitch-2/"
+    "https://playday.one/2026/11/29/gta-6-stash-bag-infinite-money-glitch-2/",
+    "https://stupiddope.com/2026/11/gta-vi-money-glitch-still-works-after-patch-01-003-000-stash-bag-test-on-november-30/",
+    "https://nosmokesport.com/game-news/gta-stash-bag-6-money-glitch-persists/"
    ],
    "verified": true,
-   "desc_ru": "Дюп сумки с добычей: держа заполненную сумку (Stash Bag), присядьте, выбросьте её через раздел предметов в колесе оружия и подберите снова, двигая только камеру, — по сообщениям, при каждом подборе к сумме добавляется исходная стоимость сумки. Трюк не привязан к месту: метка стоит у склада Apollo Aggregates, потому что гайды советуют делать его там, где сумки легко наполнить. Пределы в гайдах расходятся — 8–12 повторов на сумку, потолок от $130 000 до $277 200 на сумку; заявленный доход — от $600 000 за три минуты до $1,5 млн за пять. Сумки затем продают скупщику. У части игроков трюк не выходит: пропадает подсказка подобрать сумку. На 29.11.2026 не исправлено (версия 01.002.002), но Rockstar может закрыть его в любой момент.",
+   "desc_ru": "Дюп сумки с добычей: держа заполненную сумку (Stash Bag), присядьте, выбросьте её через раздел предметов в колесе оружия и подберите снова, двигая только камеру, — по сообщениям, при каждом подборе к сумме добавляется исходная стоимость сумки. Трюк не привязан к месту: метка стоит у склада Apollo Aggregates, потому что гайды советуют делать его там, где сумки легко наполнить. Пределы в гайдах расходятся — 8–12 повторов на сумку, потолок от $130 000 до $277 200 на сумку; заявленный доход — от $600 000 за три минуты до $1,5 млн за пять. Сумки затем продают скупщику. У части игроков трюк не выходит: пропадает подсказка подобрать сумку. Патч 01.003.000 от 30.11.2026 его не закрыл: на 01.12.2026 трюк всё ещё работает, но Rockstar может закрыть его в любой момент.",
    "notes": "Added 2026-11-28 from search-result summaries of four outlets; no page was opened. One site (217gs.com) describes a different mechanism and a patch date that no other source repeats - not used. Yields are unverified claims."
   },
   {
@@ -403,11 +424,11 @@
    "spot": "Console setting, not a map location.",
    "steps": "Set the Xbox display to 60 Hz and start GTA 6. Without quitting, start another game from the Guide, then switch back to GTA 6.",
    "gives": "Unofficial unlocked frame rate (one list says up to 90 FPS); display-setting changes are also reported to cause double-speed movement.",
-   "status": "working",
+   "status": "patched",
    "status_basis": "post_patch_reports",
    "last_confirmed": null,
    "version": null,
-   "patched_in": null,
+   "patched_in": "01.003.000",
    "sources": [
     "https://meowdb.com/gta6/glitches",
     "https://tech.sportskeeda.com/gaming-news/gta-6-xbox-glitch-list-all-known-glitches-possible-fixes"
@@ -490,11 +511,11 @@
    "spot": "Not a map location.",
    "steps": "Reported trigger: remap the Camera button and rapidly exit the in-game phone while inside a vehicle. The camera then stays in first person on foot, driving and aiming.",
    "gives": "Forced first-person view.",
-   "status": "working",
+   "status": "patched",
    "status_basis": "not_in_patch_notes",
    "last_confirmed": null,
    "version": null,
-   "patched_in": null,
+   "patched_in": "01.003.000",
    "sources": [
     "https://meowdb.com/gta6/glitches"
    ],
