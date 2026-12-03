@@ -26,6 +26,20 @@ python3 "$HERE/fetch_shots.py" || echo "screenshot sync skipped"
 # cars found in guides are matched against the refreshed map again, so a spot the open maps have just added is not pinned twice
 if python3 "$HERE/build_data.py" --no-cars >/dev/null 2>&1 && cp "$HERE/extras_cars.json" "$TMP/cars_prev.json" && python3 "$HERE/make_cars.py" >"$TMP/cars.txt" 2>&1; then
   tail -1 "$TMP/cars.txt"
+  python3 - "$TMP/cars_prev.json" "$HERE/extras_cars.json" <<'PY'
+# REVIEW lines: research pins that appeared, vanished or moved in this run. A new pin at a generic-sounding place is usually a wrong anchor.
+import json, sys
+old, new = ({e['id']: e for e in json.load(open(p, encoding='utf8')) if e.get('id')} for p in sys.argv[1:3])
+where = lambda e: dict(e.get('f') or []).get('Привязка на карте', '')
+for i, e in new.items():
+    if i not in old:
+        print('REVIEW new car pin :', i, e['n'], '@', where(e), (e['x'], e['y']))
+    elif abs(e['x'] - old[i]['x']) > 60 or abs(e['y'] - old[i]['y']) > 60:
+        print('REVIEW moved car pin:', i, e['n'], (old[i]['x'], old[i]['y']), '->', (e['x'], e['y']), '@', where(e))
+for i, e in old.items():
+    if i not in new:
+        print('REVIEW car pin gone :', i, e['n'], '@', where(e), '(merged into a map pin, or lost its place)')
+PY
 else
   [ -f "$TMP/cars_prev.json" ] && cp "$TMP/cars_prev.json" "$HERE/extras_cars.json"
   echo "car re-match skipped (make_cars.py failed) - previous extras_cars.json kept"; tail -3 "$TMP/cars.txt" 2>/dev/null

@@ -130,22 +130,6 @@
     "https://neoncoast.org/randys-wish-list"
    ],
    [
-    "thebestmods.com",
-    "https://thebestmods.com/gta-6/best-free-cars/"
-   ],
-   [
-    "gta6heists.com",
-    "https://www.gta6heists.com/money/free-cars"
-   ],
-   [
-    "metaforge.app",
-    "https://metaforge.app/gta-6/gta-6-standout-vehicles-locations"
-   ],
-   [
-    "gtabase.com",
-    "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
-   ],
-   [
     "gtabay.com",
     "https://gtabay.com/en/guides/gta-6-rare-cars-locations"
    ],
@@ -208,14 +192,6 @@
     "https://gmtreks.com/gta6/page/01M7SGBV0JDTQWNACGXYKKXC1K"
    ],
    [
-    "playstationtrophies.org",
-    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
-   ],
-   [
-    "gameshorizon.com",
-    "https://gameshorizon.com/guides/gta-6-all-randys-wishlist-cars-locations/"
-   ],
-   [
     "gtabay.com",
     "https://gtabay.com/en/guides/gta-6-rare-cars-locations"
    ],
@@ -228,8 +204,8 @@
     "https://gta6.house/library/activities/randys-wish-list"
    ],
    [
-    "gta6route.com",
-    "https://gta6route.com/en/rare-cars/"
+    "playstationtrophies.org",
+    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
    ]
   ],
   "f": [
@@ -512,24 +488,6 @@
   "fld": {},
   "force_new": 1,
   "ap": 1
- },
- {
-  "merge_any": "o-vehicle-spawn-112",
-  "n": "Benefactor Dubsta",
-  "c": "veh_standout",
-  "u": [
-   [
-    "playstationtrophies.org",
-    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
-   ],
-   [
-    "xboxachievements.com",
-    "https://www.xboxachievements.com/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
-   ]
-  ],
-  "v": 2,
-  "fld": {},
-  "f": []
  },
  {
   "merge_any": "o-vehicle-spawn-010",
@@ -1338,7 +1296,7 @@
   "c": "veh_standout",
   "r": 4,
   "sub": "Бесплатная / наградная машина",
-  "x": -537,
+  "x": -553,
   "y": 1458,
   "t": "В миссии Company Cars (глава 4) в салоне Status Auto Imports в Bayside можно бесплатно выбрать две машины из пяти — одну Джейсону, одну Люсии. Обе остаются у вас навсегда.",
   "u": [
@@ -1618,6 +1576,24 @@
   "f": []
  },
  {
+  "merge_any": "o-standout-vehicle-112",
+  "n": "Pfister Growler (pink)",
+  "c": "veh_standout",
+  "u": [
+   [
+    "thebestmods.com",
+    "https://thebestmods.com/gta-6/best-free-cars/"
+   ],
+   [
+    "gta6heists.com",
+    "https://www.gta6heists.com/money/free-cars"
+   ]
+  ],
+  "v": 2,
+  "fld": {},
+  "f": []
+ },
+ {
   "merge_any": "i1091191",
   "n": "Pegassi Toros (Charred)",
   "c": "veh_standout",
@@ -1662,7 +1638,7 @@
   "c": "veh_standout",
   "r": 3,
   "sub": "Редкая машина (по гайдам)",
-  "x": -545,
+  "x": -561,
   "y": 1480,
   "t": "Buckingham Windsor Drop из списка желаний Рэнди. Стоит в автосалоне Status Auto Imports на западе Бэйсайда: зайдите внутрь, сразу направо и в дальний конец шоурума. Появляется не всегда — если машины нет, вернитесь позже.",
   "u": [
@@ -1718,7 +1694,7 @@
   "c": "veh_standout",
   "r": 3,
   "sub": "Редкая машина (по гайдам)",
-  "x": -539,
+  "x": -555,
   "y": 1478,
   "t": "Grotti Itali RSX из списка желаний Рэнди. Часто стоит в шоуруме Status Auto Imports на западе Бэйсайда. Спавн не гарантирован — если машины нет, зайдите позже.",
   "u": [
@@ -1785,14 +1761,9 @@
   "force_new": 1
  },
  {
-  "id": "xcr12-8ca78",
+  "merge_any": "o-vehicle-spawn-165",
   "n": "Buckingham Jubilee",
   "c": "veh_standout",
-  "r": 3,
-  "sub": "Редкая машина — один источник",
-  "x": -545,
-  "y": 1480,
-  "t": "Buckingham Jubilee из списка Рэнди. По данным одного гайда встречается в автосалоне Status Auto Imports на западе Бэйсайда. Не подтверждено другими источниками — проверяйте сканером WAiNK.",
   "u": [
    [
     "playstationtrophies.org",
@@ -1801,14 +1772,29 @@
    [
     "gameshorizon.com",
     "https://gameshorizon.com/guides/gta-6-all-randys-wishlist-cars-locations/"
+   ]
+  ],
+  "v": 2,
+  "fld": {},
+  "f": []
+ },
+ {
+  "id": "xcr13-cc505",
+  "n": "Ascot Paragon",
+  "c": "veh_standout",
+  "r": 3,
+  "sub": "Редкая машина — один источник",
+  "x": -575,
+  "y": 1465,
+  "t": "Ascot Paragon из списка Рэнди. Один гайд указывает автосалон Status Auto Imports на западе Бэйсайда как место появления. Другие гайды называют только бар Banana Hole на Shore Drive — точка не подтверждена.",
+  "u": [
+   [
+    "playstationtrophies.org",
+    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
    ],
    [
-    "pushsquare.com",
-    "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
-   ],
-   [
-    "consolepcgaming.com",
-    "https://consolepcgaming.com/gta-6-randys-wish-list-cars-locations-map/"
+    "gameshorizon.com",
+    "https://gameshorizon.com/guides/gta-6-all-randys-wishlist-cars-locations/"
    ]
   ],
   "f": [
@@ -1838,7 +1824,7 @@
   "c": "veh_standout",
   "r": 3,
   "sub": "Редкая машина — один источник",
-  "x": -547,
+  "x": -563,
   "y": 1480,
   "t": "Benefactor Dubsta из списка Рэнди. По одному гайду стоит на парковке автосалона Status Auto Imports на западе Бэйсайда. Спавн случайный, точка не подтверждена — просканируйте машины на парковке через WAiNK.",
   "u": [
@@ -1851,28 +1837,12 @@
     "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
    ],
    [
-    "lvl.su",
-    "https://lvl.su/wiki/grand-theft-auto-vi/post/gta6-randys-wish-list"
-   ],
-   [
-    "arz-wiki.com",
-    "https://arz-wiki.com/gta-6/articles/redkie-mashiny-gta-6/"
-   ],
-   [
     "gtabase.com",
     "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
    ],
    [
     "metaforge.app",
     "https://metaforge.app/gta-6/checklist/vehicles"
-   ],
-   [
-    "gtaboom.com",
-    "https://www.gtaboom.com/gta-6-starfish-island-mansion-garage-4cf3"
-   ],
-   [
-    "detonated.com",
-    "https://detonated.com/gta-6-best-car-locations/"
    ],
    [
     "metaforge.app",
@@ -2167,7 +2137,7 @@
   "force_new": 1
  },
  {
-  "merge_any": "o-standout-vehicle-112",
+  "merge_any": "o-vehicle-spawn-181",
   "n": "Pfister Growler",
   "c": "veh_standout",
   "u": [
@@ -2540,7 +2510,7 @@
   "r": 3,
   "sub": "Редкая машина (по гайдам)",
   "x": 1742,
-  "y": 841,
+  "y": 840,
   "t": "На вертолётной площадке на крыше прибрежного отеля в Оушен-Бич стоит вертолёт — по одному источнику тёмный Buckingham SuperVolito, запертый. Спавн не гарантирован: площадка может быть пустой.",
   "u": [
    [
@@ -2596,24 +2566,6 @@
    [
     "mapmaster.io",
     "https://mapmaster.io/games/grand-theft-auto-6/guides/Standout%20Vehicle"
-   ]
-  ],
-  "v": 2,
-  "fld": {},
-  "f": []
- },
- {
-  "merge_any": "o-standout-vehicle-229",
-  "n": "Pfister Pink Licorice Astron",
-  "c": "veh_standout",
-  "u": [
-   [
-    "gameta.gg",
-    "https://gameta.gg/gta6/map/standout-vehicles/"
-   ],
-   [
-    "gtabase.com",
-    "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
    ]
   ],
   "v": 2,
@@ -3212,6 +3164,42 @@
   "fld": {},
   "force_new": 1,
   "ap": 1
+ },
+ {
+  "id": "xcr48-17e6c",
+  "n": "Airgator Airboat",
+  "c": "veh_standout",
+  "r": 3,
+  "sub": "Редкая машина — один источник",
+  "x": -3712,
+  "y": -3142,
+  "t": "Аэролодка Airgator у Thorpe Adventures в северо-западном углу зоны поиска Pelican Valley (к северо-западу от Ки-Ленто). По гайду доступна во время второй вылазки Кирка за Скунсовой обезьяной: оставьте машину на отмеченном месте у дороги и пересядьте на лодку.",
+  "u": [
+   [
+    "magicgameworld.com",
+    "https://www.magicgameworld.com/gta-6-where-to-get-an-airboat-in-grassrivers-without-cheats/"
+   ]
+  ],
+  "f": [
+   [
+    "Привязка на карте",
+    "Thorpe Adventures"
+   ],
+   [
+    "Расхождение в гайдах",
+    "встречаются и другие места появления — см. источники"
+   ],
+   [
+    "Проверка",
+    "место назвал только один источник — другие гайды его пока не подтверждают"
+   ]
+  ],
+  "s": [
+   "web"
+  ],
+  "v": 1,
+  "fld": {},
+  "force_new": 1
  },
  {
   "merge_any": "o-wyman-car-006",
@@ -4296,8 +4284,34 @@
   "ic": "tank"
  },
  {
-  "merge_any": "o-vehicle-spawn-110",
+  "merge_any": "o-vehicle-spawn-155",
   "n": "Pegassi Vitello (dark, green/white/red stripe; gtabase lists the custom 'Dante's Vitello' at Dante Fresh's mansion on Starfish Island)",
+  "c": "veh_standout",
+  "u": [
+   [
+    "gtaboom.com",
+    "https://www.gtaboom.com/gta-6-starfish-island-mansion-garage-4cf3"
+   ],
+   [
+    "gtabase.com",
+    "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+   ],
+   [
+    "detonated.com",
+    "https://detonated.com/gta-6-best-car-locations/"
+   ],
+   [
+    "gta6heists.com",
+    "https://www.gta6heists.com/money/free-cars"
+   ]
+  ],
+  "v": 3,
+  "fld": {},
+  "f": []
+ },
+ {
+  "merge_any": "o-vehicle-spawn-112",
+  "n": "Benefactor Dubsta",
   "c": "veh_standout",
   "u": [
    [
@@ -4982,7 +4996,7 @@
   "n": "Дорогие машины: автосалон Status Auto Imports",
   "c": "veh_lux",
   "r": 4,
-  "x": -546,
+  "x": -562,
   "y": 1467,
   "t": "В автосалоне Status Auto Imports в Bayside (север Vice City, восточнее скупщика Тайрона) проще всего найти Buckingham Windsor Drop. Машины здесь не продают - их угоняют.",
   "u": [
@@ -5136,7 +5150,7 @@
   "f": []
  },
  {
-  "merge_any": "o-vehicle-spawn-006",
+  "merge_any": "o-vehicle-spawn-217",
   "n": "Buckingham Maverick (helicopter)",
   "c": "veh_standout",
   "u": [

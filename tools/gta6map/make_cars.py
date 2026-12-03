@@ -42,12 +42,14 @@ LABELSET = {norm(l['n']) for l in LABELS}
 GENERIC = {'parking lot', 'radio tower', 'main gate', 'car park', 'ammu nation', 'vice city', 'ocean beach', 'key lento',
            'port gellhorn', 'gas station', 'police station', 'fire station', 'the y', 'xero gas station', 'xero gas',
            'scoop shipping container', 'scoop container', 'construction site', 'peninsula', 'leonida keys', 'saint attaway islands',
-           'illegal goods store', 'grassrivers cafe deli', 'warehouse', 'containers', 'hangar', 'airstrip', 'garage', 'marina'}
+           'illegal goods store', 'grassrivers cafe deli', 'warehouse', 'containers', 'hangar', 'airstrip', 'garage', 'marina',
+           'abandoned gas station', 'abandoned house', 'abandoned building', 'trailer park', 'boat ramp', 'car wash', 'junkyard',
+           'storm drain', 'water tower', 'bus stop', 'helipad', 'lighthouse', 'motel', 'pier', 'docks', 'farm', 'barn'}
 gaz = {}
 for m in MK:
     if m['c'] in ('atm', 'atmtow', 'charger', 'bus', 'hoop', 'fishing', 'mission', 'drone', 'event', 'loot', 'card', 'streetart') \
-            or m['c'].startswith('veh_') or m['n'].startswith(('Прототип', 'Объект')):
-        continue
+            or m['c'].startswith('veh_') or m['n'].startswith(('Прототип', 'Объект')) or m['id'].startswith('o-bus-stop'):
+        continue        # a bus stop named after its street is not a place a guide means
     names = {norm(re.sub(r'\(.*?\)', '', m['n']))}
     for part in re.split(r'\s+[-–]\s+', m['n']):
         names.add(norm(part))
@@ -81,9 +83,11 @@ def at(x, y, where, ap=0):
 
 
 def A(needle, ap=0, dx=0, dy=0, where=None):
-    for m in MK:
-        if needle.lower() in m['n'].lower():
-            return {'x': m['x'] + dx, 'y': m['y'] + dy, 'where': where or m['n'], 'ap': ap}
+    # needle may be a tuple of names: the open maps rename places now and then
+    for nd in ([needle] if isinstance(needle, str) else needle):
+        for m in MK:
+            if nd.lower() in m['n'].lower():
+                return {'x': m['x'] + dx, 'y': m['y'] + dy, 'where': where or m['n'], 'ap': ap}
     raise KeyError(needle)
 
 
@@ -119,8 +123,8 @@ MAN = {
     ('s', 21): A('Serena - Gold', where='вилла на Palladia Ln, Peacock Estates'),
     ('c', 59): A('Declasse Caliente Picador', where='контейнерная площадка Breakwater Quarry'),
     ('c', 60): A('Gellhorn Raceway - Introduction', ap=1, where='огороженная площадка у северного края Gellhorn Raceway'),
-    ('c', 54): A('Status Auto Resort', where='Status Auto Imports, Bayside'),
-    ('s', 34): A('Status Auto Resort', where='автосалон Status Auto Imports'),
+    ('c', 54): A(('Status Auto Imports', 'Status Auto Resort'), where='Status Auto Imports, Bayside'),
+    ('s', 34): A(('Status Auto Imports', 'Status Auto Resort'), where='автосалон Status Auto Imports'),
     ('s', 49): A('Southwind Helipad', ap=1, where='причал у Sherwin Boatworks, Southwind'),
     ('c', 38): A('Leonida State Prison', ap=1, where='ферма к северу от Leonida State Prison'),
     ('c', 4): at(-560, 1290, 'NE 3rd St, Vice City', 1), ('s', 38): at(-560, 1290, 'NE 3rd St, Vice City', 1),
@@ -135,6 +139,8 @@ MAN = {
     ('c', 39): A('Wyatt Motors', ap=1, where='гараж у заправки Xero рядом с Wyatt Motors, Ambrosia'),
     ('r2', 0): {'merge': 'o-standout-vehicle-101', 'x': 899, 'y': 643, 'where': 'Starfish Island', 'ap': 0},
     ('r2', 4): MG('Piccia Furia'),
+    ('r2', 21): {'merge': 'o-vehicle-spawn-110', 'x': 932, 'y': 638, 'where': 'Starfish Island', 'ap': 0},      # the north-east mansion garage
+    ('r5', 28): A('Gellhorn Raceway - Introduction', ap=1, where='огороженная площадка у северного края Gellhorn Raceway'),
     ('r2', 5): {'x': 596, 'y': -502, 'where': 'круизный терминал Port Vice City', 'ap': 1, 'nomerge': 1},   # on the cruise ship, not the rooftop pad nearby
     ('c', 0): None, ('c', 51): None, ('r4', 9): None, ('r6', 3): None,      # story car / conflicting or unnamed spot: not a pin
     ('c', 23): {'merge': 'xv17', 'x': 1722, 'y': -1384, 'where': 'Dalton Island', 'ap': 0},
@@ -199,7 +205,7 @@ def existing(name, p):
     for (cn, cx, cy, ce) in created:
         idn = max(identity(name, cn), identity(cn, name))
         dist = math.hypot(cx - p['x'], cy - p['y'])
-        if (idn == 2 and dist <= 600) or (idn >= 1 and dist <= 250) or (idn >= 1 and len(tokens(cn, False)) >= 2 and 'wreck' not in cn and dist <= 3000):
+        if (idn == 2 and dist <= 600) or (idn >= 1 and dist <= 250) or (idn >= 1 and max(len(tokens(cn, False)), len(tokens(name, False))) >= 3 and 'wreck' not in cn and dist <= 3000):
             return ce
     if nomerge:
         return None
@@ -213,8 +219,9 @@ def existing(name, p):
             used[exact[0][2]['id']] = (p['x'], p['y'])
             return exact[0][2]
         return None
-    rad = 1600 if p['ap'] else 700
-    c = [q for q in c if q[1] <= rad]
+    # an ordinary "vehicle spawn" pin is one of many places the model appears, so only a close one is the same find;
+    # a named one-off exists once, so a guide's rough "near X" may sit further from its exact pin
+    c = [q for q in c if q[1] <= ((500 if p['ap'] else 250) if q[2]['id'].startswith('o-vehicle-spawn') else (1600 if p['ap'] else 700))]
     if not c:
         return None
     best = min(c, key=lambda q: (-q[0], q[1]))[2]
@@ -225,7 +232,7 @@ def existing(name, p):
     return best
 
 
-ALIAS = [('status auto', lambda: A('Status Auto Resort', where='автосалон Status Auto Imports, Bayside')),
+ALIAS = [('status auto', lambda: A(('Status Auto Imports', 'Status Auto Resort'), where='автосалон Status Auto Imports, Bayside')),
          ('sherwin boatworks', lambda: A('Southwind Helipad', ap=1, where='у Sherwin Boatworks, Southwind')),
          ('fig street', lambda: at(1731, 740, 'многоэтажная парковка на Fig Street, Ocean Beach', 1)),
          ('dalton island club', lambda: at(1700, -1400, 'парковка за Dalton Island Club', 1)),

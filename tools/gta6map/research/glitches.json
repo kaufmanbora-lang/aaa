@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-01",
+  "last_checked": "2026-12-03",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -55,6 +55,11 @@
     "date": "2026-12-01",
     "searches": 7,
     "result": "New update 01.003.000 on 30 November (about 117 fixes). Patched: Chapter 3 character-switch lock ('Missing Tourists', listed here as Missing Persons), first-person camera glitch, Xbox frame-rate unlock. Still working after the patch: stash bag duplication (several outlets), Apollo Aggregates respawn (one report). No post-patch report yet for the Apollo variants, Donnie's payment and the Advanced Tracker bypass. New secret added: Ninja Turtles storm drain between Millport and Lake Tallaloko (Vice, Khel Now, Duuro Plays, howtogta6)."
+   },
+   {
+    "date": "2026-12-03",
+    "searches": 6,
+    "result": "Covers 2 and 3 December. No update after 01.003.000 (30 November). Apollo Aggregates respawn: reports now conflict and most post-patch tests say it is gone (GTA BOOM retest, BozokMedia, Demokratis; RetroBroker and GTA6BUGS still list it) - set to unclear. Stash bag duplication confirmed working after the patch by several outlets. No post-patch report on the Advanced Tracker bypass or Donnie's payment. New unpinned glitch: first-person view via garage vehicle swap. The Manifest Canyon monument is tied to the Tallaloko ritual room code 7304 (RockstarINTEL)."
    }
   ]
  },
@@ -115,12 +120,16 @@
    "spot": "Long red building just southeast of the three pools, at the bend in the access road. Drive through the gravel yard past the barrier and excavators; the way in is the grey door beside the Apollo trailer. Loot inside: cocaine in two teddy-bear vans, on tables in a back room and in a safe, plus cash.",
    "steps": "Bring Jason's personal vehicle (not a stolen car), fill stash bags with the cocaine and cash and store them in the trunk (about four bags). Make a manual save and load it: the warehouse loot is back while the bags stay in the car. Sell the bags (guides name Brian's Lockup in southwest Key Lento, keypad code 7700) and repeat.",
    "gives": "Repeatable cash: about $8,000-11,000 per run reported (higher claims of $12,000-15,000; PC Gamer reports about $50,000 in 15 minutes).",
-   "status": "working",
-   "status_basis": "post_patch_reports",
-   "last_confirmed": "2026-11-30",
+   "status": "unclear",
+   "status_basis": "mixed_reports",
+   "last_confirmed": "2026-12-02",
    "version": "01.003.000",
    "patched_in": null,
    "sources": [
+    "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
+    "https://www.bozokmedia.com/en/gaming/2026/12/02/gta-6-patch-removes-highly-popular-infinite-money-glitch-457603/",
+    "https://demokratis.co.id/en/gta-6-warehouse-glitch-patched",
+    "https://retrobroker.com/en-US/us/blog/gta-6-stash-bag-money-glitch-guide",
     "https://www.notebookcheck.net/New-GTA-6-update-leaves-infinite-money-glitch-untouched.1457986.0.html",
     "https://comicbook.com/gaming/news/gta-6-money-infinite-glitch-bug-update/",
     "https://www.ibtimes.co.uk/gta-6-patch-chapter-3-softlock-red-barn-exploit-1834362",
@@ -145,8 +154,8 @@
     "https://tldrdailynews.com/news/technology/gaming/gta-6-money-glitch-survives-latest-patch-allowing-players-to-duplicate-millions-efslobqh19"
    ],
    "verified": true,
-   "desc_ru": "Денежный глитч на складе Apollo Aggregates («красный амбар») к востоку от Хэмлета, севернее Ки-Ленто. Соберите кокаин и наличку в сумки, сложите их в багажник личной машины Джейсона, сделайте ручное сохранение и загрузите его — добыча на складе появится снова, а сумки останутся в машине (примерно $8–11 тыс. за заход). Патч 01.003.000 от 30.11.2026 его не упоминает, и по сообщениям после патча глитч всё ещё работает, но Rockstar может исправить его в любой момент.",
-   "notes": "Location naming differs between sources and is assumed, not proven, to be one site: 'abandoned red barn northeast of Hamlet' (Notebookcheck and news outlets), 'Apollo Aggregates warehouse east of Hamlet in South Vice-Dale County' (guides), 'Hamlet industrial area, north of Key Lento' (PC Gamer), 'Dale County' (MMOExp). One map database (gta6carte.com) files Apollo Aggregates under Peregrine Bay with its own map coordinates x -1837, y -2876. Post-patch status rests on player reports relayed by outlets, not on a Rockstar statement; Comicbook notes it is not established that those players had fully closed and relaunched the game on the new version. Respawn is inconsistent: the centre cash bag, first-room cocaine and counting-machine money may not come back, and one guide says the safe respawns only once per in-game day while the van cocaine respawns every time. Guides say money held at the end of Chapter 1 is lost, so farm from Chapter 2; Kotaku adds that story progress can cut off access to your money. Payment from Brian's Lockup arrives later via Jason's mailbox, and some players report it not arriving."
+   "desc_ru": "Денежный глитч на складе Apollo Aggregates («красный амбар») к востоку от Хэмлета, севернее Ки-Ленто: добычу складывали в багажник личной машины Джейсона, сохранялись и загружались — она появлялась снова. После патча 01.003.000 от 30.11.2026 сообщения расходятся, но большинство свежих проверок говорит, что глитч закрыт: GTA BOOM при повторном тесте не смог его повторить (ни фургоны, ни быстрая перезагрузка больше не работают), о том же пишут ещё два издания. Отдельные сайты утверждают, что он ещё работает. Rockstar в списке исправлений его не называет.",
+   "notes": "Location naming differs between sources and is assumed, not proven, to be one site: 'abandoned red barn northeast of Hamlet' (Notebookcheck and news outlets), 'Apollo Aggregates warehouse east of Hamlet in South Vice-Dale County' (guides), 'Hamlet industrial area, north of Key Lento' (PC Gamer), 'Dale County' (MMOExp). One map database (gta6carte.com) files Apollo Aggregates under Peregrine Bay with its own map coordinates x -1837, y -2876. Post-patch status rests on player reports relayed by outlets, not on a Rockstar statement; Comicbook notes it is not established that those players had fully closed and relaunched the game on the new version. Respawn is inconsistent: the centre cash bag, first-room cocaine and counting-machine money may not come back, and one guide says the safe respawns only once per in-game day while the van cocaine respawns every time. Guides say money held at the end of Chapter 1 is lost, so farm from Chapter 2; Kotaku adds that story progress can cut off access to your money. Payment from Brian's Lockup arrives later via Jason's mailbox, and some players report it not arriving. 2026-12-03: after 01.003.000 GTA BOOM's hands-on retest, BozokMedia and Demokratis report the respawn gone; RetroBroker and the GTA6BUGS page still list it as working. Kept as unclear until more testers agree."
   },
   {
    "name": "Apollo Aggregates loot respawn - character-switch variant",
@@ -157,16 +166,18 @@
    "spot": "Same warehouse as the save-and-reload method (same map marker).",
    "steps": "Loot the warehouse as Lucia, switch to Jason, then switch straight back to Lucia; the cocaine is back within seconds. Jason has to be far enough away from the warehouse for the reset to work.",
    "gives": "The same loot again without reloading a save.",
-   "status": "working",
-   "status_basis": "not_in_patch_notes",
-   "last_confirmed": null,
+   "status": "unclear",
+   "status_basis": "mixed_reports",
+   "last_confirmed": "2026-12-02",
    "version": null,
    "patched_in": null,
    "sources": [
-    "https://www.vice.com/en/article/gta-6-money-glitch/"
+    "https://www.vice.com/en/article/gta-6-money-glitch/",
+    "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
+    "https://www.bozokmedia.com/en/gaming/2026/12/02/gta-6-patch-removes-highly-popular-infinite-money-glitch-457603/"
    ],
    "verified": false,
-   "desc_ru": "Вариант глитча на складе Apollo Aggregates к востоку от Хэмлета: обчистите склад за Лусию, переключитесь на Джейсона и сразу обратно — кокаин появляется снова за несколько секунд (Джейсон должен быть достаточно далеко от склада). Описан одним источником, после патча 01.002.002 отдельно не проверялся; может быть исправлен позже.",
+   "desc_ru": "Вариант глитча на складе Apollo Aggregates к востоку от Хэмлета: обчистите склад за Лусию, переключитесь на Джейсона и сразу обратно — кокаин появляется снова за несколько секунд (Джейсон должен быть достаточно далеко от склада). Описан одним источником, после патча 01.002.002 отдельно не проверялся; может быть исправлен позже. После патча 01.003.000 от 30.11.2026, по свежим проверкам, глитч на этом складе, похоже, закрыт — сообщения расходятся.",
    "notes": "Single source (Vice). No post-patch test of this specific variant was found; the patch notes do not mention the warehouse at all."
   },
   {
@@ -178,19 +189,21 @@
    "spot": "Same warehouse as the save-and-reload method (same map marker); uses the van there.",
    "steps": "In Chapter 2, get in the van and drive away from the warehouse for about 30-40 seconds, then turn around and drive back; the loot is reported to have respawned. Do not store the van at your house before selling - the product disappears.",
    "gives": "Claimed about $500,000 per hour; one guide gives about $7,200 per bag and a van with 10 storage slots.",
-   "status": "working",
-   "status_basis": "not_in_patch_notes",
-   "last_confirmed": null,
+   "status": "unclear",
+   "status_basis": "mixed_reports",
+   "last_confirmed": "2026-12-02",
    "version": null,
    "patched_in": null,
    "sources": [
     "https://gamerhour.net/guides/gta-6-infinite-money-glitch-for-any-chapter/",
     "https://www.mmoexp.com/News/grand-theft-auto-vi-gta-6-money-glitch-chapter-2-van-method.html",
     "https://www.youtube.com/watch?v=DC6o8H4PfBs",
-    "https://www.youtube.com/watch?v=UNt4uz0-9R4"
+    "https://www.youtube.com/watch?v=UNt4uz0-9R4",
+    "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
+    "https://www.bozokmedia.com/en/gaming/2026/12/02/gta-6-patch-removes-highly-popular-infinite-money-glitch-457603/"
    ],
    "verified": false,
-   "desc_ru": "Вариант глитча на складе Apollo Aggregates (глава 2): сядьте в фургон, отъедьте от склада на 30–40 секунд и вернитесь — добыча, по сообщениям, появляется снова без перезагрузки. Не ставьте фургон у дома до продажи — товар исчезнет. Способ подтверждён слабо и может быть исправлен позже.",
+   "desc_ru": "Вариант глитча на складе Apollo Aggregates (глава 2): сядьте в фургон, отъедьте от склада на 30–40 секунд и вернитесь — добыча, по сообщениям, появляется снова без перезагрузки. Не ставьте фургон у дома до продажи — товар исчезнет. Способ подтверждён слабо и может быть исправлен позже. После патча 01.003.000 от 30.11.2026, по свежим проверкам, глитч на этом складе, похоже, закрыт — сообщения расходятся.",
    "notes": "Two guide sites describe it, but MMOExp says it comes from one creator's reported results, so the sources are probably not independent; MMOExp places it in 'Dale County'. A YouTube title claims a $500,000 method still works 'after update', but only the title is known."
   },
   {
@@ -292,13 +305,13 @@
    "kind": "duplication",
    "region": "Not tied to one place; guides suggest the warehouse in South Vice-Dale County as the safest spot",
    "area": "East of Hamlet, north of Key Lento (recommended spot only)",
-   "landmark": "Apollo Aggregates red warehouse - recommended place to fill the bags; the trick itself works wherever you hold a stash bag",
+   "landmark": "Apollo Aggregates red warehouse - the place early guides recommended; the trick itself works wherever you hold a stash bag",
    "spot": "Anywhere quiet. Guides use the Apollo Aggregates warehouse because the bags can be filled there.",
    "steps": "Hold a filled stash bag, crouch, drop the bag from the items side of the weapon wheel and pick it up again without moving the character. Each pickup is reported to add the bag's original value again. One guide uses two bags at once.",
    "gives": "Claims range from about $600,000 in under three minutes (two bags) to over $1.5 million in five minutes. Limits conflict between guides: about 8-12 repeats per bag; per-bag caps reported from about $130,000 (ComicBook) to $277,200 (Vice).",
    "status": "working",
    "status_basis": "post_patch_reports",
-   "last_confirmed": "2026-12-01",
+   "last_confirmed": "2026-12-02",
    "version": "01.003.000",
    "patched_in": null,
    "sources": [
@@ -311,10 +324,13 @@
     "https://powerupgaming.co.uk/2026/11/28/gta-6-players-are-exploiting-a-stash-bag-glitch-to-make-easy-money/",
     "https://playday.one/2026/11/29/gta-6-stash-bag-infinite-money-glitch-2/",
     "https://stupiddope.com/2026/11/gta-vi-money-glitch-still-works-after-patch-01-003-000-stash-bag-test-on-november-30/",
-    "https://nosmokesport.com/game-news/gta-stash-bag-6-money-glitch-persists/"
+    "https://nosmokesport.com/game-news/gta-stash-bag-6-money-glitch-persists/",
+    "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
+    "https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html",
+    "https://www.player.one/gta-6-infinite-money-glitch-still-works-after-patch-how-duplicate-stash-bags-164683"
    ],
    "verified": true,
-   "desc_ru": "Дюп сумки с добычей: держа заполненную сумку (Stash Bag), присядьте, выбросьте её через раздел предметов в колесе оружия и подберите снова, двигая только камеру, — по сообщениям, при каждом подборе к сумме добавляется исходная стоимость сумки. Трюк не привязан к месту: метка стоит у склада Apollo Aggregates, потому что гайды советуют делать его там, где сумки легко наполнить. Пределы в гайдах расходятся — 8–12 повторов на сумку, потолок от $130 000 до $277 200 на сумку; заявленный доход — от $600 000 за три минуты до $1,5 млн за пять. Сумки затем продают скупщику. У части игроков трюк не выходит: пропадает подсказка подобрать сумку. Патч 01.003.000 от 30.11.2026 его не закрыл: на 01.12.2026 трюк всё ещё работает, но Rockstar может закрыть его в любой момент.",
+   "desc_ru": "Дюп сумки с добычей: держа заполненную сумку (Stash Bag), присядьте, выбросьте её через раздел предметов в колесе оружия и подберите снова, двигая только камеру, — по сообщениям, при каждом подборе к сумме добавляется исходная стоимость сумки. Трюк не привязан к месту: метка стоит у склада Apollo Aggregates, который советовали первые гайды. Пределы в гайдах расходятся — 8–12 повторов на сумку, потолок от $130 000 до $277 200 на сумку. Сумки затем продают скупщику. У части игроков трюк не выходит: пропадает подсказка подобрать сумку. Патч 01.003.000 от 30.11.2026 его не закрыл: несколько изданий проверили его после патча, на 02.12.2026 он работает.",
    "notes": "Added 2026-11-28 from search-result summaries of four outlets; no page was opened. One site (217gs.com) describes a different mechanism and a patch date that no other source repeats - not used. Yields are unverified claims."
   },
   {
@@ -522,6 +538,23 @@
    "verified": false,
    "desc_ru": "Глитч камеры: после переназначения кнопки камеры и быстрого выхода из телефона в машине вид от первого лица фиксируется пешком, за рулём и при прицеливании. К месту не привязан; может быть исправлен.",
    "notes": "The effect is from meowdb; the trigger steps come from a search summary of bug trackers that did not identify the exact page."
+  },
+  {
+   "name": "First-person view via garage vehicle swap (found after 01.003.000)",
+   "kind": "other",
+   "status": "working",
+   "status_basis": "post_patch_reports",
+   "last_confirmed": "2026-12-02",
+   "version": "01.003.000",
+   "patched_in": null,
+   "sources": [
+    "https://pro-gamer.gg/gta-6-new-first-person-garage-glitch-after-update-1-003/",
+    "https://gamewiredaily.net/article/2026-12-02-just-hours-after-rockstar-patched-out-a-",
+    "https://en.3dmgame.com/news/12307"
+   ],
+   "verified": true,
+   "desc_ru": "Новый способ включить вид от первого лица, найденный через сутки после патча 01.003.000 (старый способ через телефон закрыли): нужны две зарегистрированные личные машины, одна из них стоит в гараже. К месту на карте не привязан.",
+   "notes": "Added 2026-12-03 from search-result summaries. Not tied to a location, so it stays in the unpinned list."
   }
  ]
 }

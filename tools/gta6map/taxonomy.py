@@ -16,7 +16,7 @@ CATS = [
     ('valuable', 'rare', 'Часы и ценности', 'gem', 1, 4),
     ('safe', 'rare', 'Сейфы', 'safe', 1, 3),
     ('secret', 'rare', 'Секреты и пасхалки', 'eye', 1, 4),
-    ('glitch', 'rare', 'Баги и глитчи (рабочие)', 'bug', 1, 4),
+    ('glitch', 'rare', 'Баги и глитчи', 'bug', 1, 4),
     ('event', 'rare', 'Случайные события', 'dice', 1, 2),
     ('scoop', 'rare', 'Контейнеры SCOOP', 'container', 1, 3),
     ('loot', 'rare', 'Жёлтые ящики с лутом', 'chest', 0, 2),
@@ -129,7 +129,7 @@ IGN_CAT = {
 # Open GTA 6 Map "type" -> category (None = skip)
 OM_CAT = {
     'Standout vehicle': 'veh_standout', 'Vehicle spawn': 'veh_standout', 'Vehicle request': 'veh_randy',
-    'Wyman Car': 'veh_randy', 'Kitty Litter Lab': 'gang', 'Waink Noflusher': 'waink_c', 'Cocaine Flamingo': 'package',
+    'Wyman Car': 'veh_randy', 'Kitty Litter Lab': 'gang', 'Waink Noflusher': 'waink_c', 'Cocaine Flamingo': 'package', 'Underwater discovery': 'secret',
     'Unique Weapon': 'weapon', 'Weapon pickup': 'wpickup', 'Safe': 'safe', 'Luxury Watch': 'valuable',
     'Easter Egg': 'secret', 'Random event': 'event', 'Yellow Loot Box': 'loot', 'Scoop Container': 'scoop',
     'Hidden package': 'package', 'Meteorite': 'meteorite', 'Treasure': 'treasure', 'Message in a bottle': 'treasure',
@@ -178,7 +178,7 @@ OM_SUB = {
     'Gang compound': 'База банды', 'Car Meet': 'Автовстреча', 'Mini golf': 'Мини-гольф', 'Golf': 'Гольф', 'Cinema': 'Кинотеатр',
     "Smash 'n' Grab": "Smash 'n' Grab",
     'Wyman Car': 'Остов машины для Уаймана', 'Kitty Litter Lab': 'Лаборатория Kitty Litter', 'Waink Noflusher': 'Тег No Flusher',
-    'Cocaine Flamingo': 'Фламинго с кокаином',
+    'Cocaine Flamingo': 'Фламинго с кокаином', 'Underwater discovery': 'Подводная находка',
 }
 LABEL = {
     'Access': 'Двери', 'Security': 'Охрана', 'Tracker': 'Трекер', 'Sell Value': 'Цена продажи',

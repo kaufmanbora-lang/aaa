@@ -577,11 +577,17 @@ for e in extras:
         # the same named item pinned by the community map: keep that (exact) pin and attach the guide info to it
         fam = ('weapon',) if e['c'] == 'weapon' else VEHS
         cands = [q for q in _by_name.get(norm(re.sub(r'\(.*?\)', '', e['n'])), []) if q['c'] in fam]
-        cands = [q for q in cands if math.hypot(q['x'] - e['x'], q['y'] - e['y']) <= (2500 if e.get('ap') else 400)]
+        # an ordinary "vehicle spawn" pin is one of many places a model appears: only a close one is the same find
+        cands = [q for q in cands if math.hypot(q['x'] - e['x'], q['y'] - e['y']) <=
+                 ((500 if e.get('ap') else 250) if q['id'].startswith('o-vehicle-spawn') else (2500 if e.get('ap') else 400))]
         if cands:
             tgt = min(cands, key=lambda q: math.hypot(q['x'] - e['x'], q['y'] - e['y']))
     if tgt is not None:
         n_em += 1
+        for k, val in (e.get('set') or {}).items():      # extras_manual.json: newer facts replace the old name / text
+            tgt[k] = val
+            if k == 't':
+                tgt.pop('_en', None)
         if e.get('t') and (tgt['c'] in ('weapon', 'valuable') or not tgt.get('t') or tgt.get('_en')):
             tgt['t'] = e['t']; tgt.pop('_en', None)
         for u in e.get('u', []):
@@ -604,7 +610,7 @@ for e in extras:
         continue
     if 'x' not in e:
         continue
-    ne = {k: v for k, v in e.items() if k not in ('aka', 'force_new', 'merge', 'merge_any', 'fld', 'nomerge') and v not in (None, [], '')}
+    ne = {k: v for k, v in e.items() if k not in ('aka', 'force_new', 'merge', 'merge_any', 'fld', 'nomerge', 'set') and v not in (None, [], '')}
     if e.get('fld'):
         ne['_fld'] = dict(e['fld'])
         for k, val in e['fld'].items():

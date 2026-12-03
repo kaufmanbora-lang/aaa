@@ -46,6 +46,21 @@
  },
  {
   "k": "vehicle",
+  "n": "Benefactor Dubsta",
+  "t": "Benefactor Dubsta по одному гайду стоит на многоуровневой парковке к северо-северо-западу от Y Hotel в Washington Beach. Другие источники говорят о случайном спавне у домов Capri — точка не подтверждена.",
+  "u": [
+   [
+    "playstationtrophies.org",
+    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ],
+   [
+    "xboxachievements.com",
+    "https://www.xboxachievements.com/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ]
+  ]
+ },
+ {
+  "k": "vehicle",
   "n": "'64 Mamba GT — wreck (collapsed bridge)",
   "t": "Четвёртый остов Mamba GT '64 лежит на дне обломков рухнувшего деревянного моста рядом с Bonanza, южнее островов Saint Attaway. Часть гайдов относит мост к Moreau — сверяйтесь с картой.",
   "u": [
@@ -108,6 +123,21 @@
    [
     "games.gg",
     "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-container-cars-locations-how-to-open-them/"
+   ]
+  ]
+ },
+ {
+  "k": "vehicle",
+  "n": "Benefactor Dubsta",
+  "t": "Benefactor Dubsta из списка Рэнди. По данным русскоязычного гайда его можно найти у мастерской N-X 94 Vice Car Repair рядом с аэропортом Вайс-Сити. Точка не подтверждена другими источниками.",
+  "u": [
+   [
+    "lvl.su",
+    "https://lvl.su/wiki/grand-theft-auto-vi/post/gta6-randys-wish-list"
+   ],
+   [
+    "arz-wiki.com",
+    "https://arz-wiki.com/gta-6/articles/redkie-mashiny-gta-6/"
    ]
   ]
  },
@@ -183,6 +213,21 @@
    [
     "egamersworld.com",
     "https://egamersworld.com/blog/gta-6-standout-vehicles-all-rare-car-types-and-whe-dha39M0YT8"
+   ]
+  ]
+ },
+ {
+  "k": "vehicle",
+  "n": "Pfister Growler (Vanessa's Growler)",
+  "t": "Розовый Pfister Growler Ванессы заперт в гараже за Auntie's Place в Ла-Перле (gtabase относит гараж к Рокриджу). Код 92665 даёт взлом ноутбука Ванессы в квартире в Бэйсайде в 3-й главе; после переезда в 4-й главе шанс теряется. Гараж становится вашим, машина регистрируется бесплатно.",
+  "u": [
+   [
+    "metaforge.app",
+    "https://metaforge.app/gta-6/gta-6-standout-vehicles-locations"
+   ],
+   [
+    "gtabase.com",
+    "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
    ]
   ]
  },
@@ -322,6 +367,21 @@
  },
  {
   "k": "vehicle",
+  "n": "Buckingham Jubilee",
+  "t": "Buckingham Jubilee припаркован перед домом в жилом комплексе на северо-западе Белвилла (другой гайд пишет о доме на юге города). Машина из списка Рэнди; фиксированный спавн подтверждают не все источники.",
+  "u": [
+   [
+    "gameshorizon.com",
+    "https://gameshorizon.com/guides/gta-6-all-randys-wishlist-cars-locations/"
+   ],
+   [
+    "playstationtrophies.org",
+    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ]
+  ]
+ },
+ {
+  "k": "vehicle",
   "n": "Shitzu Squalo",
   "t": "Катер Shitzu Squalo, по сообщениям игроков, пришвартован рядом с отелем Y в Вашингтон-Бич. Возможно, это тот же розово-голубой Squalo из Ultimate Edition с пристани Washington Beach Marina.",
   "u": [
@@ -337,23 +397,27 @@
  },
  {
   "k": "vehicle",
+  "n": "Pfister Pink Licorice Astron",
+  "t": "Pfister Pink Licorice Astron стоит в гараже жилого дома в Белвилле. Standout класса Girlypop; улица в источниках не указана.",
+  "u": [
+   [
+    "gameta.gg",
+    "https://gameta.gg/gta6/map/standout-vehicles/"
+   ],
+   [
+    "gtabase.com",
+    "https://www.gtabase.com/gta-6/map/?feature=standout-vehicle"
+   ]
+  ]
+ },
+ {
+  "k": "vehicle",
   "n": "Emperor Sultan",
   "t": "Спортивный седан Emperor Sultan иногда появляется на парковке у тюнинг-мастерской Coastal Auto Care в Ки-Ленто. Спавн не гарантирован — возможно, придётся заехать несколько раз.",
   "u": [
    [
     "sportskeeda.com",
     "https://www.sportskeeda.com/gta/how-get-emperor-sultan-car-gta-6-sports-sedan-location"
-   ]
-  ]
- },
- {
-  "k": "vehicle",
-  "n": "Airgator Airboat (Thorpe Adventures)",
-  "t": "Аэролодка Airgator у Thorpe Adventures в северо-западном углу зоны поиска Pelican Valley (к северо-западу от Ки-Ленто). По гайду доступна во время второй вылазки Кирка за Скунсовой обезьяной: оставьте машину на отмеченном месте у дороги и пересядьте на лодку.",
-  "u": [
-   [
-    "magicgameworld.com",
-    "https://www.magicgameworld.com/gta-6-where-to-get-an-airboat-in-grassrivers-without-cheats/"
    ]
   ]
  },
