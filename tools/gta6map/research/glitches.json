@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-03",
+  "last_checked": "2026-12-04",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -60,6 +60,11 @@
     "date": "2026-12-03",
     "searches": 6,
     "result": "Covers 2 and 3 December. No update after 01.003.000 (30 November). Apollo Aggregates respawn: reports now conflict and most post-patch tests say it is gone (GTA BOOM retest, BozokMedia, Demokratis; RetroBroker and GTA6BUGS still list it) - set to unclear. Stash bag duplication confirmed working after the patch by several outlets. No post-patch report on the Advanced Tracker bypass or Donnie's payment. New unpinned glitch: first-person view via garage vehicle swap. The Manifest Canyon monument is tied to the Tallaloko ritual room code 7304 (RockstarINTEL)."
+   },
+   {
+    "date": "2026-12-04",
+    "searches": 6,
+    "result": "No update after 01.003.000. Apollo Aggregates loot respawn (all three variants) marked patched: several independent outlets now report it gone after 01.003.000, and the pages that still list it predate the patch. Stash bag duplication still working per hands-on tests from 1 December. Still no post-patch report on the Advanced Tracker bypass or Donnie's payment. Secrets in the news (Old Goliath tree carving, Cool Dog) were already on the map."
    }
   ]
  },
@@ -100,13 +105,15 @@
   {
    "date": "2026-11-30",
    "version": "01.003.000 (1.0.3.0 on Xbox)",
-   "notes": "Second post-launch title update (Rockstar: Title Update 930.087.001), about 117 fixes, no new content. As relayed by outlets from the notes on Rockstar Support: progress blockers across all chapters and story missions that would not appear or finish; a Chapter 3 bug where finishing 'Missing Tourists' could permanently disable switching between Jason and Lucia; the Catering Truck mission appearing twice; the 'It's a Date' map marker disappearing; weather that got stuck or changed too fast; crashes and black screens; missing or out-of-sync audio; incorrect autosave warnings; GPS problems; an Xbox frame-rate bug after resuming; BuckMe interest payments being blocked; owned clothing disappearing from the wardrobe; forced or blocked character swaps and partner behaviour. Reported side effects: the first-person camera glitch and the Xbox unlocked-frame-rate trick no longer work. NOT mentioned in the notes: the Apollo Aggregates loot respawn, the stash bag duplication, the Advanced Tracker bypass, Donnie's payment. Reported size about 1.18 GB on PS5 and 2.34 GB on Xbox Series X|S.",
+   "notes": "Second post-launch title update (Rockstar: Title Update 930.087.001), about 117 fixes, no new content. As relayed by outlets from the notes on Rockstar Support: progress blockers across all chapters and story missions that would not appear or finish; a Chapter 3 bug where finishing 'Missing Tourists' could permanently disable switching between Jason and Lucia; the Catering Truck mission appearing twice; the 'It's a Date' map marker disappearing; weather that got stuck or changed too fast; crashes and black screens; missing or out-of-sync audio; incorrect autosave warnings; GPS problems; an Xbox frame-rate bug after resuming; BuckMe interest payments being blocked; owned clothing disappearing from the wardrobe; forced or blocked character swaps and partner behaviour. Reported side effects: the first-person camera glitch and the Xbox unlocked-frame-rate trick no longer work. NOT mentioned in the notes: the Apollo Aggregates loot respawn, the stash bag duplication, the Advanced Tracker bypass, Donnie's payment. Reported size about 1.18 GB on PS5 and 2.34 GB on Xbox Series X|S. Undocumented changes reported by several outlets afterwards: the Apollo Aggregates warehouse loot respawn no longer works; the Threaten cooldown in store robberies was removed; Photo Studio zooms closer.",
    "sources": [
     "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/",
     "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here",
     "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/",
     "https://insider-gaming.com/gta-6-patch-notes-today-update/",
-    "https://www.forbes.com/sites/paultassi/2026/11/30/new-gta-6-patch-notes-weather-progression-framerate-money-fixes/"
+    "https://www.forbes.com/sites/paultassi/2026/11/30/new-gta-6-patch-notes-weather-progression-framerate-money-fixes/",
+    "https://gamerant.com/gta-6-update-1-003-patch-notes/",
+    "https://tech.yahoo.com/gaming/articles/gta-6-patch-removes-popular-163359759.html"
    ]
   }
  ],
@@ -120,11 +127,11 @@
    "spot": "Long red building just southeast of the three pools, at the bend in the access road. Drive through the gravel yard past the barrier and excavators; the way in is the grey door beside the Apollo trailer. Loot inside: cocaine in two teddy-bear vans, on tables in a back room and in a safe, plus cash.",
    "steps": "Bring Jason's personal vehicle (not a stolen car), fill stash bags with the cocaine and cash and store them in the trunk (about four bags). Make a manual save and load it: the warehouse loot is back while the bags stay in the car. Sell the bags (guides name Brian's Lockup in southwest Key Lento, keypad code 7700) and repeat.",
    "gives": "Repeatable cash: about $8,000-11,000 per run reported (higher claims of $12,000-15,000; PC Gamer reports about $50,000 in 15 minutes).",
-   "status": "unclear",
-   "status_basis": "mixed_reports",
+   "status": "patched",
+   "status_basis": "post_patch_reports",
    "last_confirmed": "2026-12-02",
    "version": "01.003.000",
-   "patched_in": null,
+   "patched_in": "01.003.000",
    "sources": [
     "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
     "https://www.bozokmedia.com/en/gaming/2026/12/02/gta-6-patch-removes-highly-popular-infinite-money-glitch-457603/",
@@ -151,11 +158,14 @@
     "https://gta6bugs.com/bugs/gta-6-money-glitch-apollo-aggregates-warehouse",
     "https://duuro.net/blog/gta-6-infinite-money-glitch",
     "https://stupiddope.com/2026/11/gta-vi-money-glitch-still-works-after-patch-01-003-000-stash-bag-test-on-november-30/",
-    "https://tldrdailynews.com/news/technology/gaming/gta-6-money-glitch-survives-latest-patch-allowing-players-to-duplicate-millions-efslobqh19"
+    "https://tldrdailynews.com/news/technology/gaming/gta-6-money-glitch-survives-latest-patch-allowing-players-to-duplicate-millions-efslobqh19",
+    "https://tech.yahoo.com/gaming/articles/gta-6-patch-removes-popular-163359759.html",
+    "https://www.mmopixel.com/news/gta-6-1-003-all-the-secret-changes-rockstar-did-not-tell-you-about",
+    "https://gamerant.com/gta-6-update-1-003-patch-notes/"
    ],
    "verified": true,
    "desc_ru": "Денежный глитч на складе Apollo Aggregates («красный амбар») к востоку от Хэмлета, севернее Ки-Ленто: добычу складывали в багажник личной машины Джейсона, сохранялись и загружались — она появлялась снова. После патча 01.003.000 от 30.11.2026 сообщения расходятся, но большинство свежих проверок говорит, что глитч закрыт: GTA BOOM при повторном тесте не смог его повторить (ни фургоны, ни быстрая перезагрузка больше не работают), о том же пишут ещё два издания. Отдельные сайты утверждают, что он ещё работает. Rockstar в списке исправлений его не называет.",
-   "notes": "Location naming differs between sources and is assumed, not proven, to be one site: 'abandoned red barn northeast of Hamlet' (Notebookcheck and news outlets), 'Apollo Aggregates warehouse east of Hamlet in South Vice-Dale County' (guides), 'Hamlet industrial area, north of Key Lento' (PC Gamer), 'Dale County' (MMOExp). One map database (gta6carte.com) files Apollo Aggregates under Peregrine Bay with its own map coordinates x -1837, y -2876. Post-patch status rests on player reports relayed by outlets, not on a Rockstar statement; Comicbook notes it is not established that those players had fully closed and relaunched the game on the new version. Respawn is inconsistent: the centre cash bag, first-room cocaine and counting-machine money may not come back, and one guide says the safe respawns only once per in-game day while the van cocaine respawns every time. Guides say money held at the end of Chapter 1 is lost, so farm from Chapter 2; Kotaku adds that story progress can cut off access to your money. Payment from Brian's Lockup arrives later via Jason's mailbox, and some players report it not arriving. 2026-12-03: after 01.003.000 GTA BOOM's hands-on retest, BozokMedia and Demokratis report the respawn gone; RetroBroker and the GTA6BUGS page still list it as working. Kept as unclear until more testers agree."
+   "notes": "Location naming differs between sources and is assumed, not proven, to be one site: 'abandoned red barn northeast of Hamlet' (Notebookcheck and news outlets), 'Apollo Aggregates warehouse east of Hamlet in South Vice-Dale County' (guides), 'Hamlet industrial area, north of Key Lento' (PC Gamer), 'Dale County' (MMOExp). One map database (gta6carte.com) files Apollo Aggregates under Peregrine Bay with its own map coordinates x -1837, y -2876. Post-patch status rests on player reports relayed by outlets, not on a Rockstar statement; Comicbook notes it is not established that those players had fully closed and relaunched the game on the new version. Respawn is inconsistent: the centre cash bag, first-room cocaine and counting-machine money may not come back, and one guide says the safe respawns only once per in-game day while the van cocaine respawns every time. Guides say money held at the end of Chapter 1 is lost, so farm from Chapter 2; Kotaku adds that story progress can cut off access to your money. Payment from Brian's Lockup arrives later via Jason's mailbox, and some players report it not arriving. 2026-12-03: after 01.003.000 GTA BOOM's hands-on retest, BozokMedia and Demokratis report the respawn gone; RetroBroker and the GTA6BUGS page still list it as working. Kept as unclear until more testers agree. 2026-12-04: marked patched. Rockstar's notes for 01.003.000 do not list it, but GTA BOOM's hands-on retest, Yahoo Tech / Mashable (several Reddit reports), MMOPIXEL, BozokMedia and Demokratis all report the warehouse loop gone after that update; the pages that still call it working predate the patch."
   },
   {
    "name": "Apollo Aggregates loot respawn - character-switch variant",
@@ -166,19 +176,22 @@
    "spot": "Same warehouse as the save-and-reload method (same map marker).",
    "steps": "Loot the warehouse as Lucia, switch to Jason, then switch straight back to Lucia; the cocaine is back within seconds. Jason has to be far enough away from the warehouse for the reset to work.",
    "gives": "The same loot again without reloading a save.",
-   "status": "unclear",
-   "status_basis": "mixed_reports",
+   "status": "patched",
+   "status_basis": "post_patch_reports",
    "last_confirmed": "2026-12-02",
    "version": null,
-   "patched_in": null,
+   "patched_in": "01.003.000",
    "sources": [
     "https://www.vice.com/en/article/gta-6-money-glitch/",
     "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
-    "https://www.bozokmedia.com/en/gaming/2026/12/02/gta-6-patch-removes-highly-popular-infinite-money-glitch-457603/"
+    "https://www.bozokmedia.com/en/gaming/2026/12/02/gta-6-patch-removes-highly-popular-infinite-money-glitch-457603/",
+    "https://tech.yahoo.com/gaming/articles/gta-6-patch-removes-popular-163359759.html",
+    "https://www.mmopixel.com/news/gta-6-1-003-all-the-secret-changes-rockstar-did-not-tell-you-about",
+    "https://gamerant.com/gta-6-update-1-003-patch-notes/"
    ],
    "verified": false,
    "desc_ru": "Вариант глитча на складе Apollo Aggregates к востоку от Хэмлета: обчистите склад за Лусию, переключитесь на Джейсона и сразу обратно — кокаин появляется снова за несколько секунд (Джейсон должен быть достаточно далеко от склада). Описан одним источником, после патча 01.002.002 отдельно не проверялся; может быть исправлен позже. После патча 01.003.000 от 30.11.2026, по свежим проверкам, глитч на этом складе, похоже, закрыт — сообщения расходятся.",
-   "notes": "Single source (Vice). No post-patch test of this specific variant was found; the patch notes do not mention the warehouse at all."
+   "notes": "Single source (Vice). No post-patch test of this specific variant was found; the patch notes do not mention the warehouse at all. 2026-12-04: marked patched. Rockstar's notes for 01.003.000 do not list it, but GTA BOOM's hands-on retest, Yahoo Tech / Mashable (several Reddit reports), MMOPIXEL, BozokMedia and Demokratis all report the warehouse loop gone after that update; the pages that still call it working predate the patch."
   },
   {
    "name": "Apollo Aggregates loot respawn - van drive-away variant (Chapter 2)",
@@ -189,22 +202,25 @@
    "spot": "Same warehouse as the save-and-reload method (same map marker); uses the van there.",
    "steps": "In Chapter 2, get in the van and drive away from the warehouse for about 30-40 seconds, then turn around and drive back; the loot is reported to have respawned. Do not store the van at your house before selling - the product disappears.",
    "gives": "Claimed about $500,000 per hour; one guide gives about $7,200 per bag and a van with 10 storage slots.",
-   "status": "unclear",
-   "status_basis": "mixed_reports",
+   "status": "patched",
+   "status_basis": "post_patch_reports",
    "last_confirmed": "2026-12-02",
    "version": null,
-   "patched_in": null,
+   "patched_in": "01.003.000",
    "sources": [
     "https://gamerhour.net/guides/gta-6-infinite-money-glitch-for-any-chapter/",
     "https://www.mmoexp.com/News/grand-theft-auto-vi-gta-6-money-glitch-chapter-2-van-method.html",
     "https://www.youtube.com/watch?v=DC6o8H4PfBs",
     "https://www.youtube.com/watch?v=UNt4uz0-9R4",
     "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
-    "https://www.bozokmedia.com/en/gaming/2026/12/02/gta-6-patch-removes-highly-popular-infinite-money-glitch-457603/"
+    "https://www.bozokmedia.com/en/gaming/2026/12/02/gta-6-patch-removes-highly-popular-infinite-money-glitch-457603/",
+    "https://tech.yahoo.com/gaming/articles/gta-6-patch-removes-popular-163359759.html",
+    "https://www.mmopixel.com/news/gta-6-1-003-all-the-secret-changes-rockstar-did-not-tell-you-about",
+    "https://gamerant.com/gta-6-update-1-003-patch-notes/"
    ],
    "verified": false,
    "desc_ru": "Вариант глитча на складе Apollo Aggregates (глава 2): сядьте в фургон, отъедьте от склада на 30–40 секунд и вернитесь — добыча, по сообщениям, появляется снова без перезагрузки. Не ставьте фургон у дома до продажи — товар исчезнет. Способ подтверждён слабо и может быть исправлен позже. После патча 01.003.000 от 30.11.2026, по свежим проверкам, глитч на этом складе, похоже, закрыт — сообщения расходятся.",
-   "notes": "Two guide sites describe it, but MMOExp says it comes from one creator's reported results, so the sources are probably not independent; MMOExp places it in 'Dale County'. A YouTube title claims a $500,000 method still works 'after update', but only the title is known."
+   "notes": "Two guide sites describe it, but MMOExp says it comes from one creator's reported results, so the sources are probably not independent; MMOExp places it in 'Dale County'. A YouTube title claims a $500,000 method still works 'after update', but only the title is known. 2026-12-04: marked patched. Rockstar's notes for 01.003.000 do not list it, but GTA BOOM's hands-on retest, Yahoo Tech / Mashable (several Reddit reports), MMOPIXEL, BozokMedia and Demokratis all report the warehouse loop gone after that update; the pages that still call it working predate the patch."
   },
   {
    "name": "Store robbery reset (rob the same stores again without cooldown)",
@@ -327,10 +343,11 @@
     "https://nosmokesport.com/game-news/gta-stash-bag-6-money-glitch-persists/",
     "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
     "https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html",
-    "https://www.player.one/gta-6-infinite-money-glitch-still-works-after-patch-how-duplicate-stash-bags-164683"
+    "https://www.player.one/gta-6-infinite-money-glitch-still-works-after-patch-how-duplicate-stash-bags-164683",
+    "https://en.gamegpu.com/news/igry/noyabrskij-patch-dlya-gta-6-ustranil-sotni-oshibok-no-ostavil-rabochim-bag-s-dublirovaniem-tsennosti-dobychi"
    ],
    "verified": true,
-   "desc_ru": "Дюп сумки с добычей: держа заполненную сумку (Stash Bag), присядьте, выбросьте её через раздел предметов в колесе оружия и подберите снова, двигая только камеру, — по сообщениям, при каждом подборе к сумме добавляется исходная стоимость сумки. Трюк не привязан к месту: метка стоит у склада Apollo Aggregates, который советовали первые гайды. Пределы в гайдах расходятся — 8–12 повторов на сумку, потолок от $130 000 до $277 200 на сумку. Сумки затем продают скупщику. У части игроков трюк не выходит: пропадает подсказка подобрать сумку. Патч 01.003.000 от 30.11.2026 его не закрыл: несколько изданий проверили его после патча, на 02.12.2026 он работает.",
+   "desc_ru": "Дюп сумки с добычей: держа заполненную сумку (Stash Bag), присядьте, выбросьте её через раздел предметов в колесе оружия и подберите снова, двигая только камеру, — по сообщениям, при каждом подборе к сумме добавляется исходная стоимость сумки. Трюк не привязан к месту: метка стоит у склада Apollo Aggregates, который советовали первые гайды (сам глитч с возрождением добычи на этом складе закрыт патчем 01.003.000). Пределы в гайдах расходятся — 8–12 повторов на сумку, потолок от $130 000 до $277 200 на сумку. Сумки затем продают скупщику. У части игроков трюк не выходит: пропадает подсказка подобрать сумку. Патч 01.003.000 от 30.11.2026 его не закрыл: несколько изданий проверили его после патча, на 02.12.2026 он работает.",
    "notes": "Added 2026-11-28 from search-result summaries of four outlets; no page was opened. One site (217gs.com) describes a different mechanism and a patch date that no other source repeats - not used. Yields are unverified claims."
   },
   {
