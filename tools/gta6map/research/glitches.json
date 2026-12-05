@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-04",
+  "last_checked": "2026-12-05",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -65,6 +65,11 @@
     "date": "2026-12-04",
     "searches": 6,
     "result": "No update after 01.003.000. Apollo Aggregates loot respawn (all three variants) marked patched: several independent outlets now report it gone after 01.003.000, and the pages that still list it predate the patch. Stash bag duplication still working per hands-on tests from 1 December. Still no post-patch report on the Advanced Tracker bypass or Donnie's payment. Secrets in the news (Old Goliath tree carving, Cool Dog) were already on the map."
+   },
+   {
+    "date": "2026-12-05",
+    "searches": 3,
+    "result": "No update after 01.003.000. Stash bag duplication still reported working on that build (latest dated reports from 1 December); Rockstar has not commented. No new glitches or location-based secrets in the news. The open map now pins the whole Vice City portal chain (tower, 12 substations, Reactor 2), so the hand-made portal pin was folded into the exact one."
    }
   ]
  },

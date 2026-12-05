@@ -130,6 +130,8 @@ IGN_CAT = {
 OM_CAT = {
     'Standout vehicle': 'veh_standout', 'Vehicle spawn': 'veh_standout', 'Vehicle request': 'veh_randy',
     'Wyman Car': 'veh_randy', 'Kitty Litter Lab': 'gang', 'Waink Noflusher': 'waink_c', 'Cocaine Flamingo': 'package', 'Underwater discovery': 'secret',
+    'Vice City Portal': 'secret', 'Shipwreck': 'secret', 'Doubloon': 'treasure', 'Parking Garage': 'lm_transport',
+    'Clothing Pickups': 'package', 'Armor Spawn': 'wpickup', 'Car Dealership': 'veh_lux', 'Phone Store': 'electronics', 'Bus Stop': 'bus',
     'Unique Weapon': 'weapon', 'Weapon pickup': 'wpickup', 'Safe': 'safe', 'Luxury Watch': 'valuable',
     'Easter Egg': 'secret', 'Random event': 'event', 'Yellow Loot Box': 'loot', 'Scoop Container': 'scoop',
     'Hidden package': 'package', 'Meteorite': 'meteorite', 'Treasure': 'treasure', 'Message in a bottle': 'treasure',
@@ -179,6 +181,9 @@ OM_SUB = {
     "Smash 'n' Grab": "Smash 'n' Grab",
     'Wyman Car': 'Остов машины для Уаймана', 'Kitty Litter Lab': 'Лаборатория Kitty Litter', 'Waink Noflusher': 'Тег No Flusher',
     'Cocaine Flamingo': 'Фламинго с кокаином', 'Underwater discovery': 'Подводная находка',
+    'Vice City Portal': 'Портал в Vice City 1986 — шаг цепочки', 'Shipwreck': 'Затонувший корабль', 'Doubloon': 'Золотой дублон',
+    'Parking Garage': 'Парковка', 'Clothing Pickups': 'Одежда и снаряжение — подобрать', 'Armor Spawn': 'Бронежилет',
+    'Car Dealership': 'Автосалон',
 }
 LABEL = {
     'Access': 'Двери', 'Security': 'Охрана', 'Tracker': 'Трекер', 'Sell Value': 'Цена продажи',

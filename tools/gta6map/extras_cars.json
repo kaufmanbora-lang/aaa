@@ -253,14 +253,9 @@
   "f": []
  },
  {
-  "id": "xcc8-adbce",
+  "merge_any": "o-vehicle-spawn-252",
   "n": "Ocelot Jugular",
-  "c": "veh_randy",
-  "r": 4,
-  "sub": "Заказ Рэнди",
-  "x": -1408,
-  "y": 2912,
-  "t": "Второй спавн Ocelot Jugular — гараж особняка в Belville, по Push Square к северу от Druthers State Bank. Нужно попасть на территорию и открыть гараж.",
+  "c": "veh_standout",
   "u": [
    [
     "beebom.com",
@@ -269,33 +264,11 @@
    [
     "pushsquare.com",
     "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
-   ],
-   [
-    "metaforge.app",
-    "https://metaforge.app/gta-6/gta-6-standout-vehicles-locations"
-   ],
-   [
-    "tracker.gg",
-    "https://tracker.gg/gta6/map/standout-vehicles"
    ]
-  ],
-  "f": [
-   [
-    "Привязка на карте",
-    "особняк в Belville"
-   ],
-   [
-    "Расхождение в гайдах",
-    "встречаются и другие места появления — см. источники"
-   ]
-  ],
-  "s": [
-   "web"
   ],
   "v": 3,
   "fld": {},
-  "force_new": 1,
-  "ap": 1
+  "f": []
  },
  {
   "merge_any": "i1091167",
@@ -2800,6 +2773,30 @@
   "fld": {},
   "force_new": 1,
   "ap": 1
+ },
+ {
+  "merge_any": "i1091145",
+  "n": "Ocelot Bloodless Jugular",
+  "c": "veh_standout",
+  "u": [
+   [
+    "metaforge.app",
+    "https://metaforge.app/gta-6/gta-6-standout-vehicles-locations"
+   ],
+   [
+    "tracker.gg",
+    "https://tracker.gg/gta6/map/standout-vehicles"
+   ],
+   [
+    "gta6map.io",
+    "https://gta6map.io/location/standout-vehicle"
+   ]
+  ],
+  "v": 3,
+  "fld": {
+   "Access": "Key Cloner"
+  },
+  "f": []
  },
  {
   "merge_any": "i1091140",

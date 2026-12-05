@@ -336,6 +336,10 @@ for row in json.load(open(os.path.join(args.data, 'ign_snapshot.json'), encoding
     if TR.get(row['s']):
         mk['t'] = TR[row['s']]
     mk['_fld'] = fld
+    if row['n'] == row['t'] and cat in ('veh_standout', 'veh_randy', 'veh_moses', 'magazine', 'weapon', 'valuable', 'secret'):
+        # the mirror knows there is something here but not what: a community pin at the same spot keeps its own name and id
+        mk['_generic'] = 1
+        mk['n'] = {'Standout Vehicle': 'Редкая машина — модель не указана', 'Magazine': 'Журнал — название не указано'}.get(row['n'], row['n'])
     ign_markers.append(mk)
     if cat == 'gang' and fld.get('Key Valuables'):
         items = [re.sub(r'^[-•\s]+', '', q).strip() for q in fld['Key Valuables'].split('\n')]
@@ -378,6 +382,7 @@ FAMILY = {'veh_standout': VEHS, 'veh_randy': VEHS, 'veh_moses': VEHS, 'bank': ('
 NAMED = set(VEHS) | {'weapon', 'valuable'}
 om_markers, om_ids, om_types = [], [], {}
 used_ign, n_merge, n_dup, dists = set(), 0, 0, []
+n_generic = 0
 
 
 def parse_om_desc(desc):
@@ -399,8 +404,8 @@ for l in OM:
         continue
     typ = l.get('type') or ''
     cat = OM_CAT[typ] if typ in OM_CAT else ('card' if typ.endswith(' card') else OM_KIND.get(l.get('kind'), 'lm_other'))
-    if typ not in OM_CAT and not typ.endswith(' card') and l.get('kind') not in OM_KIND:
-        om_unmapped[typ] += 1
+    if typ not in OM_CAT and not typ.endswith(' card') and OM_KIND.get(l.get('kind'), 'lm_other') == 'lm_other' and l.get('kind') != 'building':
+        om_unmapped[typ] += 1      # no category of its own and only the catch-all kind: it would hide among "other buildings"
     if cat is None:
         continue
     om_types[typ] = cat
@@ -435,6 +440,10 @@ for l in OM:
                 ok = d <= 14 or (common >= 1 and d <= 45) or (common >= 2 and d <= 90)
             if ok and (best is None or d < best[0]):
                 best = (d, mk)
+    also_ign = False
+    if best and best[1]['id'] not in used_ign and best[1].get('_generic') and norm(name) != norm(typ):
+        used_ign.add(best[1]['id']); best[1]['_drop'] = 1; n_generic += 1
+        also_ign, best = True, None
     if best and best[1]['id'] not in used_ign:
         d, mk = best
         used_ign.add(mk['id']); n_merge += 1; dists.append(d)
@@ -482,6 +491,8 @@ for l in OM:
     elif cat == 'secret':
         r = 3
     mk = {'id': 'o-' + oid, 'c': cat, 'n': name, 'x': round(x), 'y': round(y), 'r': r, 's': ['om'], 'v': 2, '_om': oid, '_omfd': fd}
+    if also_ign:
+        mk['s'].append('ign'); mk['v'] = 3      # the same spot is marked on the IGN map too
     if sub:
         mk['sub'] = sub
     if facts:
@@ -547,6 +558,7 @@ for mk in ign_markers + om_markers:
                 mk.setdefault('u', []).append(['Гайд PowerPyx', ref])
             if k == 'gtadb':
                 mk.setdefault('u', []).append(['Это место в GTADB', f'https://map.gtadb.org/#VI,{ref}'])
+print('unnamed IGN mirror rows replaced by a named community pin:', n_generic)
 if om_unmapped:
     print('WARNING: Open GTA 6 Map types without a category (shown as other buildings) - add them to OM_CAT and OM_SUB in taxonomy.py:', dict(om_unmapped))
 print('points confirmed by GTADB / PowerPyx:', confirmed)
@@ -824,7 +836,7 @@ def requirements(mk):
 
 
 # ----------------------------------------------------------------------------- finish
-allm = markers + ign_markers + derived + om_markers + missions_out + final_extras + glitch_markers
+allm = markers + [q for q in ign_markers if not q.get('_drop')] + derived + om_markers + missions_out + final_extras + glitch_markers
 catset = {c[0] for c in CATS}
 VAGUE_W = {'car', 'cars', 'helicopter', 'knife', 'truck', 'boat', 'plane', 'bike', 'van', 'sports', 'jet', 'jets', 'speedboat',
            'hatchback', 'airboat', 'pistol', 'rifle', 'shotgun', 'sniper', 'machete', 'bat', 'buggy', 'kayak'}

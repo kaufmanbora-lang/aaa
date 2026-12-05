@@ -83699,5 +83699,5515 @@
         "type": "Yellow Loot Box",
         "description": "Found inside the generator room",
         "screenshot": "screenshots/gta6-yellow-loot-box-673.webp"
+    },
+    {
+        "id": "card-right-wing-035",
+        "kind": "card",
+        "x": 497.40625,
+        "y": 473.21875,
+        "name": "Right Wing (Red) · Right Wing: America's Hero card",
+        "type": "Right Wing card",
+        "description": "On the ground floor of the apartment building, next to the door to the pool.",
+        "screenshot": "screenshots/gta6-card-right-wing-035.webp"
+    },
+    {
+        "id": "yellow-loot-box-676",
+        "kind": "other",
+        "x": 501.15625,
+        "y": 440.875,
+        "name": "Yellow Loot Box (phone box, roof)",
+        "type": "Yellow Loot Box",
+        "description": "On the roof, next to a locked door.",
+        "screenshot": null
+    },
+    {
+        "id": "yellow-loot-box-677",
+        "kind": "other",
+        "x": 500.875,
+        "y": 461.578125,
+        "name": "Yellow Loot Box (Lombank roof)",
+        "type": "Yellow Loot Box",
+        "description": "At the very top of the bank roof, by a ladder.",
+        "screenshot": null
+    },
+    {
+        "id": "yellow-loot-box-678",
+        "kind": "other",
+        "x": 504.3125,
+        "y": 442.25,
+        "name": "Yellow Loot Box (rooftop garden, Decor District)",
+        "type": "Yellow Loot Box",
+        "description": "On the grassy rooftop above Ferruccio Tucci, next to a chair and a crate of beer.",
+        "screenshot": null
+    },
+    {
+        "id": "yellow-loot-box-679",
+        "kind": "other",
+        "x": 457.90625,
+        "y": 490.46875,
+        "name": "Yellow Loot Box (silo roof)",
+        "type": "Yellow Loot Box",
+        "description": "On the roof of the silo.",
+        "screenshot": null
+    },
+    {
+        "id": "yellow-loot-box-680",
+        "kind": "other",
+        "x": 449.21875,
+        "y": 686.84375,
+        "name": "Yellow Loot Box (radio tower)",
+        "type": "Yellow Loot Box",
+        "description": "Up on the radio station tower.",
+        "screenshot": null
+    },
+    {
+        "id": "yellow-loot-box-681",
+        "kind": "other",
+        "x": 449.375,
+        "y": 687.25,
+        "name": "Mailbox (cash)",
+        "type": "Yellow Loot Box",
+        "description": "Hit it lightly with a car to break it open; it holds cash.",
+        "screenshot": null
+    },
+    {
+        "id": "easter-egg-142",
+        "kind": "other",
+        "x": 438.625,
+        "y": 687.21875,
+        "name": "Streetbeefs easter egg",
+        "type": "Easter Egg",
+        "description": "Classic Streetbeefs Fighter of the year cage panel",
+        "screenshot": "screenshots/gta6-easter-egg-142.webp"
+    },
+    {
+        "id": "random-event-634",
+        "kind": "event",
+        "x": 293.65625,
+        "y": 396.03125,
+        "name": "Stash bag robber",
+        "type": "Random event",
+        "description": "A man wants to steal your stash bag. If you refuse, he leaves.",
+        "screenshot": "screenshots/gta6-random-event-634.webp"
+    },
+    {
+        "id": "card-backyard-wrestling-025",
+        "kind": "card",
+        "x": 499.796875,
+        "y": 440.825,
+        "name": "Danny McLean (Standard) · Backyard Wrestling card",
+        "type": "Backyard Wrestling card",
+        "description": "In a Scoop cargo container",
+        "screenshot": "screenshots/gta6-card-backyard-wrestling-025.webp"
+    },
+    {
+        "id": "random-event-635",
+        "kind": "event",
+        "x": 573.25,
+        "y": 500.65625,
+        "name": "Good And Bad Advice",
+        "type": "Random event",
+        "description": "A druggie comes up to you to offer good and bad advice.",
+        "screenshot": "screenshots/gta6-random-event-635.webp"
+    },
+    {
+        "id": "scoop-container-207",
+        "kind": "other",
+        "x": 340.9375,
+        "y": 546.1875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Located east of the Industrial Weed Grow, on top of some other industrial containers. Destroy the debris by shooting the propane tank in-front.",
+        "screenshot": "screenshots/gta6-scoop-container-207.webp"
+    },
+    {
+        "id": "yellow-loot-box-675",
+        "kind": "other",
+        "x": 483.09375,
+        "y": 598.5,
+        "name": "Yellow Loot Box - (mansion beach chairs)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents. Next to the beach chairs, facing the water",
+        "screenshot": "screenshots/gta6-yellow-loot-box-675.webp"
+    },
+    {
+        "id": "yellow-loot-box-674",
+        "kind": "other",
+        "x": 446.890625,
+        "y": 688.26875,
+        "name": "Yellow Loot Box",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry..).",
+        "screenshot": "screenshots/gta6-yellow-loot-box-674.webp"
+    },
+    {
+        "id": "scoop-container-212",
+        "kind": "other",
+        "x": 361.59375,
+        "y": 524.34375,
+        "name": "SCOOP Crate (Molotovs)",
+        "type": "Scoop Container",
+        "description": "A member found Molotov cocktails inside.",
+        "screenshot": "screenshots/gta6-scoop-container-212.webp"
+    },
+    {
+        "id": "random-event-649",
+        "kind": "event",
+        "x": 492.96875,
+        "y": 463.40625,
+        "name": "Dumpster Lawyer",
+        "type": "Random event",
+        "description": "A member got the Dumpster K17 MCD as a reward.",
+        "screenshot": "screenshots/gta6-random-event-649.webp"
+    },
+    {
+        "id": "random-event-650",
+        "kind": "event",
+        "x": 564.59375,
+        "y": 473.71875,
+        "name": "Robbed Naked Man",
+        "type": "Random event",
+        "description": "A naked man was robbed by prostitutes and asks you to take him home.",
+        "screenshot": "screenshots/gta6-random-event-650.webp"
+    },
+    {
+        "id": "parachuting-023",
+        "kind": "basejump",
+        "x": 413.34375,
+        "y": 455.953125,
+        "name": "Parachute (top of the tower)",
+        "type": "Parachuting",
+        "description": "At the top of the tower.",
+        "screenshot": "screenshots/gta6-parachuting-023.webp"
+    },
+    {
+        "id": "random-event-651",
+        "kind": "event",
+        "x": 564.40625,
+        "y": 468.53125,
+        "name": "Thief in the Night",
+        "type": "Random event",
+        "description": "At night a man tries to steal your car, then gives up a robbery opportunity.",
+        "screenshot": "screenshots/gta6-random-event-651.webp"
+    },
+    {
+        "id": "yellow-loot-box-693",
+        "kind": "other",
+        "x": 561.5625,
+        "y": 550.3125,
+        "name": "Yellow Loot Box (pier)",
+        "type": "Yellow Loot Box",
+        "description": "On the last pier.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-693.webp"
+    },
+    {
+        "id": "yellow-loot-box-694",
+        "kind": "other",
+        "x": 418.3125,
+        "y": 567.03125,
+        "name": "Yellow Loot Box (garage)",
+        "type": "Yellow Loot Box",
+        "description": "Inside the garage. A member found cash in it.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-694.webp"
+    },
+    {
+        "id": "yellow-loot-box-695",
+        "kind": "other",
+        "x": 403.96875,
+        "y": 489.5625,
+        "name": "Yellow Loot Box (roof)",
+        "type": "Yellow Loot Box",
+        "description": "On the rooftop, by the AC unit.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-695.webp"
+    },
+    {
+        "id": "scoop-container-209",
+        "kind": "other",
+        "x": 572.8125,
+        "y": 545.03125,
+        "name": "SCOOP Container (forklift)",
+        "type": "Scoop Container",
+        "description": "Move the crates in front of it with the pallet truck/forklift next to it, then open it.",
+        "screenshot": "screenshots/gta6-scoop-container-209.webp"
+    },
+    {
+        "id": "yellow-loot-box-682",
+        "kind": "other",
+        "x": 519.125,
+        "y": 440.28125,
+        "name": "Yellow Loot Box (construction site)",
+        "type": "Yellow Loot Box",
+        "description": "In the second building of the construction site, on the second-floor balcony.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-682.webp"
+    },
+    {
+        "id": "street-food-165",
+        "kind": "food",
+        "x": 423.3125,
+        "y": 494.375,
+        "name": "Fresh Mexican Food",
+        "type": "Street food",
+        "description": "A Mexican food stand.",
+        "screenshot": "screenshots/gta6-street-food-165.webp"
+    },
+    {
+        "id": "vehicle-spawn-239",
+        "kind": "vehicle",
+        "x": 375.6875,
+        "y": 645.625,
+        "name": "Nagasaki Sea Sparrow",
+        "type": "Standout vehicle",
+        "description": "A Sea Sparrow helicopter parked on the water.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-239.webp"
+    },
+    {
+        "id": "vehicle-spawn-240",
+        "kind": "vehicle",
+        "x": 430.6875,
+        "y": 632.25,
+        "name": "Western Zombie Bobber",
+        "type": "Standout vehicle",
+        "description": "",
+        "screenshot": "screenshots/gta6-vehicle-spawn-240.webp"
+    },
+    {
+        "id": "vehicle-spawn-241",
+        "kind": "vehicle",
+        "x": 437.46875,
+        "y": 496.125,
+        "name": "Taxis (Stanier G2 & Karin Vivanite)",
+        "type": "Standout vehicle",
+        "description": "A fenced lot with 5 Stanier G2 taxis and 4 Karin Vivanite taxis.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-241.webp"
+    },
+    {
+        "id": "armor-spawn-001",
+        "kind": "other",
+        "x": 467.0625,
+        "y": 484,
+        "name": "Body Armor",
+        "type": "Armor Spawn",
+        "description": "On a chair near the target practice setup.",
+        "screenshot": "screenshots/gta6-armor-spawn-001.webp"
+    },
+    {
+        "id": "clothing-082",
+        "kind": "shop",
+        "x": 349.3125,
+        "y": 620.59375,
+        "name": "Scuba Gear",
+        "type": "Clothes shop",
+        "description": "Scuba gear outfit pickup, on the table.",
+        "screenshot": "screenshots/gta6-clothing-082.webp"
+    },
+    {
+        "id": "vehicle-spawn-242",
+        "kind": "vehicle",
+        "x": 371,
+        "y": 649.875,
+        "name": "Mammoth Dodo",
+        "type": "Standout vehicle",
+        "description": "A Dodo seaplane is available here.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-242.webp"
+    },
+    {
+        "id": "meteorite-155",
+        "kind": "meteorite",
+        "x": 521.75,
+        "y": 372.71875,
+        "name": "Meteorite Fragment (roof)",
+        "type": "Meteorite",
+        "description": "On the roof of the Sands of Time, next to the crater.",
+        "screenshot": "screenshots/gta6-meteorite-155.webp"
+    },
+    {
+        "id": "vehicle-spawn-243",
+        "kind": "vehicle",
+        "x": 357,
+        "y": 522.75,
+        "name": "Declasse Tulip '72",
+        "type": "Standout vehicle",
+        "description": "A '72 Tulip muscle car. A '78 Tulip M-100 was also found on this strip.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-243.webp"
+    },
+    {
+        "id": "yellow-loot-box-683",
+        "kind": "other",
+        "x": 389.21875,
+        "y": 413.1875,
+        "name": "Yellow Loot Box (shack)",
+        "type": "Yellow Loot Box",
+        "description": "Next to the shack, by the mattress leaning on the wall.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-683.webp"
+    },
+    {
+        "id": "yellow-loot-box-684",
+        "kind": "other",
+        "x": 394.915625,
+        "y": 291.121875,
+        "name": "Yellow Loot Box (barn)",
+        "type": "Yellow Loot Box",
+        "description": "Inside the barn with the basketball hoop.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-684.webp"
+    },
+    {
+        "id": "random-event-636",
+        "kind": "event",
+        "x": 316.375,
+        "y": 419.96875,
+        "name": "Pill Dealers Van Pursuit",
+        "type": "Random event",
+        "description": "In Chapter 2, when you look for places to rob for the first time, you may spot a van rushing past here. Follow it closely: it leads you to the La Cascara Motel illegal operation.",
+        "screenshot": "screenshots/gta6-random-event-636.webp"
+    },
+    {
+        "id": "scoop-container-210",
+        "kind": "other",
+        "x": 443.84375,
+        "y": 587.84375,
+        "name": "SCOOP Container (blocked)",
+        "type": "Scoop Container",
+        "description": "Some stuff is blocking it: move it with a truck or a forklift.",
+        "screenshot": "screenshots/gta6-scoop-container-210.webp"
+    },
+    {
+        "id": "random-event-637",
+        "kind": "event",
+        "x": 487.75,
+        "y": 427.8125,
+        "name": "Self-Driving Car Security System",
+        "type": "Random event",
+        "description": "Steal the car: after a few meters it drives itself and its security system goes off.",
+        "screenshot": "screenshots/gta6-random-event-637.webp"
+    },
+    {
+        "id": "yellow-loot-box-685",
+        "kind": "other",
+        "x": 386.4375,
+        "y": 297.4375,
+        "name": "Yellow Loot Box (warehouse)",
+        "type": "Yellow Loot Box",
+        "description": "Inside the warehouse, to the left of the entrance door.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-685.webp"
+    },
+    {
+        "id": "easter-egg-143",
+        "kind": "other",
+        "x": 476.671875,
+        "y": 504.590625,
+        "name": "Baby Bonnet Cat",
+        "type": "Easter Egg",
+        "description": "In an apartment in this complex in Little Cuba. (Same complex Tyrone gives for Acid robbery, different apartment number.)",
+        "screenshot": "screenshots/gta6-easter-egg-143.webp"
+    },
+    {
+        "id": "scoop-container-211",
+        "kind": "other",
+        "x": 470.25,
+        "y": 230.25,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "A member found sticky bombs inside.",
+        "screenshot": "screenshots/gta6-scoop-container-211.webp"
+    },
+    {
+        "id": "yellow-loot-box-686",
+        "kind": "other",
+        "x": 497.3125,
+        "y": 463.5,
+        "name": "Yellow Loot Box (under the garage ramp)",
+        "type": "Yellow Loot Box",
+        "description": "Under the car ramp of the garage, on the ground floor.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-686.webp"
+    },
+    {
+        "id": "random-event-638",
+        "kind": "event",
+        "x": 412.375,
+        "y": 352.03125,
+        "name": "Two Guys Shooting Targets",
+        "type": "Random event",
+        "description": "Off the side of the road. Go up and talk to them.",
+        "screenshot": "screenshots/gta6-random-event-638.webp"
+    },
+    {
+        "id": "vehicle-spawn-244",
+        "kind": "vehicle",
+        "x": 468.15625,
+        "y": 584.5,
+        "name": "'90 Willard Lasso",
+        "type": "Standout vehicle",
+        "description": "",
+        "screenshot": "screenshots/gta6-vehicle-spawn-244.webp"
+    },
+    {
+        "id": "vehicle-spawn-245",
+        "kind": "vehicle",
+        "x": 389.875,
+        "y": 259.96875,
+        "name": "Maibatsu Sanchez",
+        "type": "Standout vehicle",
+        "description": "",
+        "screenshot": "screenshots/gta6-vehicle-spawn-245.webp"
+    },
+    {
+        "id": "weapon-spawn-181",
+        "kind": "weapon",
+        "x": 408.125,
+        "y": 344.84375,
+        "name": "Fortune & Son Laird 350",
+        "type": "Weapon pickup",
+        "description": "Attached to the UTV.",
+        "screenshot": "screenshots/gta6-weapon-spawn-181.webp"
+    },
+    {
+        "id": "hidden-package-290",
+        "kind": "package",
+        "x": 426.40625,
+        "y": 702.71875,
+        "name": "Dolphin Mailbox",
+        "type": "Hidden package",
+        "description": "Kick it for cash, drugs or a random card.",
+        "screenshot": "screenshots/gta6-hidden-package-290.webp"
+    },
+    {
+        "id": "yellow-loot-box-687",
+        "kind": "other",
+        "x": 388.40625,
+        "y": 259.71875,
+        "name": "Yellow Loot Box (rail wagon)",
+        "type": "Yellow Loot Box",
+        "description": "In the rail wagon.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-687.webp"
+    },
+    {
+        "id": "random-event-639",
+        "kind": "event",
+        "x": 451.45,
+        "y": 681.865625,
+        "name": "Handcuffed Man in a Bedroom",
+        "type": "Random event",
+        "description": "Inside the house with the basketball court in Key Lento, there’s a man handcuffed to the bed, wearing a blindfold and a gag. Approach the bed and press Triangle on PS5 when the “Uncuff” prompt appears to free him.",
+        "screenshot": "screenshots/gta6-random-event-639.webp"
+    },
+    {
+        "id": "random-event-640",
+        "kind": "event",
+        "x": 466.6875,
+        "y": 486.40625,
+        "name": "Dumpster Lawyer",
+        "type": "Random event",
+        "description": "",
+        "screenshot": "screenshots/gta6-random-event-640.webp"
+    },
+    {
+        "id": "yellow-loot-box-688",
+        "kind": "other",
+        "x": 525.1875,
+        "y": 534.96875,
+        "name": "Yellow Loot Box (rooftop)",
+        "type": "Yellow Loot Box",
+        "description": "In the corner of the rooftop, on a slightly raised platform.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-688.webp"
+    },
+    {
+        "id": "yellow-loot-box-689",
+        "kind": "other",
+        "x": 280.625,
+        "y": 495.625,
+        "name": "Yellow Loot Box",
+        "type": "Yellow Loot Box",
+        "description": "A member found $80 in it.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-689.webp"
+    },
+    {
+        "id": "yellow-loot-box-690",
+        "kind": "other",
+        "x": 348.125,
+        "y": 338.03125,
+        "name": "Yellow Loot Box (top of the tower)",
+        "type": "Yellow Loot Box",
+        "description": "A second yellow box, at the top of the tower.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-690.webp"
+    },
+    {
+        "id": "random-event-641",
+        "kind": "event",
+        "x": 392.96875,
+        "y": 264.34375,
+        "name": "UFO Believer (satellite crash)",
+        "type": "Random event",
+        "description": "A man waits for aliens, then a satellite crashes nearby: get in the car with him to investigate.",
+        "screenshot": "screenshots/gta6-random-event-641.webp"
+    },
+    {
+        "id": "random-event-642",
+        "kind": "event",
+        "x": 444.9375,
+        "y": 693.75,
+        "name": "Cigarette Man by the Shore",
+        "type": "Random event",
+        "description": "Look for a man wearing a red cap and sunglasses on the sandy shore. He’s standing beside a cooler near the rocks, with a houseboat behind him.",
+        "screenshot": "screenshots/gta6-random-event-642.webp"
+    },
+    {
+        "id": "random-event-643",
+        "kind": "event",
+        "x": 378.78125,
+        "y": 288.040625,
+        "name": "Lady Asks for Cheese",
+        "type": "Random event",
+        "description": "A woman pounds on the drive-thru window, crying that she wants cheese.",
+        "screenshot": "screenshots/gta6-random-event-643.webp"
+    },
+    {
+        "id": "vehicle-spawn-246",
+        "kind": "vehicle",
+        "x": 500.0625,
+        "y": 452.125,
+        "name": "Declasse Tulip '72",
+        "type": "Standout vehicle",
+        "description": "A '72 Tulip is parked here most days.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-246.webp"
+    },
+    {
+        "id": "easter-egg-144",
+        "kind": "other",
+        "x": 329.59375,
+        "y": 347.40625,
+        "name": "Police Cat",
+        "type": "Easter Egg",
+        "description": "It can be scanned for the compendium.",
+        "screenshot": "screenshots/gta6-easter-egg-144.webp"
+    },
+    {
+        "id": "vehicle-spawn-247",
+        "kind": "vehicle",
+        "x": 513.15625,
+        "y": 412.8125,
+        "name": "Pfister Astron",
+        "type": "Standout vehicle",
+        "description": "",
+        "screenshot": "screenshots/gta6-vehicle-spawn-247.webp"
+    },
+    {
+        "id": "yellow-loot-box-691",
+        "kind": "other",
+        "x": 521.8125,
+        "y": 500.75,
+        "name": "Yellow Loot Box (roof)",
+        "type": "Yellow Loot Box",
+        "description": "Take the ladder to the roof of the building: the box is behind a ventilation duct.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-691.webp"
+    },
+    {
+        "id": "vehicle-spawn-248",
+        "kind": "vehicle",
+        "x": 532,
+        "y": 477.15625,
+        "name": "Pfister Comet S2",
+        "type": "Standout vehicle",
+        "description": "In the garage.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-248.webp"
+    },
+    {
+        "id": "random-event-644",
+        "kind": "event",
+        "x": 494.1875,
+        "y": 513.96875,
+        "name": "Drag Queen Sobriety Test",
+        "type": "Random event",
+        "description": "Police give a drag queen a sobriety test.",
+        "screenshot": "screenshots/gta6-random-event-644.webp"
+    },
+    {
+        "id": "magazine-139",
+        "kind": "magazine",
+        "x": 527.8125,
+        "y": 527.65625,
+        "name": "Book: The Cowboy's Prayer",
+        "type": "Magazine",
+        "description": "On one of the seats next to the table closest to the vending machine.",
+        "screenshot": "screenshots/gta6-magazine-139.webp"
+    },
+    {
+        "id": "weapon-spawn-182",
+        "kind": "weapon",
+        "x": 389.96875,
+        "y": 247.5,
+        "name": "Fortune & Son Moreland 850",
+        "type": "Weapon pickup",
+        "description": "",
+        "screenshot": "screenshots/gta6-weapon-spawn-182.webp"
+    },
+    {
+        "id": "random-event-645",
+        "kind": "event",
+        "x": 300.78125,
+        "y": 485.75,
+        "name": "Nude Party",
+        "type": "Random event",
+        "description": "Naked people partying at night.",
+        "screenshot": "screenshots/gta6-random-event-645.webp"
+    },
+    {
+        "id": "weapon-spawn-183",
+        "kind": "weapon",
+        "x": 313.8125,
+        "y": 411.46875,
+        "name": "BZI Vatra",
+        "type": "Weapon pickup",
+        "description": "In the back yard, by the popcorn machines.",
+        "screenshot": "screenshots/gta6-weapon-spawn-183.webp"
+    },
+    {
+        "id": "parachuting-022",
+        "kind": "basejump",
+        "x": 479.625,
+        "y": 481.3125,
+        "name": "Parachute (Rockridge Hospital)",
+        "type": "Parachuting",
+        "description": "On the hospital helipad.",
+        "screenshot": "screenshots/gta6-parachuting-022.webp"
+    },
+    {
+        "id": "hidden-package-291",
+        "kind": "package",
+        "x": 467.3875,
+        "y": 299.1625,
+        "name": "Black Loot Box (cash)",
+        "type": "Hidden package",
+        "description": "A member found cash in it.",
+        "screenshot": "screenshots/gta6-hidden-package-291.webp"
+    },
+    {
+        "id": "weapon-spawn-184",
+        "kind": "weapon",
+        "x": 312.84375,
+        "y": 411.34375,
+        "name": "Kozlov KZ-59",
+        "type": "Weapon pickup",
+        "description": "Behind the counter of the cafeteria.",
+        "screenshot": "screenshots/gta6-weapon-spawn-184.webp"
+    },
+    {
+        "id": "random-event-646",
+        "kind": "event",
+        "x": 311.25,
+        "y": 398.4375,
+        "name": "Saving the Wounded",
+        "type": "Random event",
+        "description": "A man asks for help after being shot by a robber.",
+        "screenshot": "screenshots/gta6-random-event-646.webp"
+    },
+    {
+        "id": "weapon-spawn-185",
+        "kind": "weapon",
+        "x": 312.34375,
+        "y": 410.84375,
+        "name": "Hammer",
+        "type": "Weapon pickup",
+        "description": "On the shelves in the back alley of the bowling lanes.",
+        "screenshot": "screenshots/gta6-weapon-spawn-185.webp"
+    },
+    {
+        "id": "weapon-spawn-186",
+        "kind": "weapon",
+        "x": 312.03125,
+        "y": 410.78125,
+        "name": "Schlamm DW-9",
+        "type": "Weapon pickup",
+        "description": "On a workshop table at the back of the bowling lanes.",
+        "screenshot": "screenshots/gta6-weapon-spawn-186.webp"
+    },
+    {
+        "id": "vehicle-spawn-249",
+        "kind": "vehicle",
+        "x": 530.28125,
+        "y": 308.71875,
+        "name": "Lure Predator L35P",
+        "type": "Standout vehicle",
+        "description": "A uniquely wrapped L35P boat on the northernmost tip of Little Hardin Island.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-249.webp"
+    },
+    {
+        "id": "weapon-spawn-187",
+        "kind": "weapon",
+        "x": 311.875,
+        "y": 410.6875,
+        "name": "Pipe Wrench",
+        "type": "Weapon pickup",
+        "description": "On a toolbox at the back of the bowling lanes.",
+        "screenshot": "screenshots/gta6-weapon-spawn-187.webp"
+    },
+    {
+        "id": "weapon-spawn-188",
+        "kind": "weapon",
+        "x": 311.6875,
+        "y": 411.71875,
+        "name": "Fortune & Son Gorse 425",
+        "type": "Weapon pickup",
+        "description": "To the right of the main entrance, on a counter.",
+        "screenshot": "screenshots/gta6-weapon-spawn-188.webp"
+    },
+    {
+        "id": "weapon-spawn-189",
+        "kind": "weapon",
+        "x": 312.78125,
+        "y": 411.15625,
+        "name": "Molotov",
+        "type": "Weapon pickup",
+        "description": "In a box inside the kitchen.",
+        "screenshot": "screenshots/gta6-weapon-spawn-189.webp"
+    },
+    {
+        "id": "weapon-spawn-190",
+        "kind": "weapon",
+        "x": 312.65625,
+        "y": 411.375,
+        "name": "Jerry Can",
+        "type": "Weapon pickup",
+        "description": "Inside the kitchen, next to the Molotovs.",
+        "screenshot": "screenshots/gta6-weapon-spawn-190.webp"
+    },
+    {
+        "id": "weapon-spawn-191",
+        "kind": "weapon",
+        "x": 312.78125,
+        "y": 410.96875,
+        "name": "Sticky Bomb",
+        "type": "Weapon pickup",
+        "description": "In the cafeteria, in a box on a table next to the pool table.",
+        "screenshot": "screenshots/gta6-weapon-spawn-191.webp"
+    },
+    {
+        "id": "weapon-spawn-192",
+        "kind": "weapon",
+        "x": 312.96875,
+        "y": 410.96875,
+        "name": "Pool Cue",
+        "type": "Weapon pickup",
+        "description": "In the cafeteria with the pool table.",
+        "screenshot": "screenshots/gta6-weapon-spawn-192.webp"
+    },
+    {
+        "id": "meteorite-156",
+        "kind": "meteorite",
+        "x": 360.75,
+        "y": 311.34375,
+        "name": "Meteorite Fragment (near the truck crash)",
+        "type": "Meteorite",
+        "description": "Another meteorite fragment near the fallen truck.",
+        "screenshot": "screenshots/gta6-meteorite-156.webp"
+    },
+    {
+        "id": "weapon-spawn-193",
+        "kind": "weapon",
+        "x": 311.75,
+        "y": 411.15625,
+        "name": "Crowbar",
+        "type": "Weapon pickup",
+        "description": "In a box in the back of a pickup truck by the main entrance. There is a pack of cocaine too.",
+        "screenshot": "screenshots/gta6-weapon-spawn-193.webp"
+    },
+    {
+        "id": "luxury-watch-044",
+        "kind": "other",
+        "x": 279.1875,
+        "y": 500.78125,
+        "name": "Luxury Watch: Novak Argonaut",
+        "type": "Luxury Watch",
+        "description": "Upstairs, on the table in the bedroom.",
+        "screenshot": "screenshots/gta6-luxury-watch-044.webp"
+    },
+    {
+        "id": "yellow-loot-box-692",
+        "kind": "other",
+        "x": 509.9375,
+        "y": 385.03125,
+        "name": "Yellow Loot Box (Waning Sands)",
+        "type": "Yellow Loot Box",
+        "description": "On the roof there is an opening to the second level: climb the ladder to find the box.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-692.webp"
+    },
+    {
+        "id": "random-event-647",
+        "kind": "event",
+        "x": 447.3125,
+        "y": 476.4375,
+        "name": "Banana Robbery",
+        "type": "Random event",
+        "description": "A guy tries to rob the gas station with a banana, robbing the place after he fails to do so yields some unique dialogue.",
+        "screenshot": "screenshots/gta6-random-event-647.webp"
+    },
+    {
+        "id": "random-event-648",
+        "kind": "event",
+        "x": 431.625,
+        "y": 618.4375,
+        "name": "Woman Asks for a Cigarette",
+        "type": "Random event",
+        "description": "A woman asks you for a cigarette, talks about the M7 gang members and tells you to be careful.",
+        "screenshot": "screenshots/gta6-random-event-648.webp"
+    },
+    {
+        "id": "weapon-spawn-194",
+        "kind": "weapon",
+        "x": 313.34375,
+        "y": 377.34375,
+        "name": "Baseball Bat",
+        "type": "Weapon pickup",
+        "description": "At the back of the house, leaning against the wall.",
+        "screenshot": "screenshots/gta6-weapon-spawn-194.webp"
+    },
+    {
+        "id": "magazine-140",
+        "kind": "magazine",
+        "x": 472.9375,
+        "y": 562.25,
+        "name": "Lights, Camera, Affirmative Action",
+        "type": "Magazine",
+        "description": "Book in the Blend Coffee House.",
+        "screenshot": "screenshots/gta6-magazine-140.webp"
+    },
+    {
+        "id": "weapon-spawn-196",
+        "kind": "weapon",
+        "x": 449.65625,
+        "y": 678.5,
+        "name": "Jerry Can",
+        "type": "Weapon pickup",
+        "description": "Near Marbles restaurant, beside the \"Maid in America\" mural.",
+        "screenshot": "screenshots/gta6-weapon-spawn-196.webp"
+    },
+    {
+        "id": "easter-egg-145",
+        "kind": "other",
+        "x": 176.75,
+        "y": 699.78125,
+        "name": "The Freedom Raft",
+        "type": "Easter Egg",
+        "description": "The Freedom Raft, left adrift and abandoned at sea.",
+        "screenshot": "screenshots/gta6-easter-egg-145.webp"
+    },
+    {
+        "id": "safe-312",
+        "kind": "safe",
+        "x": 424.1875,
+        "y": 708.46875,
+        "name": "Safe (security room)",
+        "type": "Safe",
+        "description": "In the recording and alarm room. Holds about $700.",
+        "screenshot": "screenshots/gta6-safe-312.webp"
+    },
+    {
+        "id": "easter-egg-146",
+        "kind": "other",
+        "x": 419.59375,
+        "y": 641.0625,
+        "name": "Bird Cult Clue (Birdgate Hoax sign)",
+        "type": "Easter Egg",
+        "description": "A \"Birdgate Hoax\" sign on the wall of this room.",
+        "screenshot": "screenshots/gta6-easter-egg-146.webp"
+    },
+    {
+        "id": "car-meet-004",
+        "kind": "other",
+        "x": 575.03125,
+        "y": 466.21875,
+        "name": "Car Meet: Sea Scoop Cafe",
+        "type": "Car Meet",
+        "description": "A random car meet in front of the cafe (seen around 1:38 pm).",
+        "screenshot": "screenshots/gta6-car-meet-004.webp"
+    },
+    {
+        "id": "random-event-652",
+        "kind": "event",
+        "x": 440.875,
+        "y": 501.71875,
+        "name": "Carjacking by Two Women",
+        "type": "Random event",
+        "description": "Two women get out of their car and threaten you with a weapon to steal yours. Threaten them back or try to calm things down; threatening them makes things worse.",
+        "screenshot": "screenshots/gta6-random-event-652.webp"
+    },
+    {
+        "id": "weapon-spawn-197",
+        "kind": "weapon",
+        "x": 427.6875,
+        "y": 699.0625,
+        "name": "Wortham W-22",
+        "type": "Weapon pickup",
+        "description": "Behind the house, in the back garden, on a table.",
+        "screenshot": "screenshots/gta6-weapon-spawn-197.webp"
+    },
+    {
+        "id": "meteorite-157",
+        "kind": "meteorite",
+        "x": 357.71875,
+        "y": 246.8125,
+        "name": "Meteorite Fragment (underwater, Lummox County)",
+        "type": "Meteorite",
+        "description": "Underwater.",
+        "screenshot": "screenshots/gta6-meteorite-157.webp"
+    },
+    {
+        "id": "hidden-package-292",
+        "kind": "package",
+        "x": 374.375,
+        "y": 337.6875,
+        "name": "Purple Drank (warehouse table)",
+        "type": "Hidden package",
+        "description": "On the table at the back of the warehouse.",
+        "screenshot": "screenshots/gta6-hidden-package-292.webp"
+    },
+    {
+        "id": "yellow-loot-box-696",
+        "kind": "other",
+        "x": 441.1875,
+        "y": 487.71875,
+        "name": "Yellow Loot Box (rooftop)",
+        "type": "Yellow Loot Box",
+        "description": "On the rooftop.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-696.webp"
+    },
+    {
+        "id": "yellow-loot-box-697",
+        "kind": "other",
+        "x": 305.40625,
+        "y": 295.25,
+        "name": "Yellow Loot Box (washed-up trash)",
+        "type": "Yellow Loot Box",
+        "description": "Among the washed-up trash on the shore.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-697.webp"
+    },
+    {
+        "id": "vehicle-spawn-250",
+        "kind": "vehicle",
+        "x": 428.25,
+        "y": 697.84375,
+        "name": "Emperor Sultan",
+        "type": "Standout vehicle",
+        "description": "A sports car parked here.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-250.webp"
+    },
+    {
+        "id": "scoop-container-213",
+        "kind": "other",
+        "x": 300.34375,
+        "y": 496.125,
+        "name": "SCOOP Crate (behind the steps)",
+        "type": "Scoop Container",
+        "description": "Tucked a little behind the steps.",
+        "screenshot": "screenshots/gta6-scoop-container-213.webp"
+    },
+    {
+        "id": "random-event-653",
+        "kind": "event",
+        "x": 434.09375,
+        "y": 615.78125,
+        "name": "Bikers Drug Deal",
+        "type": "Random event",
+        "description": "A group of bikers comes to buy or sell drugs with the gang.",
+        "screenshot": "screenshots/gta6-random-event-653.webp"
+    },
+    {
+        "id": "scoop-container-208",
+        "kind": "other",
+        "x": 403.09375,
+        "y": 275.96875,
+        "name": "SCOOP Container (ARMS)",
+        "type": "Scoop Container",
+        "description": "Full of weapons. Near the drone racing tent.",
+        "screenshot": "screenshots/gta6-scoop-container-208.webp"
+    },
+    {
+        "id": "yellow-loot-box-698",
+        "kind": "other",
+        "x": 403.3125,
+        "y": 273.5625,
+        "name": "Yellow Loot Box (old mill tower)",
+        "type": "Yellow Loot Box",
+        "description": "At the top of the old mill tower. Contents are random (a member found a flare gun).",
+        "screenshot": "screenshots/gta6-yellow-loot-box-698.webp"
+    },
+    {
+        "id": "easter-egg-147",
+        "kind": "other",
+        "x": 382.625,
+        "y": 498.1875,
+        "name": "Sex Robots (shipping container)",
+        "type": "Easter Egg",
+        "description": "Use a bulldozer to move the shipping container.",
+        "screenshot": "screenshots/gta6-easter-egg-147.webp"
+    },
+    {
+        "id": "yellow-loot-box-699",
+        "kind": "other",
+        "x": 315.09375,
+        "y": 345.78125,
+        "name": "Yellow Loot Box (trash near the bridge)",
+        "type": "Yellow Loot Box",
+        "description": "On some trash near the bridge.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-699.webp"
+    },
+    {
+        "id": "yellow-loot-box-700",
+        "kind": "other",
+        "x": 538.625,
+        "y": 466.78125,
+        "name": "Yellow Loot Box (on the barrels)",
+        "type": "Yellow Loot Box",
+        "description": "On top of the barrels. Contents are random (a member found a collectible card).",
+        "screenshot": "screenshots/gta6-yellow-loot-box-700.webp"
+    },
+    {
+        "id": "card-vice-city-manatees-030",
+        "kind": "card",
+        "x": 434.346875,
+        "y": 700.015625,
+        "name": "Jacob Schneeman (Standard) · Vice City Manatees card",
+        "type": "Vice City Manatees card",
+        "description": "In the same room as the Nine1Nine card. The back door of the building is open.",
+        "screenshot": "screenshots/gta6-card-vice-city-manatees-030.webp"
+    },
+    {
+        "id": "random-event-654",
+        "kind": "event",
+        "x": 306.15625,
+        "y": 382.78125,
+        "name": "Carjacking at Gunpoint",
+        "type": "Random event",
+        "description": "A woman holds you up at gunpoint to take your vehicle.",
+        "screenshot": "screenshots/gta6-random-event-654.webp"
+    },
+    {
+        "id": "easter-egg-148",
+        "kind": "other",
+        "x": 282.96875,
+        "y": 494.53125,
+        "name": "Four Cats in a Garage",
+        "type": "Easter Egg",
+        "description": "Four cats hang out in this garage.",
+        "screenshot": "screenshots/gta6-easter-egg-148.webp"
+    },
+    {
+        "id": "random-event-655",
+        "kind": "event",
+        "x": 462.5,
+        "y": 400.625,
+        "name": "Plane Crash",
+        "type": "Random event",
+        "description": "A plane crashes and explodes here.",
+        "screenshot": "screenshots/gta6-random-event-655.webp"
+    },
+    {
+        "id": "armor-spawn-002",
+        "kind": "other",
+        "x": 425.734375,
+        "y": 714.89375,
+        "name": "Body Armor (Dexter's bed)",
+        "type": "Armor Spawn",
+        "description": "On Dexter's bed.",
+        "screenshot": "screenshots/gta6-armor-spawn-002.webp"
+    },
+    {
+        "id": "yellow-loot-box-701",
+        "kind": "other",
+        "x": 488.5625,
+        "y": 518.84375,
+        "name": "Yellow Loot Box (rooftop hut)",
+        "type": "Yellow Loot Box",
+        "description": "Use the ladder or the stairs near the bank to reach the rooftop.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-701.webp"
+    },
+    {
+        "id": "vehicle-spawn-251",
+        "kind": "vehicle",
+        "x": 301.75,
+        "y": 518.53125,
+        "name": "Pegassi Vitello",
+        "type": "Standout vehicle",
+        "description": "Parked in a driveway, left of The House in Gold.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-251.webp"
+    },
+    {
+        "id": "yellow-loot-box-702",
+        "kind": "other",
+        "x": 396.5625,
+        "y": 337.125,
+        "name": "Yellow Loot Box (blue barrels)",
+        "type": "Yellow Loot Box",
+        "description": "On the blue barrels under the shelter. A member found $400 in it.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-702.webp"
+    },
+    {
+        "id": "hidden-package-293",
+        "kind": "package",
+        "x": 361.96875,
+        "y": 358.375,
+        "name": "EJ's Loot Bag",
+        "type": "Hidden package",
+        "description": "A loot bag with marked bills, near EJ's K17.",
+        "screenshot": "screenshots/gta6-hidden-package-293.webp"
+    },
+    {
+        "id": "vehicle-spawn-252",
+        "kind": "vehicle",
+        "x": 467.125,
+        "y": 428.125,
+        "name": "Ocelot Jugular",
+        "type": "Standout vehicle",
+        "description": "Parked on the driveway in front of the house.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-252.webp"
+    },
+    {
+        "id": "phone-store-004",
+        "kind": "shop",
+        "x": 423.75,
+        "y": 489.09375,
+        "name": "Primo Electronics",
+        "type": "Phone Store",
+        "description": "",
+        "screenshot": "screenshots/gta6-phone-store-004.webp"
+    },
+    {
+        "id": "yellow-loot-box-703",
+        "kind": "other",
+        "x": 434.53125,
+        "y": 703.40625,
+        "name": "Dolphin Mailbox",
+        "type": "Yellow Loot Box",
+        "description": "A pink dolphin mailbox in front of the house. Contents are random (a member found the Nicole card from the Delights set).",
+        "screenshot": "screenshots/gta6-yellow-loot-box-703.webp"
+    },
+    {
+        "id": "safe-313",
+        "kind": "safe",
+        "x": 411.34375,
+        "y": 379.65625,
+        "name": "Safe (Ambrosia Liquors)",
+        "type": "Safe",
+        "description": "No code needed. Holds about $1,200.",
+        "screenshot": "screenshots/gta6-safe-313.webp"
+    },
+    {
+        "id": "scoop-container-214",
+        "kind": "other",
+        "x": 401.75,
+        "y": 575.11875,
+        "name": "SCOOP Box (mechanic's workshop)",
+        "type": "Scoop Container",
+        "description": "On the wall inside the mechanic's workshop.",
+        "screenshot": "screenshots/gta6-scoop-container-214.webp"
+    },
+    {
+        "id": "yellow-loot-box-704",
+        "kind": "other",
+        "x": 449,
+        "y": 314.96875,
+        "name": "Yellow Loot Box (roadside)",
+        "type": "Yellow Loot Box",
+        "description": "By the roadside.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-704.webp"
+    },
+    {
+        "id": "yellow-loot-box-705",
+        "kind": "other",
+        "x": 558.4375,
+        "y": 561.65625,
+        "name": "Yellow Loot Box (large pier)",
+        "type": "Yellow Loot Box",
+        "description": "On the large pier. Contents are random (a member found the Katie K. card).",
+        "screenshot": "screenshots/gta6-yellow-loot-box-705.webp"
+    },
+    {
+        "id": "random-event-656",
+        "kind": "event",
+        "x": 490.125,
+        "y": 475.40625,
+        "name": "ATM Robbery (two brothers)",
+        "type": "Random event",
+        "description": "Two brothers rip an ATM out of the wall with a truck and start fighting over the cash. If you ask, they claim they work for the ATM repair company.",
+        "screenshot": "screenshots/gta6-random-event-656.webp"
+    },
+    {
+        "id": "magazine-141",
+        "kind": "magazine",
+        "x": 500.003125,
+        "y": 454.615625,
+        "name": "Tattoo Magazine (Electric Fang Tattoo)",
+        "type": "Magazine",
+        "description": "Tattoo book inside Electric Fang Tattoo.",
+        "screenshot": "screenshots/gta6-magazine-141.webp"
+    },
+    {
+        "id": "scoop-container-215",
+        "kind": "other",
+        "x": 450.875,
+        "y": 324.09375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "",
+        "screenshot": "screenshots/gta6-scoop-container-215.webp"
+    },
+    {
+        "id": "random-event-657",
+        "kind": "event",
+        "x": 367.59375,
+        "y": 742.0625,
+        "name": "Kingfishers Ambush on the Road",
+        "type": "Random event",
+        "description": "A dead deer lies on the road with two Kingfishers waiting nearby. Move the deer to trigger the ambush. Their truck holds cocaine, cash and a shotgun.",
+        "screenshot": "screenshots/gta6-random-event-657.webp"
+    },
+    {
+        "id": "yellow-loot-box-706",
+        "kind": "other",
+        "x": 422.8125,
+        "y": 707.75,
+        "name": "Walrus Mailbox",
+        "type": "Yellow Loot Box",
+        "description": "Punch the purple walrus mailbox to open it. Contents are random (a member found the Garth Baxton card).",
+        "screenshot": "screenshots/gta6-yellow-loot-box-706.webp"
+    },
+    {
+        "id": "random-event-658",
+        "kind": "event",
+        "x": 569.0625,
+        "y": 463.25,
+        "name": "Arrested Woman",
+        "type": "Random event",
+        "description": "Two cops arrest a woman and put her in their car. Steal the car, lose the cops, then free her.",
+        "screenshot": "screenshots/gta6-random-event-658.webp"
+    },
+    {
+        "id": "yellow-loot-box-707",
+        "kind": "other",
+        "x": 340.9375,
+        "y": 355.90625,
+        "name": "Yellow Loot Box (porch phone box)",
+        "type": "Yellow Loot Box",
+        "description": "A yellow phone box on the porch. A member found cash in it.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-707.webp"
+    },
+    {
+        "id": "yellow-loot-box-708",
+        "kind": "other",
+        "x": 571.790625,
+        "y": 494.15625,
+        "name": "Yellow Loot Box (garage desk)",
+        "type": "Yellow Loot Box",
+        "description": "On the desk inside the garage.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-708.webp"
+    },
+    {
+        "id": "random-event-659",
+        "kind": "event",
+        "x": 575.78125,
+        "y": 453.78125,
+        "name": "Paranoid Beggar",
+        "type": "Random event",
+        "description": "A beggar asks for money and says he is being followed. He gets shot and drops a ticket with a diagram on the back.",
+        "screenshot": "screenshots/gta6-random-event-659.webp"
+    },
+    {
+        "id": "easter-egg-149",
+        "kind": "other",
+        "x": 475.65625,
+        "y": 518.875,
+        "name": "President Russo's Bunkers: Jose Bermudez's Apartment",
+        "type": "Easter Egg",
+        "description": "Step 2 of the secret questline. After talking to Jose Bermudez, come to this motel: take the stairs on the right and open the second door. Search the room for the clues that lead to the bunker.",
+        "screenshot": "screenshots/gta6-easter-egg-149.webp"
+    },
+    {
+        "id": "vehicle-spawn-253",
+        "kind": "vehicle",
+        "x": 481.78125,
+        "y": 598.78125,
+        "name": "Dundreary Chino '65",
+        "type": "Standout vehicle",
+        "description": "A black and gold lowrider parked here.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-253.webp"
+    },
+    {
+        "id": "easter-egg-150",
+        "kind": "other",
+        "x": 315.90625,
+        "y": 725.75,
+        "name": "The Monsters Are Real (graffiti)",
+        "type": "Easter Egg",
+        "description": "\"The monsters are real\" written on the wall of the National Coast Guard station, next to the entrance.",
+        "screenshot": "screenshots/gta6-easter-egg-150.webp"
+    },
+    {
+        "id": "yellow-loot-box-709",
+        "kind": "other",
+        "x": 426.21875,
+        "y": 452.1875,
+        "name": "Yellow Loot Box (riverside shack)",
+        "type": "Yellow Loot Box",
+        "description": "By boat from Balsero toward Ambrosia: after the fourth bridge there is a shack on the right. Dock there: the box is on an oil drum by the fence.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-709.webp"
+    },
+    {
+        "id": "random-event-660",
+        "kind": "event",
+        "x": 311.5,
+        "y": 385.8125,
+        "name": "Homeless Stick-Up",
+        "type": "Random event",
+        "description": "A homeless man tries to rob you at gunpoint. Refuse and he runs off, saying he picked the wrong person again.",
+        "screenshot": "screenshots/gta6-random-event-660.webp"
+    },
+    {
+        "id": "yellow-loot-box-710",
+        "kind": "other",
+        "x": 572.09375,
+        "y": 493.28125,
+        "name": "Yellow Loot Box (top of the ladder)",
+        "type": "Yellow Loot Box",
+        "description": "Climb the ladder: the box is at the top. A member found cash in it.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-710.webp"
+    },
+    {
+        "id": "easter-egg-151",
+        "kind": "other",
+        "x": 516.1875,
+        "y": 346.15625,
+        "name": "President Russo's Bunkers: Sharktooth Island Bunker",
+        "type": "Easter Egg",
+        "description": "Step 3 of the secret questline. Hatch code 010317. Turn on the power, sit in the office chair and answer the phone, then follow the noise (Focus) to the radio and listen twice. Read the document in the office and open the safe with code 2975. It gives the code for the Big Pine bunker.",
+        "screenshot": "screenshots/gta6-easter-egg-151.webp"
+    },
+    {
+        "id": "vehicle-spawn-254",
+        "kind": "vehicle",
+        "x": 324.9375,
+        "y": 407.375,
+        "name": "Bravado Bison 900 '95",
+        "type": "Standout vehicle",
+        "description": "At the entrance of the camp.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-254.webp"
+    },
+    {
+        "id": "random-event-661",
+        "kind": "event",
+        "x": 476.28125,
+        "y": 476.59375,
+        "name": "Shootout Aftermath (crashed car)",
+        "type": "Random event",
+        "description": "You hear gunshots: three men run through the alley, two flee in cars, then the police arrive. A Benefactor has crashed into a light pole with two dead men inside.",
+        "screenshot": "screenshots/gta6-random-event-661.webp"
+    },
+    {
+        "id": "easter-egg-152",
+        "kind": "other",
+        "x": 407.65625,
+        "y": 316.96875,
+        "name": "Skydiving Accident",
+        "type": "Easter Egg",
+        "description": "A skydiver hangs from a tree on the cliff, tangled in his parachute.",
+        "screenshot": "screenshots/gta6-easter-egg-152.webp"
+    },
+    {
+        "id": "random-event-662",
+        "kind": "event",
+        "x": 314.71875,
+        "y": 407.375,
+        "name": "Woman Locked Out of Her Car",
+        "type": "Random event",
+        "description": "In the Pawn & Gun parking lot, a woman is locked out of her car. Use the slim jim to help her, or do as you please.",
+        "screenshot": "screenshots/gta6-random-event-662.webp"
+    },
+    {
+        "id": "random-event-663",
+        "kind": "event",
+        "x": 455.15625,
+        "y": 498.5625,
+        "name": "Dumpster Lawyer",
+        "type": "Random event",
+        "description": "A man climbs out of a dumpster and tells you he is a lawyer.",
+        "screenshot": "screenshots/gta6-random-event-663.webp"
+    },
+    {
+        "id": "clothing-pickups-011",
+        "kind": "other",
+        "x": 520.0625,
+        "y": 386.96875,
+        "name": "Scuba Gear (behind the house)",
+        "type": "Clothing Pickups",
+        "description": "At the back of the house.",
+        "screenshot": "screenshots/gta6-clothing-pickups-011.webp"
+    },
+    {
+        "id": "scoop-container-216",
+        "kind": "other",
+        "x": 468.375,
+        "y": 485.9375,
+        "name": "SCOOP Crate (storage area)",
+        "type": "Scoop Container",
+        "description": "A smaller crate inside the storage area.",
+        "screenshot": "screenshots/gta6-scoop-container-216.webp"
+    },
+    {
+        "id": "random-event-664",
+        "kind": "event",
+        "x": 476.53125,
+        "y": 471.15625,
+        "name": "Abandoned Car with Cocaine",
+        "type": "Random event",
+        "description": "A few men hang out by their car in front of the gun shop. When the police show up everyone runs: open the abandoned car's trunk for three cocaine bricks.",
+        "screenshot": "screenshots/gta6-random-event-664.webp"
+    },
+    {
+        "id": "hidden-package-294",
+        "kind": "package",
+        "x": 432.15,
+        "y": 585.159375,
+        "name": "Wallet (antenna mast)",
+        "type": "Hidden package",
+        "description": "Almost at the top of the antenna mast. Holds about $200.",
+        "screenshot": "screenshots/gta6-hidden-package-294.webp"
+    },
+    {
+        "id": "safe-314",
+        "kind": "safe",
+        "x": 497.53125,
+        "y": 455.40625,
+        "name": "Safe (first-floor office)",
+        "type": "Safe",
+        "description": "In the first-floor office. No code needed.",
+        "screenshot": "screenshots/gta6-safe-314.webp"
+    },
+    {
+        "id": "random-event-665",
+        "kind": "event",
+        "x": 313.71875,
+        "y": 401.859375,
+        "name": "Man Filling a Bathtub with Gasoline",
+        "type": "Random event",
+        "description": "A man fills a bathtub with gasoline in the back of his pickup. You can throw a cigarette in to light it.",
+        "screenshot": "screenshots/gta6-random-event-665.webp"
+    },
+    {
+        "id": "hidden-package-295",
+        "kind": "package",
+        "x": 462.671875,
+        "y": 420.009375,
+        "name": "Drugs (Mannequin House)",
+        "type": "Hidden package",
+        "description": "Enter through the back door (the front is locked). Pills in a bedroom and on the living room coffee table, weed in another room.",
+        "screenshot": "screenshots/gta6-hidden-package-295.webp"
+    },
+    {
+        "id": "hidden-package-296",
+        "kind": "package",
+        "x": 461.25,
+        "y": 421.28125,
+        "name": "Acid and Shrooms",
+        "type": "Hidden package",
+        "description": "Acid and shrooms inside the house.",
+        "screenshot": "screenshots/gta6-hidden-package-296.webp"
+    },
+    {
+        "id": "hidden-package-297",
+        "kind": "package",
+        "x": 459.53125,
+        "y": 422.21875,
+        "name": "Weed (garage shelf)",
+        "type": "Hidden package",
+        "description": "Open the garage door: a bag of weed is on the shelf with the tyres.",
+        "screenshot": "screenshots/gta6-hidden-package-297.webp"
+    },
+    {
+        "id": "yellow-loot-box-711",
+        "kind": "other",
+        "x": 441.8125,
+        "y": 689.96875,
+        "name": "Yellow Loot Box (L.S. Skinner Propane)",
+        "type": "Yellow Loot Box",
+        "description": "On a barrel in the L.S. Skinner Propane yard.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-711.webp"
+    },
+    {
+        "id": "meteorite-158",
+        "kind": "meteorite",
+        "x": 428.96875,
+        "y": 306.40625,
+        "name": "Meteorite Fragment (Mount Kalaga)",
+        "type": "Meteorite",
+        "description": "",
+        "screenshot": "screenshots/gta6-meteorite-158.webp"
+    },
+    {
+        "id": "landmark-059",
+        "kind": "building",
+        "x": 476.78125,
+        "y": 514.65625,
+        "name": "Vice City Courthouse",
+        "type": "Landmark",
+        "description": "Office of the county recorder and the parking violations bureau.",
+        "screenshot": "screenshots/gta6-landmark-059.webp"
+    },
+    {
+        "id": "landmark-060",
+        "kind": "building",
+        "x": 489.09375,
+        "y": 512.09375,
+        "name": "Vice-Dale County Courthouse",
+        "type": "Landmark",
+        "description": "",
+        "screenshot": "screenshots/gta6-landmark-060.webp"
+    },
+    {
+        "id": "random-event-666",
+        "kind": "event",
+        "x": 309.875,
+        "y": 408.84375,
+        "name": "Old Lady Mugger",
+        "type": "Random event",
+        "description": "An old lady on an electric scooter robs a tourist at gunpoint.",
+        "screenshot": "screenshots/gta6-random-event-666.webp"
+    },
+    {
+        "id": "vehicle-spawn-255",
+        "kind": "vehicle",
+        "x": 370.21875,
+        "y": 724.59375,
+        "name": "Vapid Reclaimer",
+        "type": "Standout vehicle",
+        "description": "A Vapid '70 Reclaimer spawns here.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-255.webp"
+    },
+    {
+        "id": "yellow-loot-box-712",
+        "kind": "other",
+        "x": 487.375,
+        "y": 621.875,
+        "name": "Yellow Loot Box (phone box)",
+        "type": "Yellow Loot Box",
+        "description": "In the phone box. Contents are random (a member found the Robbie Stine (Bronze) card).",
+        "screenshot": "screenshots/gta6-yellow-loot-box-712.webp"
+    },
+    {
+        "id": "car-meet-005",
+        "kind": "other",
+        "x": 482.59375,
+        "y": 462.875,
+        "name": "Car Meet: La Perle bar",
+        "type": "Car Meet",
+        "description": "Gang members show off tuned cars outside the bar.",
+        "screenshot": "screenshots/gta6-car-meet-005.webp"
+    },
+    {
+        "id": "scoop-container-217",
+        "kind": "other",
+        "x": 485.40625,
+        "y": 504.15625,
+        "name": "SCOOP Crate (construction site)",
+        "type": "Scoop Container",
+        "description": "In the corner of the construction site.",
+        "screenshot": "screenshots/gta6-scoop-container-217.webp"
+    },
+    {
+        "id": "car-meet-006",
+        "kind": "other",
+        "x": 471.40625,
+        "y": 477.34375,
+        "name": "Car Meet: La Perle house",
+        "type": "Car Meet",
+        "description": "More tuned cars spawn here at random.",
+        "screenshot": "screenshots/gta6-car-meet-006.webp"
+    },
+    {
+        "id": "vehicle-spawn-256",
+        "kind": "vehicle",
+        "x": 341.8125,
+        "y": 740.28125,
+        "name": "Western Cliffhanger '72",
+        "type": "Standout vehicle",
+        "description": "",
+        "screenshot": "screenshots/gta6-vehicle-spawn-256.webp"
+    },
+    {
+        "id": "easter-egg-153",
+        "kind": "other",
+        "x": 337.75,
+        "y": 606.375,
+        "name": "Sea Monster Graffiti",
+        "type": "Easter Egg",
+        "description": "Another message about a sea monster lurking in the ocean around Leonida, written on the wall.",
+        "screenshot": "screenshots/gta6-easter-egg-153.webp"
+    },
+    {
+        "id": "vehicle-spawn-257",
+        "kind": "vehicle",
+        "x": 317.6875,
+        "y": 728.625,
+        "name": "Classique Stallion '68",
+        "type": "Standout vehicle",
+        "description": "",
+        "screenshot": "screenshots/gta6-vehicle-spawn-257.webp"
+    },
+    {
+        "id": "random-event-667",
+        "kind": "event",
+        "x": 353,
+        "y": 736,
+        "name": "Carjacking Gone Wrong",
+        "type": "Random event",
+        "description": "A man shoots a driver to take his car. The trunk holds a load of cocaine.",
+        "screenshot": "screenshots/gta6-random-event-667.webp"
+    },
+    {
+        "id": "treasure-061",
+        "kind": "treasure",
+        "x": 433.90625,
+        "y": 732.0625,
+        "name": "Gold Doubloon",
+        "type": "Treasure",
+        "description": "West of the sunken fishing vessel, behind this rock formation, about 75 m from the front of the vessel.",
+        "screenshot": "screenshots/gta6-treasure-061.webp"
+    },
+    {
+        "id": "vehicle-spawn-258",
+        "kind": "vehicle",
+        "x": 283.796875,
+        "y": 504.028125,
+        "name": "Grotti Itali RSX",
+        "type": "Standout vehicle",
+        "description": "Parked in the driveway.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-258.webp"
+    },
+    {
+        "id": "vehicle-request-020",
+        "kind": "shop",
+        "x": 491.9375,
+        "y": 497.3125,
+        "name": "Grotti Itali RSX (Randy's request)",
+        "type": "Vehicle request",
+        "description": "Parked in front of the Nine1Nine nightclub across the main road.",
+        "screenshot": "screenshots/gta6-vehicle-request-020.webp"
+    },
+    {
+        "id": "vehicle-request-021",
+        "kind": "shop",
+        "x": 460.371875,
+        "y": 566.740625,
+        "name": "Pfister Growler (Randy's request)",
+        "type": "Vehicle request",
+        "description": "Parked in front of the dealership.",
+        "screenshot": "screenshots/gta6-vehicle-request-021.webp"
+    },
+    {
+        "id": "unique-weapon-093",
+        "kind": "weapon",
+        "x": 473.5,
+        "y": 459.90625,
+        "name": "Francisco's LMG 6",
+        "type": "Unique Weapon",
+        "description": "Unique machine gun, missable: pick it up from the ground next to the crashed truck during the Chapter 4 mission VCIA Takedown, after the truck crashes and Francisco is taken care of. Grab it before you finish Jason's part of the mission.",
+        "screenshot": "screenshots/gta6-unique-weapon-093.webp"
+    },
+    {
+        "id": "unique-weapon-094",
+        "kind": "weapon",
+        "x": 486.4375,
+        "y": 467.28125,
+        "name": "Tyrone's W-10",
+        "type": "Unique Weapon",
+        "description": "Unique weapon, a gift from Tyrone for clearing out the Kitty Litter operation. After Spin On This, Jason collects it at Tyrone's apartment in La Perle (side mission Collect Tyrone's Gift).",
+        "screenshot": "screenshots/gta6-unique-weapon-094.webp"
+    },
+    {
+        "id": "weapon-spawn-198",
+        "kind": "weapon",
+        "x": 390.5,
+        "y": 461.6875,
+        "name": "Heavy-Duty Blade",
+        "type": "Weapon pickup",
+        "description": "On a stranded boat, next to 3 half-kilos of cocaine.",
+        "screenshot": "screenshots/gta6-weapon-spawn-198.webp"
+    },
+    {
+        "id": "doubloon-083",
+        "kind": "other",
+        "x": 433.84375,
+        "y": 731.25,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "Go North-West of the sunken fishing vessel. Bit more west then North. 118 meters away from the front of the vessel in 2D perspective of the map",
+        "screenshot": "screenshots/gta6-doubloon-083.webp"
+    },
+    {
+        "id": "doubloon-084",
+        "kind": "other",
+        "x": 378.90625,
+        "y": 695.34375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "60 meters to the South-East of the Trolleys. Pinned from the middle of the 3 Trolleys. Dive under the rock structure from the southside.",
+        "screenshot": "screenshots/gta6-doubloon-084.webp"
+    },
+    {
+        "id": "meteorite-298",
+        "kind": "meteorite",
+        "x": 403.28125,
+        "y": 284.40625,
+        "name": "Meteorid",
+        "type": "Meteorite",
+        "description": "There's a meteorid in the small water tunnel",
+        "screenshot": "screenshots/gta6-meteorite-298.webp"
+    },
+    {
+        "id": "scoop-container-308",
+        "kind": "other",
+        "x": 379.21875,
+        "y": 505.9375,
+        "name": "Cocaine container",
+        "type": "Scoop Container",
+        "description": "2 bags of cocaine (400$ each)",
+        "screenshot": "screenshots/gta6-scoop-container-308.webp"
+    },
+    {
+        "id": "scoop-container-309",
+        "kind": "other",
+        "x": 574.15625,
+        "y": 456.9375,
+        "name": "Scoop container",
+        "type": "Scoop Container",
+        "description": "Scoop container with money in",
+        "screenshot": "screenshots/gta6-scoop-container-309.webp"
+    },
+    {
+        "id": "scoop-container-310",
+        "kind": "other",
+        "x": 480.03125,
+        "y": 476.125,
+        "name": "Scoop Molotov",
+        "type": "Scoop Container",
+        "description": "Inside the cargo container",
+        "screenshot": "screenshots/gta6-scoop-container-310.webp"
+    },
+    {
+        "id": "meteorite-299",
+        "kind": "meteorite",
+        "x": 418,
+        "y": 250.15625,
+        "name": "Meteorite",
+        "type": "Meteorite",
+        "description": "theres one up top and down low",
+        "screenshot": "screenshots/gta6-meteorite-299.webp"
+    },
+    {
+        "id": "meteorite-300",
+        "kind": "meteorite",
+        "x": 377.90625,
+        "y": 303.375,
+        "name": "Meteorito Monte Kalaga",
+        "type": "Meteorite",
+        "description": "Detrás de una silla",
+        "screenshot": "screenshots/gta6-meteorite-300.webp"
+    },
+    {
+        "id": "scoop-container-311",
+        "kind": "other",
+        "x": 408.90625,
+        "y": 675,
+        "name": "SCOOP Containers 12.5",
+        "type": "Scoop Container",
+        "description": "",
+        "screenshot": "screenshots/gta6-scoop-container-311.webp"
+    },
+    {
+        "id": "scoop-container-312",
+        "kind": "other",
+        "x": 573,
+        "y": 545.0625,
+        "name": "dalton dockyard",
+        "type": "Scoop Container",
+        "description": "jewelry",
+        "screenshot": "screenshots/gta6-scoop-container-312.webp"
+    },
+    {
+        "id": "meteorite-301",
+        "kind": "meteorite",
+        "x": 379.5,
+        "y": 312.84375,
+        "name": "Meteorite",
+        "type": "Meteorite",
+        "description": "A second meteorite near this location.",
+        "screenshot": "screenshots/gta6-meteorite-301.webp"
+    },
+    {
+        "id": "scoop-container-313",
+        "kind": "other",
+        "x": 496.375,
+        "y": 501.65625,
+        "name": "Loading bay box",
+        "type": "Scoop Container",
+        "description": "A scoop box that's right at the loading bay with cigars",
+        "screenshot": "screenshots/gta6-scoop-container-313.webp"
+    },
+    {
+        "id": "scoop-container-314",
+        "kind": "other",
+        "x": 421.375,
+        "y": 622.34375,
+        "name": "SCOOP Container (Torture Room)",
+        "type": "Scoop Container",
+        "description": "",
+        "screenshot": "screenshots/gta6-scoop-container-314.webp"
+    },
+    {
+        "id": "meteorite-302",
+        "kind": "meteorite",
+        "x": 410.625,
+        "y": 225.90625,
+        "name": "Meteorite",
+        "type": "Meteorite",
+        "description": "This meteorite is just on the east side of the shark cage. Right next to the shark knife that is on the west side of the shark cage.",
+        "screenshot": "screenshots/gta6-meteorite-302.webp"
+    },
+    {
+        "id": "scoop-container-315",
+        "kind": "other",
+        "x": 542.09375,
+        "y": 423.03125,
+        "name": "container with drugs",
+        "type": "Scoop Container",
+        "description": "need to push the oil bucket to get it",
+        "screenshot": "screenshots/gta6-scoop-container-315.webp"
+    },
+    {
+        "id": "scoop-container-316",
+        "kind": "other",
+        "x": 479.75,
+        "y": 306.125,
+        "name": "SCOOP Containers (behind the logs)",
+        "type": "Scoop Container",
+        "description": "In the sawmill behind the logs",
+        "screenshot": "screenshots/gta6-scoop-container-316.webp"
+    },
+    {
+        "id": "scoop-container-317",
+        "kind": "other",
+        "x": 459.153125,
+        "y": 587.296875,
+        "name": "Scoop container southside",
+        "type": "Scoop Container",
+        "description": "",
+        "screenshot": "screenshots/gta6-scoop-container-317.webp"
+    },
+    {
+        "id": "doubloon-085",
+        "kind": "other",
+        "x": 470.34375,
+        "y": 708.5,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "One of 5 gold doubloons around the underwater rocks near the wrecked freighter. Go to the rocks and sweep around with the metal detector to find them.",
+        "screenshot": "screenshots/gta6-doubloon-085.webp"
+    },
+    {
+        "id": "scoop-container-318",
+        "kind": "other",
+        "x": 395.53125,
+        "y": 535.75,
+        "name": "Scoop Crate",
+        "type": "Scoop Container",
+        "description": "On the barge, sticky bombs.",
+        "screenshot": "screenshots/gta6-scoop-container-318.webp"
+    },
+    {
+        "id": "scoop-container-319",
+        "kind": "other",
+        "x": 475.90625,
+        "y": 524.3125,
+        "name": "SCOOP Small Container",
+        "type": "Scoop Container",
+        "description": "Small box with speargun inside",
+        "screenshot": "screenshots/gta6-scoop-container-319.webp"
+    },
+    {
+        "id": "scoop-container-320",
+        "kind": "other",
+        "x": 350.171875,
+        "y": 437.375,
+        "name": "Scoop",
+        "type": "Scoop Container",
+        "description": "",
+        "screenshot": "screenshots/gta6-scoop-container-320.webp"
+    },
+    {
+        "id": "meteorite-303",
+        "kind": "meteorite",
+        "x": 357,
+        "y": 276.53125,
+        "name": "FeatherStone Islands",
+        "type": "Meteorite",
+        "description": "This location is on the island, positioned between a large rock and a smaller one, just to the right of the hook-shaped section.",
+        "screenshot": "screenshots/gta6-meteorite-303.webp"
+    },
+    {
+        "id": "scoop-container-321",
+        "kind": "other",
+        "x": 452.28125,
+        "y": 618.65625,
+        "name": "SCOOP Box",
+        "type": "Scoop Container",
+        "description": "Near the fence",
+        "screenshot": "screenshots/gta6-scoop-container-321.webp"
+    },
+    {
+        "id": "meteorite-304",
+        "kind": "meteorite",
+        "x": 337.59375,
+        "y": 316,
+        "name": "Meteorite",
+        "type": "Meteorite",
+        "description": "It's just above the train tunnel",
+        "screenshot": "screenshots/gta6-meteorite-304.webp"
+    },
+    {
+        "id": "meteorite-305",
+        "kind": "meteorite",
+        "x": 585.625,
+        "y": 565.65625,
+        "name": "Second meteorite",
+        "type": "Meteorite",
+        "description": "Second meteorite in a cove near the kraken area. I found 2 within 100 yards of eachothet",
+        "screenshot": "screenshots/gta6-meteorite-305.webp"
+    },
+    {
+        "id": "meteorite-306",
+        "kind": "meteorite",
+        "x": 412.46875,
+        "y": 244.0625,
+        "name": "Saint attaway islands",
+        "type": "Meteorite",
+        "description": "Cerca del agua sobre la arena",
+        "screenshot": "screenshots/gta6-meteorite-306.webp"
+    },
+    {
+        "id": "doubloon-086",
+        "kind": "other",
+        "x": 399.15625,
+        "y": 763.625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "Use the metal detector to find it.",
+        "screenshot": "screenshots/gta6-doubloon-086.webp"
+    },
+    {
+        "id": "doubloon-087",
+        "kind": "other",
+        "x": 396.59375,
+        "y": 764.03125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "Use the metal detector to find it.",
+        "screenshot": "screenshots/gta6-doubloon-087.webp"
+    },
+    {
+        "id": "scoop-container-322",
+        "kind": "other",
+        "x": 481.8125,
+        "y": 289.8125,
+        "name": "Scoop container(hard)",
+        "type": "Scoop Container",
+        "description": "On top of 3 other containers. Need helicopter to get to.",
+        "screenshot": "screenshots/gta6-scoop-container-322.webp"
+    },
+    {
+        "id": "scoop-container-323",
+        "kind": "other",
+        "x": 364.28125,
+        "y": 525.0625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Lot of Weapons, ammo, frag grenades and a body armour.",
+        "screenshot": "screenshots/gta6-scoop-container-323.webp"
+    },
+    {
+        "id": "meteorite-307",
+        "kind": "meteorite",
+        "x": 562.84375,
+        "y": 585.03125,
+        "name": "Meteorite",
+        "type": "Meteorite",
+        "description": "There is an additional meteorite further below the one found by the kraken.",
+        "screenshot": "screenshots/gta6-meteorite-307.webp"
+    },
+    {
+        "id": "scoop-container-324",
+        "kind": "other",
+        "x": 560.09375,
+        "y": 478.625,
+        "name": "Container car",
+        "type": "Scoop Container",
+        "description": "Carro dentro do conteiner",
+        "screenshot": "screenshots/gta6-scoop-container-324.webp"
+    },
+    {
+        "id": "meteorite-308",
+        "kind": "meteorite",
+        "x": 263.78125,
+        "y": 393.0625,
+        "name": "Meterorite at the bottom of the sea bed.",
+        "type": "Meteorite",
+        "description": "It's on the bottom of the sea bed just off a coral cliff.",
+        "screenshot": "screenshots/gta6-meteorite-308.webp"
+    },
+    {
+        "id": "meteorite-309",
+        "kind": "meteorite",
+        "x": 497.40625,
+        "y": 307.9375,
+        "name": "Meteorite next to one in pipe",
+        "type": "Meteorite",
+        "description": "Just to the east by the water next to the rocks",
+        "screenshot": "screenshots/gta6-meteorite-309.webp"
+    },
+    {
+        "id": "doubloon-088",
+        "kind": "other",
+        "x": 376.875,
+        "y": 695.09375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "Slightly southwest of the train trolley, off the edge of the rock edge and at the base in the shade of the cliff. Use the metal detector. (Note there is also one to the south east.",
+        "screenshot": "screenshots/gta6-doubloon-088.webp"
+    },
+    {
+        "id": "doubloon-089",
+        "kind": "other",
+        "x": 379.46875,
+        "y": 697.96875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "To the FAR SOUTH EAST of the train trolleys. Follow the base of the rock edge. NOTE: there are other doubloons nearby this location.",
+        "screenshot": "screenshots/gta6-doubloon-089.webp"
+    },
+    {
+        "id": "meteorite-310",
+        "kind": "meteorite",
+        "x": 379.25,
+        "y": 700.40625,
+        "name": "Meteorite",
+        "type": "Meteorite",
+        "description": "On top of a rock, to the FAR SOUTH of the train trolleys, follow the rock edge heading SOUTH WESTWARD",
+        "screenshot": "screenshots/gta6-meteorite-310.webp"
+    },
+    {
+        "id": "scoop-container-325",
+        "kind": "other",
+        "x": 515.34375,
+        "y": 410.6875,
+        "name": "SCOOP Box (Explosives)",
+        "type": "Scoop Container",
+        "description": "Found behind the truck closest to the building",
+        "screenshot": "screenshots/gta6-scoop-container-325.webp"
+    },
+    {
+        "id": "meteorite-311",
+        "kind": "meteorite",
+        "x": 538.40625,
+        "y": 339.75,
+        "name": "Meteorite",
+        "type": "Meteorite",
+        "description": "Deep Underwater Facility. Can be entered through the floor of the Facility.",
+        "screenshot": "screenshots/gta6-meteorite-311.webp"
+    },
+    {
+        "id": "scoop-container-326",
+        "kind": "other",
+        "x": 433.34375,
+        "y": 634.4375,
+        "name": "Scoop Box behind the house",
+        "type": "Scoop Container",
+        "description": "I found a grenade launcher here.",
+        "screenshot": "screenshots/gta6-scoop-container-326.webp"
+    },
+    {
+        "id": "meteorite-312",
+        "kind": "meteorite",
+        "x": 539.8125,
+        "y": 343.9375,
+        "name": "Meteorite",
+        "type": "Meteorite",
+        "description": "Underwater, Difficult to Pinpoint.",
+        "screenshot": "screenshots/gta6-meteorite-312.webp"
+    },
+    {
+        "id": "scoop-container-327",
+        "kind": "other",
+        "x": 460.71875,
+        "y": 489.03125,
+        "name": "Scoop Contanier (Chips)",
+        "type": "Scoop Container",
+        "description": "From the Boat South-East",
+        "screenshot": "screenshots/gta6-scoop-container-327.webp"
+    },
+    {
+        "id": "meteorite-313",
+        "kind": "meteorite",
+        "x": 241.84375,
+        "y": 722.4375,
+        "name": "Burg base meteorites",
+        "type": "Meteorite",
+        "description": "Two more meteorites to the north east of the burg base of the naturally formed rock shelving",
+        "screenshot": "screenshots/gta6-meteorite-313.webp"
+    },
+    {
+        "id": "meteorite-314",
+        "kind": "meteorite",
+        "x": 208.3125,
+        "y": 408.21875,
+        "name": "Meteorite fragment near Facility 3",
+        "type": "Meteorite",
+        "description": "West of facility, on the first seamount",
+        "screenshot": "screenshots/gta6-meteorite-314.webp"
+    },
+    {
+        "id": "scoop-container-328",
+        "kind": "other",
+        "x": 308.09375,
+        "y": 390.09375,
+        "name": "scoop box",
+        "type": "Scoop Container",
+        "description": "inside the aluminium and red garage",
+        "screenshot": "screenshots/gta6-scoop-container-328.webp"
+    },
+    {
+        "id": "meteorite-315",
+        "kind": "meteorite",
+        "x": 370.28125,
+        "y": 295.78125,
+        "name": "Meteorite Under Smoking Sticks",
+        "type": "Meteorite",
+        "description": "there is a meteorite here",
+        "screenshot": "screenshots/gta6-meteorite-315.webp"
+    },
+    {
+        "id": "meteorite-316",
+        "kind": "meteorite",
+        "x": 403.84375,
+        "y": 314.3125,
+        "name": "Météorite 120",
+        "type": "Meteorite",
+        "description": "On the border of the Small pond.",
+        "screenshot": "screenshots/gta6-meteorite-316.webp"
+    },
+    {
+        "id": "meteorite-317",
+        "kind": "meteorite",
+        "x": 260.875,
+        "y": 451.1875,
+        "name": "Seflie Circle Meteor",
+        "type": "Meteorite",
+        "description": "It is on the Circle under the girl twerking.",
+        "screenshot": "screenshots/gta6-meteorite-317.webp"
+    },
+    {
+        "id": "scoop-container-329",
+        "kind": "other",
+        "x": 384.78125,
+        "y": 512.4375,
+        "name": "SCOOP loot box",
+        "type": "Scoop Container",
+        "description": "behind some containers",
+        "screenshot": "screenshots/gta6-scoop-container-329.webp"
+    },
+    {
+        "id": "meteorite-318",
+        "kind": "meteorite",
+        "x": 283.90625,
+        "y": 634.25,
+        "name": "Meteorite North Leonida Bay",
+        "type": "Meteorite",
+        "description": "Behind the #Send Beer sign in the sand",
+        "screenshot": "screenshots/gta6-meteorite-318.webp"
+    },
+    {
+        "id": "meteorite-319",
+        "kind": "meteorite",
+        "x": 497.484375,
+        "y": 676.5,
+        "name": "Meteorite",
+        "type": "Meteorite",
+        "description": "North-northeast from Nuesta wreck",
+        "screenshot": "screenshots/gta6-meteorite-319.webp"
+    },
+    {
+        "id": "scoop-container-330",
+        "kind": "other",
+        "x": 350.34375,
+        "y": 610.5625,
+        "name": "cocaine",
+        "type": "Scoop Container",
+        "description": "on the left as you enter",
+        "screenshot": "screenshots/gta6-scoop-container-330.webp"
+    },
+    {
+        "id": "scoop-container-331",
+        "kind": "other",
+        "x": 342.9375,
+        "y": 297.5625,
+        "name": "SCOOP Container (Cocaine)",
+        "type": "Scoop Container",
+        "description": "Scoop box",
+        "screenshot": "screenshots/gta6-scoop-container-331.webp"
+    },
+    {
+        "id": "scoop-container-332",
+        "kind": "other",
+        "x": 528.0625,
+        "y": 534.53125,
+        "name": "3x SCOOP Containers",
+        "type": "Scoop Container",
+        "description": "There’s 3 here, you can see them all from the road. All the workers and security guards will attack you.",
+        "screenshot": "screenshots/gta6-scoop-container-332.webp"
+    },
+    {
+        "id": "scoop-container-333",
+        "kind": "other",
+        "x": 275.4375,
+        "y": 351.0625,
+        "name": "L33F JO3N1N",
+        "type": "Scoop Container",
+        "description": "3 ATMs in the container.",
+        "screenshot": "screenshots/gta6-scoop-container-333.webp"
+    },
+    {
+        "id": "scoop-container-334",
+        "kind": "other",
+        "x": 300.4375,
+        "y": 438.625,
+        "name": "SCOOP Crate (Sticky Bombs)",
+        "type": "Scoop Container",
+        "description": "Found in the back of the garage",
+        "screenshot": "screenshots/gta6-scoop-container-334.webp"
+    },
+    {
+        "id": "scoop-container-335",
+        "kind": "other",
+        "x": 320.8125,
+        "y": 348.65625,
+        "name": "Sticky Bombs SCOOP Box",
+        "type": "Scoop Container",
+        "description": "SCOOP Container that holds sticky bombs",
+        "screenshot": "screenshots/gta6-scoop-container-335.webp"
+    },
+    {
+        "id": "scoop-container-336",
+        "kind": "other",
+        "x": 465.53125,
+        "y": 491.78125,
+        "name": "Scoop Container (Over River Scrapyard)",
+        "type": "Scoop Container",
+        "description": "Contains a Dinka Donk Verus",
+        "screenshot": "screenshots/gta6-scoop-container-336.webp"
+    },
+    {
+        "id": "scoop-container-337",
+        "kind": "other",
+        "x": 541.90625,
+        "y": 423.25,
+        "name": "Scoop container",
+        "type": "Scoop Container",
+        "description": "",
+        "screenshot": "screenshots/gta6-scoop-container-337.webp"
+    },
+    {
+        "id": "meteorite-320",
+        "kind": "meteorite",
+        "x": 478.84375,
+        "y": 445.875,
+        "name": "(trash)",
+        "type": "Meteorite",
+        "description": "In the trash at the top of the second highest mountain.",
+        "screenshot": "screenshots/gta6-meteorite-320.webp"
+    },
+    {
+        "id": "scoop-container-338",
+        "kind": "other",
+        "x": 482.40625,
+        "y": 472.90625,
+        "name": "Scoop Container",
+        "type": "Scoop Container",
+        "description": "Behind the building across the street from Aunt Zolas Soul Food",
+        "screenshot": "screenshots/gta6-scoop-container-338.webp"
+    },
+    {
+        "id": "doubloon-090",
+        "kind": "other",
+        "x": 472.09375,
+        "y": 707.625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "Another Gold Doubloon very close to the previous one. Keep scanning.",
+        "screenshot": "screenshots/gta6-doubloon-090.webp"
+    },
+    {
+        "id": "meteorite-321",
+        "kind": "meteorite",
+        "x": 311.4375,
+        "y": 541.40625,
+        "name": "Meteorite",
+        "type": "Meteorite",
+        "description": "Located on at the base of a wooden pole",
+        "screenshot": "screenshots/gta6-meteorite-321.webp"
+    },
+    {
+        "id": "doubloon-091",
+        "kind": "other",
+        "x": 264.4375,
+        "y": 498.09375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "Use metal detector",
+        "screenshot": "screenshots/gta6-doubloon-091.webp"
+    },
+    {
+        "id": "doubloon-092",
+        "kind": "other",
+        "x": 431.875,
+        "y": 731,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "Hard to pinpoint: use the metal detector around here.",
+        "screenshot": "screenshots/gta6-doubloon-092.webp"
+    },
+    {
+        "id": "scoop-container-339",
+        "kind": "other",
+        "x": 458.9375,
+        "y": 586.8125,
+        "name": "Scoop",
+        "type": "Scoop Container",
+        "description": "It's North East of Mall. Found money and Yellow box in the back of container.",
+        "screenshot": "screenshots/gta6-scoop-container-339.webp"
+    },
+    {
+        "id": "meteorite-322",
+        "kind": "meteorite",
+        "x": 402.28125,
+        "y": 272.5,
+        "name": "Machine Meteorite",
+        "type": "Meteorite",
+        "description": "",
+        "screenshot": "screenshots/gta6-meteorite-322.webp"
+    },
+    {
+        "id": "scoop-container-340",
+        "kind": "other",
+        "x": 442.125,
+        "y": 601.65625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Under the overpass, near the yellow shipping containers.",
+        "screenshot": "screenshots/gta6-scoop-container-340.webp"
+    },
+    {
+        "id": "scoop-container-341",
+        "kind": "other",
+        "x": 448.15625,
+        "y": 606.375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Between Power Pole and Green Shipping Container",
+        "screenshot": "screenshots/gta6-scoop-container-341.webp"
+    },
+    {
+        "id": "scoop-container-342",
+        "kind": "other",
+        "x": 363.15625,
+        "y": 453.71875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "In the parking lot, in a pile of containers",
+        "screenshot": "screenshots/gta6-scoop-container-342.webp"
+    },
+    {
+        "id": "scoop-container-343",
+        "kind": "other",
+        "x": 390.240625,
+        "y": 576.128125,
+        "name": "Royal Sanchez",
+        "type": "Scoop Container",
+        "description": "Freight container with vehicle inside.",
+        "screenshot": "screenshots/gta6-scoop-container-343.webp"
+    },
+    {
+        "id": "scoop-container-344",
+        "kind": "other",
+        "x": 515.5,
+        "y": 377.09375,
+        "name": "SCOOP Box (Explosives)",
+        "type": "Scoop Container",
+        "description": "Behind the building next to some pavers",
+        "screenshot": "screenshots/gta6-scoop-container-344.webp"
+    },
+    {
+        "id": "scoop-container-345",
+        "kind": "other",
+        "x": 430.875,
+        "y": 593.59375,
+        "name": "Scoop Wood Box",
+        "type": "Scoop Container",
+        "description": "Random loot inside.",
+        "screenshot": "screenshots/gta6-scoop-container-345.webp"
+    },
+    {
+        "id": "vice-city-portal-001",
+        "kind": "other",
+        "x": 429.1875,
+        "y": 700.4375,
+        "name": "Badger R&D Tower",
+        "type": "Vice City Portal",
+        "description": "Start here. The tall radio tower in Key Lento: climb to the room near the top (LPL and JoySystem posters), switch the power box on, then press the button next to the TV until the neon Malibu sign plays. Then head to substation 1.",
+        "screenshot": "screenshots/gta6-vice-city-portal-001.webp"
+    },
+    {
+        "id": "vice-city-portal-002",
+        "kind": "other",
+        "x": 482.625,
+        "y": 532.375,
+        "name": "LPL Substation 01 (L)",
+        "type": "Vice City Portal",
+        "description": "Downtown Vice City, under the overpass junction. Press the button marked D.",
+        "screenshot": "screenshots/gta6-vice-city-portal-002.webp"
+    },
+    {
+        "id": "vice-city-portal-003",
+        "kind": "other",
+        "x": 427.3125,
+        "y": 481.59375,
+        "name": "LPL Substation 02 (iF)",
+        "type": "Vice City Portal",
+        "description": "Balsero, by the Ron gas station near the South Kelly County line. Press the button marked D.",
+        "screenshot": "screenshots/gta6-vice-city-portal-003.webp"
+    },
+    {
+        "id": "vice-city-portal-004",
+        "kind": "other",
+        "x": 447.625,
+        "y": 687.8125,
+        "name": "LPL Substation 03 (Ei)",
+        "type": "Vice City Portal",
+        "description": "Key Lento, just north of the scuba shop. You have to break in and it sets off an alarm, so be quick. Press the button marked with a dot.",
+        "screenshot": "screenshots/gta6-vice-city-portal-004.webp"
+    },
+    {
+        "id": "vice-city-portal-005",
+        "kind": "other",
+        "x": 544.625,
+        "y": 441.28125,
+        "name": "LPL Substation 04 (S)",
+        "type": "Vice City Portal",
+        "description": "Small building on the north side of Penmarch Isle. Press the button marked A.",
+        "screenshot": "screenshots/gta6-vice-city-portal-005.webp"
+    },
+    {
+        "id": "vice-city-portal-006",
+        "kind": "other",
+        "x": 493.03125,
+        "y": 464,
+        "name": "LPL Substation 05 (P)",
+        "type": "Vice City Portal",
+        "description": "Crosstown, northeast of Tyrone. Use the levers on the outside wall, not the panel inside, and pull the one marked with a dot. Expect an alarm.",
+        "screenshot": "screenshots/gta6-vice-city-portal-006.webp"
+    },
+    {
+        "id": "vice-city-portal-007",
+        "kind": "other",
+        "x": 309,
+        "y": 403.5,
+        "name": "LPL Substation 06 (A)",
+        "type": "Vice City Portal",
+        "description": "Port Gellhorn, two blocks north of Moses' workshop. Pull the outdoor lever marked A.",
+        "screenshot": "screenshots/gta6-vice-city-portal-007.webp"
+    },
+    {
+        "id": "vice-city-portal-008",
+        "kind": "other",
+        "x": 443.46875,
+        "y": 617.84375,
+        "name": "LPL Substation 07 (Ss)",
+        "type": "Vice City Portal",
+        "description": "East edge of Hamlet, behind the Big Shots gun store. The switchboard is in the small building east of the substation: press A.",
+        "screenshot": "screenshots/gta6-vice-city-portal-008.webp"
+    },
+    {
+        "id": "vice-city-portal-009",
+        "kind": "other",
+        "x": 534.75,
+        "y": 554.5,
+        "name": "LPL Substation 08 (iN)",
+        "type": "Vice City Portal",
+        "description": "Gloriana Key water treatment plant: the small electrical building on the southeast side (drive through the fence). Press A, then leave before the police arrive.",
+        "screenshot": "screenshots/gta6-vice-city-portal-009.webp"
+    },
+    {
+        "id": "vice-city-portal-010",
+        "kind": "other",
+        "x": 418.40625,
+        "y": 611,
+        "name": "LPL Substation 09 (G)",
+        "type": "Vice City Portal",
+        "description": "West side of Hamlet, north of Boone Speedway. The levers are at the back: pull the one marked with a dot.",
+        "screenshot": "screenshots/gta6-vice-city-portal-010.webp"
+    },
+    {
+        "id": "vice-city-portal-011",
+        "kind": "other",
+        "x": 309.34375,
+        "y": 426.84375,
+        "name": "LPL Substation 10 (Me)",
+        "type": "Vice City Portal",
+        "description": "Outside Gellhorn Raceway, northwest of Whisler Motorsport. Pull the lever marked W.",
+        "screenshot": "screenshots/gta6-vice-city-portal-011.webp"
+    },
+    {
+        "id": "vice-city-portal-012",
+        "kind": "other",
+        "x": 423.6875,
+        "y": 624.09375,
+        "name": "LPL Substation 11 (B)",
+        "type": "Vice City Portal",
+        "description": "South edge of Hamlet, west of the thrift store and pawn shop. Pull the outside lever marked D.",
+        "screenshot": "screenshots/gta6-vice-city-portal-012.webp"
+    },
+    {
+        "id": "vice-city-portal-013",
+        "kind": "other",
+        "x": 394.5,
+        "y": 565.25,
+        "name": "LPL Substation 12 (Y)",
+        "type": "Vice City Portal",
+        "description": "Last substation: north Mariana County, south of Breakwater Quarry. Pull the lever under the Y, marked W. A text from an unknown number should follow; if it doesn't, a step was missed.",
+        "screenshot": "screenshots/gta6-vice-city-portal-013.webp"
+    },
+    {
+        "id": "vice-city-portal-014",
+        "kind": "other",
+        "x": 462.46875,
+        "y": 624.25,
+        "name": "Reactor 2",
+        "type": "Vice City Portal",
+        "description": "Tortoise Head power station, east of Hamlet. After the \"U-235 REACTOR2 19-06\" text, come here as Jason between 19:00 and 06:00 (helipad, or over the fence at the back), look for the sparks and pull the lever left of the big door. The portal leads to the classic Malibu Club; Tommy Vercetti's shirt and the Malibu Zombie Bobber are the rewards.",
+        "screenshot": "screenshots/gta6-vice-city-portal-014.webp"
+    },
+    {
+        "id": "meteorite-159",
+        "kind": "meteorite",
+        "x": 481.75,
+        "y": 274.59375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-161",
+        "kind": "meteorite",
+        "x": 386.4375,
+        "y": 325.5,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-162",
+        "kind": "meteorite",
+        "x": 425.65625,
+        "y": 307.8125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-163",
+        "kind": "meteorite",
+        "x": 425.8125,
+        "y": 292.09375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-164",
+        "kind": "meteorite",
+        "x": 509.875,
+        "y": 327.75,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-165",
+        "kind": "meteorite",
+        "x": 466.84375,
+        "y": 726.78125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 39 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-166",
+        "kind": "meteorite",
+        "x": 396.6875,
+        "y": 307.125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-167",
+        "kind": "meteorite",
+        "x": 444.6875,
+        "y": 295.71875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-168",
+        "kind": "meteorite",
+        "x": 361.9375,
+        "y": 306.4375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-169",
+        "kind": "meteorite",
+        "x": 362.53125,
+        "y": 307.75,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-170",
+        "kind": "meteorite",
+        "x": 412.25,
+        "y": 321.03125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-171",
+        "kind": "meteorite",
+        "x": 372.59375,
+        "y": 271.0625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment lying on the ground.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-172",
+        "kind": "meteorite",
+        "x": 471.65625,
+        "y": 705.09375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 59 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-173",
+        "kind": "meteorite",
+        "x": 487.78125,
+        "y": 717.96875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 36 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-174",
+        "kind": "meteorite",
+        "x": 352.4375,
+        "y": 747.78125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 13 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-176",
+        "kind": "meteorite",
+        "x": 349.6875,
+        "y": 748.625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 28 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-177",
+        "kind": "meteorite",
+        "x": 274.6875,
+        "y": 532.15625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 13 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-178",
+        "kind": "meteorite",
+        "x": 276.21875,
+        "y": 528.09375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 16 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-179",
+        "kind": "meteorite",
+        "x": 296.84375,
+        "y": 608.4375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 49 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-180",
+        "kind": "meteorite",
+        "x": 274.15625,
+        "y": 569.65625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 29 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-181",
+        "kind": "meteorite",
+        "x": 275.375,
+        "y": 573.4375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 28 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-182",
+        "kind": "meteorite",
+        "x": 294.15625,
+        "y": 599.5,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 31 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-183",
+        "kind": "meteorite",
+        "x": 296.59375,
+        "y": 601.40625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 46 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-184",
+        "kind": "meteorite",
+        "x": 245.78125,
+        "y": 464.90625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 58 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-185",
+        "kind": "meteorite",
+        "x": 244.8125,
+        "y": 468.78125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 63 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-186",
+        "kind": "meteorite",
+        "x": 238.71875,
+        "y": 463.28125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 39 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-187",
+        "kind": "meteorite",
+        "x": 270.6875,
+        "y": 465.9375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 23 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-188",
+        "kind": "meteorite",
+        "x": 268.25,
+        "y": 466.59375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 17 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-189",
+        "kind": "meteorite",
+        "x": 267.71875,
+        "y": 468.09375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 23 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-190",
+        "kind": "meteorite",
+        "x": 265.5625,
+        "y": 500.6875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 20 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-191",
+        "kind": "meteorite",
+        "x": 249.25,
+        "y": 413.65625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 57 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-192",
+        "kind": "meteorite",
+        "x": 256.8125,
+        "y": 413.3125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 42 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-193",
+        "kind": "meteorite",
+        "x": 267.3125,
+        "y": 428.78125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 46 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-194",
+        "kind": "meteorite",
+        "x": 267.0625,
+        "y": 426.28125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 41 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-195",
+        "kind": "meteorite",
+        "x": 271.8125,
+        "y": 432.28125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 25 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-196",
+        "kind": "meteorite",
+        "x": 293.59375,
+        "y": 673.09375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 41 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-197",
+        "kind": "meteorite",
+        "x": 292.75,
+        "y": 675.75,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 37 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-198",
+        "kind": "meteorite",
+        "x": 291.4375,
+        "y": 675.75,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 35 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-199",
+        "kind": "meteorite",
+        "x": 324.09375,
+        "y": 740.5,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 71 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-200",
+        "kind": "meteorite",
+        "x": 324.15625,
+        "y": 738.8125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 41 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-201",
+        "kind": "meteorite",
+        "x": 328.84375,
+        "y": 742.375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 46 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-202",
+        "kind": "meteorite",
+        "x": 359.125,
+        "y": 686.84375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 37 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-203",
+        "kind": "meteorite",
+        "x": 360.9375,
+        "y": 689.625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 36 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-204",
+        "kind": "meteorite",
+        "x": 593.09375,
+        "y": 477.34375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 13 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-205",
+        "kind": "meteorite",
+        "x": 595.53125,
+        "y": 480,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 23 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-206",
+        "kind": "meteorite",
+        "x": 594.15625,
+        "y": 478.125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 16 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-207",
+        "kind": "meteorite",
+        "x": 594.34375,
+        "y": 476.5,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 23 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-208",
+        "kind": "meteorite",
+        "x": 575.78125,
+        "y": 418.5625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 22 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-209",
+        "kind": "meteorite",
+        "x": 576.53125,
+        "y": 422.25,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 68 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-210",
+        "kind": "meteorite",
+        "x": 574.65625,
+        "y": 422.46875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 18 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-211",
+        "kind": "meteorite",
+        "x": 574.375,
+        "y": 423.6875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 16 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-212",
+        "kind": "meteorite",
+        "x": 558.78125,
+        "y": 409.71875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 55 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-213",
+        "kind": "meteorite",
+        "x": 555.375,
+        "y": 406.46875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 44 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-214",
+        "kind": "meteorite",
+        "x": 561.28125,
+        "y": 410.09375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 62 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-215",
+        "kind": "meteorite",
+        "x": 310.84375,
+        "y": 621.59375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 43 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-216",
+        "kind": "meteorite",
+        "x": 303.375,
+        "y": 615.3125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 87 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-217",
+        "kind": "meteorite",
+        "x": 260.53125,
+        "y": 393.84375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 34 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-218",
+        "kind": "meteorite",
+        "x": 262.125,
+        "y": 393.84375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 46 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-219",
+        "kind": "meteorite",
+        "x": 264.4375,
+        "y": 393.78125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 43 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-220",
+        "kind": "meteorite",
+        "x": 233,
+        "y": 429.03125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 37 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-221",
+        "kind": "meteorite",
+        "x": 236.28125,
+        "y": 427.28125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 39 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-222",
+        "kind": "meteorite",
+        "x": 233.40625,
+        "y": 432.375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 33 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-223",
+        "kind": "meteorite",
+        "x": 340.875,
+        "y": 282.6875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 16 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-224",
+        "kind": "meteorite",
+        "x": 338.46875,
+        "y": 283.875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 20 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-225",
+        "kind": "meteorite",
+        "x": 369.59375,
+        "y": 252.71875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 16 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-226",
+        "kind": "meteorite",
+        "x": 369.6875,
+        "y": 249.71875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 28 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-227",
+        "kind": "meteorite",
+        "x": 373.84375,
+        "y": 238.90625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 39 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-228",
+        "kind": "meteorite",
+        "x": 374.71875,
+        "y": 233.625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 54 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-229",
+        "kind": "meteorite",
+        "x": 439.25,
+        "y": 235.03125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 28 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-230",
+        "kind": "meteorite",
+        "x": 444.8125,
+        "y": 231.78125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 40 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-231",
+        "kind": "meteorite",
+        "x": 449.6875,
+        "y": 240.59375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 18 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-232",
+        "kind": "meteorite",
+        "x": 367.3125,
+        "y": 752.40625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 30 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-233",
+        "kind": "meteorite",
+        "x": 363.8125,
+        "y": 751.59375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 30 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-234",
+        "kind": "meteorite",
+        "x": 369.0625,
+        "y": 754.15625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 53 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-235",
+        "kind": "meteorite",
+        "x": 275.03125,
+        "y": 551.4375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 46 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-236",
+        "kind": "meteorite",
+        "x": 272.8125,
+        "y": 553.0625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 66 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-237",
+        "kind": "meteorite",
+        "x": 271.78125,
+        "y": 549.21875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 43 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-238",
+        "kind": "meteorite",
+        "x": 286,
+        "y": 485.65625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 19 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-239",
+        "kind": "meteorite",
+        "x": 285.5625,
+        "y": 483.9375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 23 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-240",
+        "kind": "meteorite",
+        "x": 283.1875,
+        "y": 482.0625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 21 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-241",
+        "kind": "meteorite",
+        "x": 238.65625,
+        "y": 459.84375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 58 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-242",
+        "kind": "meteorite",
+        "x": 239.125,
+        "y": 458.9375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 24 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-243",
+        "kind": "meteorite",
+        "x": 252.59375,
+        "y": 483.25,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 61 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-244",
+        "kind": "meteorite",
+        "x": 255.78125,
+        "y": 483.4375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 49 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-245",
+        "kind": "meteorite",
+        "x": 257.125,
+        "y": 482.84375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 35 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-246",
+        "kind": "meteorite",
+        "x": 591.0625,
+        "y": 554.9375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 31 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-247",
+        "kind": "meteorite",
+        "x": 496.21875,
+        "y": 666.40625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 54 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-248",
+        "kind": "meteorite",
+        "x": 498.03125,
+        "y": 667.34375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 80 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-249",
+        "kind": "meteorite",
+        "x": 497.1875,
+        "y": 669.96875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 33 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-250",
+        "kind": "meteorite",
+        "x": 261.65625,
+        "y": 452.96875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 12 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-251",
+        "kind": "meteorite",
+        "x": 261.46875,
+        "y": 455.21875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 13 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-252",
+        "kind": "meteorite",
+        "x": 276.03125,
+        "y": 661.4375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 61 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-253",
+        "kind": "meteorite",
+        "x": 279.28125,
+        "y": 660.21875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 39 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-254",
+        "kind": "meteorite",
+        "x": 282.90625,
+        "y": 658.75,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 22 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-255",
+        "kind": "meteorite",
+        "x": 472.1875,
+        "y": 720.53125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 85 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-256",
+        "kind": "meteorite",
+        "x": 469.71875,
+        "y": 723.1875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 105 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-257",
+        "kind": "meteorite",
+        "x": 464.84375,
+        "y": 720.65625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 76 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-258",
+        "kind": "meteorite",
+        "x": 590.34375,
+        "y": 510.4375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 36 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-259",
+        "kind": "meteorite",
+        "x": 591.15625,
+        "y": 514.8125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 42 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-260",
+        "kind": "meteorite",
+        "x": 252.53125,
+        "y": 395.9375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 73 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-261",
+        "kind": "meteorite",
+        "x": 253.5625,
+        "y": 391.1875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 30 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-262",
+        "kind": "meteorite",
+        "x": 253.0625,
+        "y": 398.03125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 54 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-263",
+        "kind": "meteorite",
+        "x": 249.375,
+        "y": 386.65625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 39 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-264",
+        "kind": "meteorite",
+        "x": 238.71875,
+        "y": 440.9375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 24 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-265",
+        "kind": "meteorite",
+        "x": 236.75,
+        "y": 442.625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 20 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-266",
+        "kind": "meteorite",
+        "x": 233.03125,
+        "y": 442.0625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 22 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-267",
+        "kind": "meteorite",
+        "x": 234.1875,
+        "y": 440.625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 19 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-268",
+        "kind": "meteorite",
+        "x": 491,
+        "y": 289.6875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 25 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-269",
+        "kind": "meteorite",
+        "x": 490.90625,
+        "y": 271.71875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 16 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-270",
+        "kind": "meteorite",
+        "x": 355.3125,
+        "y": 254,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 26 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-271",
+        "kind": "meteorite",
+        "x": 365.59375,
+        "y": 239.96875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 56 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-272",
+        "kind": "meteorite",
+        "x": 282.375,
+        "y": 321.5,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 45 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-273",
+        "kind": "meteorite",
+        "x": 288.25,
+        "y": 311.71875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 39 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-274",
+        "kind": "meteorite",
+        "x": 345.40625,
+        "y": 749.6875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 19 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-275",
+        "kind": "meteorite",
+        "x": 277.5,
+        "y": 590.34375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 29 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-276",
+        "kind": "meteorite",
+        "x": 566.9375,
+        "y": 584.4375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 59 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-277",
+        "kind": "meteorite",
+        "x": 246.8125,
+        "y": 380.34375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 36 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-278",
+        "kind": "meteorite",
+        "x": 247.625,
+        "y": 382.75,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 63 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-279",
+        "kind": "meteorite",
+        "x": 242.0625,
+        "y": 720.09375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 21 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-280",
+        "kind": "meteorite",
+        "x": 539.34375,
+        "y": 347.0625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 44 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-281",
+        "kind": "meteorite",
+        "x": 210.84375,
+        "y": 406.59375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 16 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-282",
+        "kind": "meteorite",
+        "x": 274.5625,
+        "y": 659.6875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 65 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-283",
+        "kind": "meteorite",
+        "x": 369.53125,
+        "y": 689.1875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 68 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-284",
+        "kind": "meteorite",
+        "x": 365.78125,
+        "y": 695.625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 55 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-285",
+        "kind": "meteorite",
+        "x": 370.25,
+        "y": 704,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 50 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-286",
+        "kind": "meteorite",
+        "x": 559.59375,
+        "y": 413.03125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 44 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-287",
+        "kind": "meteorite",
+        "x": 561.75,
+        "y": 413.34375,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 42 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-288",
+        "kind": "meteorite",
+        "x": 307.6875,
+        "y": 610.90625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 63 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-289",
+        "kind": "meteorite",
+        "x": 250.875,
+        "y": 404.53125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 26 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-290",
+        "kind": "meteorite",
+        "x": 249.78125,
+        "y": 400.3125,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 24 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-291",
+        "kind": "meteorite",
+        "x": 411.65625,
+        "y": 227.96875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 62 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-292",
+        "kind": "meteorite",
+        "x": 316.5,
+        "y": 300.71875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 46 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-293",
+        "kind": "meteorite",
+        "x": 322.59375,
+        "y": 298.21875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 36 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-294",
+        "kind": "meteorite",
+        "x": 323.78125,
+        "y": 297.25,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 35 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-295",
+        "kind": "meteorite",
+        "x": 374.21875,
+        "y": 427.40625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 8 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-296",
+        "kind": "meteorite",
+        "x": 378.25,
+        "y": 427.0625,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 3 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "meteorite-297",
+        "kind": "meteorite",
+        "x": 382.8125,
+        "y": 427.875,
+        "name": "Meteorite Fragment",
+        "type": "Meteorite",
+        "description": "A meteorite fragment on the bottom, about 14 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-218",
+        "kind": "other",
+        "x": 357.78125,
+        "y": 521.15625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-220",
+        "kind": "other",
+        "x": 459.03125,
+        "y": 487.4375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-221",
+        "kind": "other",
+        "x": 435.375,
+        "y": 332.71875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-222",
+        "kind": "other",
+        "x": 441.84375,
+        "y": 591.4375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-223",
+        "kind": "other",
+        "x": 395.34375,
+        "y": 581.3125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-224",
+        "kind": "other",
+        "x": 418.21875,
+        "y": 416.09375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-225",
+        "kind": "other",
+        "x": 513.5,
+        "y": 445.9375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-226",
+        "kind": "other",
+        "x": 422.28125,
+        "y": 598.34375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-227",
+        "kind": "other",
+        "x": 352.625,
+        "y": 455.125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-228",
+        "kind": "other",
+        "x": 454.8125,
+        "y": 601.125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-229",
+        "kind": "other",
+        "x": 373.8125,
+        "y": 575.34375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-230",
+        "kind": "other",
+        "x": 439.1875,
+        "y": 490.59375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-231",
+        "kind": "other",
+        "x": 465.875,
+        "y": 595.0625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-232",
+        "kind": "other",
+        "x": 433.09375,
+        "y": 486.46875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-233",
+        "kind": "other",
+        "x": 350.625,
+        "y": 611.59375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-234",
+        "kind": "other",
+        "x": 507.40625,
+        "y": 540.09375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-235",
+        "kind": "other",
+        "x": 352.65625,
+        "y": 461.71875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-236",
+        "kind": "other",
+        "x": 424.09375,
+        "y": 602,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-237",
+        "kind": "other",
+        "x": 455.875,
+        "y": 449.34375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-238",
+        "kind": "other",
+        "x": 328.71875,
+        "y": 544.625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-239",
+        "kind": "other",
+        "x": 536.46875,
+        "y": 567.78125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-240",
+        "kind": "other",
+        "x": 468.59375,
+        "y": 512.90625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-241",
+        "kind": "other",
+        "x": 541.46875,
+        "y": 444.21875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-242",
+        "kind": "other",
+        "x": 401.375,
+        "y": 544.8125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-243",
+        "kind": "other",
+        "x": 454.875,
+        "y": 544,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-244",
+        "kind": "other",
+        "x": 354.4375,
+        "y": 426.84375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-245",
+        "kind": "other",
+        "x": 346.0625,
+        "y": 461.28125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-246",
+        "kind": "other",
+        "x": 504.5,
+        "y": 440.90625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-247",
+        "kind": "other",
+        "x": 337.90625,
+        "y": 345.3125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-248",
+        "kind": "other",
+        "x": 437.4375,
+        "y": 432.15625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-249",
+        "kind": "other",
+        "x": 356,
+        "y": 608.375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-250",
+        "kind": "other",
+        "x": 493.96875,
+        "y": 441.25,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-251",
+        "kind": "other",
+        "x": 448.625,
+        "y": 576.25,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-252",
+        "kind": "other",
+        "x": 468,
+        "y": 617.21875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-253",
+        "kind": "other",
+        "x": 449.65625,
+        "y": 498.25,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-254",
+        "kind": "other",
+        "x": 479.59375,
+        "y": 397.625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-255",
+        "kind": "other",
+        "x": 414.4375,
+        "y": 580.90625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-256",
+        "kind": "other",
+        "x": 413.5,
+        "y": 425.34375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-257",
+        "kind": "other",
+        "x": 476.40625,
+        "y": 525.21875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-258",
+        "kind": "other",
+        "x": 524.5625,
+        "y": 555.5625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-259",
+        "kind": "other",
+        "x": 562.15625,
+        "y": 540.28125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-260",
+        "kind": "other",
+        "x": 554.5,
+        "y": 494.90625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-261",
+        "kind": "other",
+        "x": 446.21875,
+        "y": 483.25,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-262",
+        "kind": "other",
+        "x": 356.4375,
+        "y": 615.25,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-263",
+        "kind": "other",
+        "x": 417.3125,
+        "y": 576.65625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-264",
+        "kind": "other",
+        "x": 218.40625,
+        "y": 427.75,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-265",
+        "kind": "other",
+        "x": 462.5625,
+        "y": 542.28125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-266",
+        "kind": "other",
+        "x": 317.34375,
+        "y": 397,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-267",
+        "kind": "other",
+        "x": 443.59375,
+        "y": 476.46875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-268",
+        "kind": "other",
+        "x": 442.25,
+        "y": 488.5625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-269",
+        "kind": "other",
+        "x": 355.9375,
+        "y": 461.4375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-272",
+        "kind": "other",
+        "x": 415.78125,
+        "y": 414.5625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-273",
+        "kind": "other",
+        "x": 530.09375,
+        "y": 550.21875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-274",
+        "kind": "other",
+        "x": 325.375,
+        "y": 530.53125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-275",
+        "kind": "other",
+        "x": 382.9375,
+        "y": 414.375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-276",
+        "kind": "other",
+        "x": 464.125,
+        "y": 537.1875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-277",
+        "kind": "other",
+        "x": 524,
+        "y": 523.34375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-278",
+        "kind": "other",
+        "x": 365.03125,
+        "y": 453.84375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-279",
+        "kind": "other",
+        "x": 316.09375,
+        "y": 723.90625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-280",
+        "kind": "other",
+        "x": 324.34375,
+        "y": 588.3125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-281",
+        "kind": "other",
+        "x": 451.65625,
+        "y": 639.65625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-282",
+        "kind": "other",
+        "x": 441.5,
+        "y": 688.84375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-283",
+        "kind": "other",
+        "x": 491.8125,
+        "y": 504.65625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-284",
+        "kind": "other",
+        "x": 422.5,
+        "y": 410.59375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-285",
+        "kind": "other",
+        "x": 323.65625,
+        "y": 443.78125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-286",
+        "kind": "other",
+        "x": 425.53125,
+        "y": 621.90625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-288",
+        "kind": "other",
+        "x": 383.96875,
+        "y": 497.3125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-289",
+        "kind": "other",
+        "x": 490.5,
+        "y": 392.15625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-290",
+        "kind": "other",
+        "x": 354.6875,
+        "y": 545.9375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-291",
+        "kind": "other",
+        "x": 484.8125,
+        "y": 305.375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-292",
+        "kind": "other",
+        "x": 316.9375,
+        "y": 528.78125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-293",
+        "kind": "other",
+        "x": 471.3125,
+        "y": 469.3125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-294",
+        "kind": "other",
+        "x": 439.53125,
+        "y": 485.1875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-295",
+        "kind": "other",
+        "x": 462.53125,
+        "y": 502.6875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-296",
+        "kind": "other",
+        "x": 444.84375,
+        "y": 497.75,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-297",
+        "kind": "other",
+        "x": 452.875,
+        "y": 581.28125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-298",
+        "kind": "other",
+        "x": 429.40625,
+        "y": 600.90625,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-299",
+        "kind": "other",
+        "x": 348.46875,
+        "y": 601.28125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-300",
+        "kind": "other",
+        "x": 333.4375,
+        "y": 596.34375,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-303",
+        "kind": "other",
+        "x": 474.65625,
+        "y": 605.25,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-305",
+        "kind": "other",
+        "x": 467.28125,
+        "y": 503.46875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "scoop-container-306",
+        "kind": "other",
+        "x": 400.1875,
+        "y": 266.6875,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-001",
+        "kind": "other",
+        "x": 508.34375,
+        "y": 299.8125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 92 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-005",
+        "kind": "other",
+        "x": 507.3125,
+        "y": 300.4375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 88 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-006",
+        "kind": "other",
+        "x": 531.65625,
+        "y": 353.65625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 11 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-007",
+        "kind": "other",
+        "x": 532.5625,
+        "y": 354.34375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 10 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-008",
+        "kind": "other",
+        "x": 540.09375,
+        "y": 364.9375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 19 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-009",
+        "kind": "other",
+        "x": 541.09375,
+        "y": 365.65625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 29 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-010",
+        "kind": "other",
+        "x": 552.3125,
+        "y": 385.59375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 55 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-011",
+        "kind": "other",
+        "x": 551.9375,
+        "y": 388.875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 12 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-012",
+        "kind": "other",
+        "x": 266.4375,
+        "y": 393.09375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 40 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-013",
+        "kind": "other",
+        "x": 257.03125,
+        "y": 396.125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 67 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-014",
+        "kind": "other",
+        "x": 257.40625,
+        "y": 407.90625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 51 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-015",
+        "kind": "other",
+        "x": 251.40625,
+        "y": 432.0625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 8 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-016",
+        "kind": "other",
+        "x": 587.46875,
+        "y": 445.5625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 6 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-017",
+        "kind": "other",
+        "x": 588.125,
+        "y": 447.03125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 9 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-018",
+        "kind": "other",
+        "x": 585.1875,
+        "y": 449.4375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 8 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-019",
+        "kind": "other",
+        "x": 586.25,
+        "y": 458.34375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 9 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-020",
+        "kind": "other",
+        "x": 254.78125,
+        "y": 466.78125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 42 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-021",
+        "kind": "other",
+        "x": 245.46875,
+        "y": 467.40625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 99 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-022",
+        "kind": "other",
+        "x": 260.09375,
+        "y": 469.0625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 24 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-023",
+        "kind": "other",
+        "x": 265.09375,
+        "y": 499.21875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 20 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-024",
+        "kind": "other",
+        "x": 271.40625,
+        "y": 513.1875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 20 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-025",
+        "kind": "other",
+        "x": 273.59375,
+        "y": 514.3125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 11 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-026",
+        "kind": "other",
+        "x": 592.125,
+        "y": 534.5,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 5 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-027",
+        "kind": "other",
+        "x": 588.5,
+        "y": 539.21875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 14 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-028",
+        "kind": "other",
+        "x": 286.125,
+        "y": 559.3125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 5 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-029",
+        "kind": "other",
+        "x": 285.34375,
+        "y": 564.1875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 4 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-030",
+        "kind": "other",
+        "x": 555.875,
+        "y": 571.71875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 14 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-031",
+        "kind": "other",
+        "x": 548.1875,
+        "y": 576.84375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 11 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-032",
+        "kind": "other",
+        "x": 546.875,
+        "y": 577.375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 6 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-033",
+        "kind": "other",
+        "x": 546.71875,
+        "y": 578.6875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 6 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-034",
+        "kind": "other",
+        "x": 543.96875,
+        "y": 582.28125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 3 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-035",
+        "kind": "other",
+        "x": 545.125,
+        "y": 583.21875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 8 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-036",
+        "kind": "other",
+        "x": 540.21875,
+        "y": 586.34375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 5 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-037",
+        "kind": "other",
+        "x": 307.40625,
+        "y": 586.9375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 3 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-039",
+        "kind": "other",
+        "x": 518.1875,
+        "y": 587.84375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 33 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-040",
+        "kind": "other",
+        "x": 517.25,
+        "y": 588.375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 35 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-043",
+        "kind": "other",
+        "x": 519.5,
+        "y": 589.125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 56 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-044",
+        "kind": "other",
+        "x": 498.875,
+        "y": 644.625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 70 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-045",
+        "kind": "other",
+        "x": 496.71875,
+        "y": 646.8125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 34 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-046",
+        "kind": "other",
+        "x": 498.25,
+        "y": 647.75,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 70 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-047",
+        "kind": "other",
+        "x": 496.25,
+        "y": 648,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 35 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-048",
+        "kind": "other",
+        "x": 295.3125,
+        "y": 648.59375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 5 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-049",
+        "kind": "other",
+        "x": 498.09375,
+        "y": 650.3125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 44 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-051",
+        "kind": "other",
+        "x": 499.3125,
+        "y": 651.75,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 81 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-052",
+        "kind": "other",
+        "x": 298.5,
+        "y": 652.5625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 20 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-053",
+        "kind": "other",
+        "x": 289.625,
+        "y": 655.71875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 34 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-054",
+        "kind": "other",
+        "x": 309.9375,
+        "y": 657.46875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 25 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-056",
+        "kind": "other",
+        "x": 485.21875,
+        "y": 664.53125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 27 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-057",
+        "kind": "other",
+        "x": 485.125,
+        "y": 665.6875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 27 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-058",
+        "kind": "other",
+        "x": 481.71875,
+        "y": 666.75,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 26 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-059",
+        "kind": "other",
+        "x": 461.4375,
+        "y": 682.21875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 24 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-061",
+        "kind": "other",
+        "x": 463.5,
+        "y": 686.375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 52 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-062",
+        "kind": "other",
+        "x": 473.90625,
+        "y": 688.3125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 23 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-063",
+        "kind": "other",
+        "x": 372.71875,
+        "y": 688.96875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 55 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-064",
+        "kind": "other",
+        "x": 475.15625,
+        "y": 688.96875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 21 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-065",
+        "kind": "other",
+        "x": 385.5,
+        "y": 705.625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 8 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-066",
+        "kind": "other",
+        "x": 469.25,
+        "y": 708.5,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 33 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-068",
+        "kind": "other",
+        "x": 387.25,
+        "y": 709.28125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 11 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-069",
+        "kind": "other",
+        "x": 374.96875,
+        "y": 709.34375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 9 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-070",
+        "kind": "other",
+        "x": 385,
+        "y": 719.5625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 5 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-071",
+        "kind": "other",
+        "x": 399.34375,
+        "y": 721.59375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 9 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-072",
+        "kind": "other",
+        "x": 430.6875,
+        "y": 728.71875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 14 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-073",
+        "kind": "other",
+        "x": 428.65625,
+        "y": 729.8125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 14 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-074",
+        "kind": "other",
+        "x": 432.96875,
+        "y": 730.40625,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 54 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-075",
+        "kind": "other",
+        "x": 401.65625,
+        "y": 732.78125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 12 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-076",
+        "kind": "other",
+        "x": 391.53125,
+        "y": 733.21875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon in shallow water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-077",
+        "kind": "other",
+        "x": 397.40625,
+        "y": 735.53125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 10 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-078",
+        "kind": "other",
+        "x": 406.53125,
+        "y": 752.21875,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 79 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-079",
+        "kind": "other",
+        "x": 395.375,
+        "y": 758.09375,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 7 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "doubloon-080",
+        "kind": "other",
+        "x": 399.15625,
+        "y": 761.8125,
+        "name": "Gold Doubloon",
+        "type": "Doubloon",
+        "description": "A gold doubloon on the sea floor, about 11 m under water.",
+        "screenshot": null
+    },
+    {
+        "id": "car-dealership-001",
+        "kind": "other",
+        "x": 494.8125,
+        "y": 466.625,
+        "name": "Status Auto Imports",
+        "type": "Car Dealership",
+        "description": "Luxury dealership with sports cars and exotics on display. Nobody will sell you one, but you can take one: scan the car with the WAiNK app, start it with the Key Cloner and leave by the south exit. A gang sometimes robs the place (random event \"Car Theft at Status Auto Imports\"). Also part of the Chapter 4 mission \"Company Cars\".",
+        "screenshot": null
+    },
+    {
+        "id": "car-dealership-002",
+        "kind": "other",
+        "x": 461.21875,
+        "y": 570.78125,
+        "name": "Übermacht Showroom",
+        "type": "Car Dealership",
+        "description": "Übermacht dealership in the round glass building. An Übermacht Sentinel '85 is on display inside.",
+        "screenshot": null
     }
 ]
