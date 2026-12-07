@@ -584,7 +584,7 @@
   "f": []
  },
  {
-  "merge_any": "xv17",
+  "merge_any": "o-vehicle-request-022",
   "n": "Truffade Thrax",
   "c": "veh_randy",
   "u": [
@@ -602,7 +602,7 @@
   "f": []
  },
  {
-  "merge_any": "xv8",
+  "merge_any": "o-vehicle-request-023",
   "n": "'64 Mamba GT",
   "c": "veh_randy",
   "u": [
@@ -2433,6 +2433,24 @@
   "f": []
  },
  {
+  "merge_any": "o-vehicle-spawn-292",
+  "n": "Gallivanter Baller ST-D",
+  "c": "veh_standout",
+  "u": [
+   [
+    "playstationtrophies.org",
+    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ],
+   [
+    "xboxachievements.com",
+    "https://www.xboxachievements.com/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ]
+  ],
+  "v": 2,
+  "fld": {},
+  "f": []
+ },
+ {
   "id": "xcr38-b222a",
   "n": "Lure Predator L35P",
   "c": "veh_standout",
@@ -2730,14 +2748,9 @@
   "f": []
  },
  {
-  "id": "xcr320-7481b",
-  "n": "Declasse Mamba GT",
-  "c": "veh_standout",
-  "r": 3,
-  "sub": "Редкая машина (по гайдам)",
-  "x": 450,
-  "y": 2505,
-  "t": "Mamba GT стоит у особняка в Лиф-Линкс; задание начинается со звонка Рэнди. Ключ клонировать нельзя: нужно вскрыть дом (Snap Gun) и взять ключ из чаши на столе за диваном. На машине трекер.",
+  "merge_any": "o-vehicle-request-023",
+  "n": "Declasse Mamba GT (Randy's call)",
+  "c": "veh_randy",
   "u": [
    [
     "atlassecrets.app",
@@ -2756,23 +2769,9 @@
     "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
    ]
   ],
-  "f": [
-   [
-    "Привязка на карте",
-    "район Leaf Links"
-   ],
-   [
-    "Расхождение в гайдах",
-    "встречаются и другие места появления — см. источники"
-   ]
-  ],
-  "s": [
-   "web"
-  ],
   "v": 3,
   "fld": {},
-  "force_new": 1,
-  "ap": 1
+  "f": []
  },
  {
   "merge_any": "i1091145",
@@ -4846,7 +4845,7 @@
   "ap": 1
  },
  {
-  "merge_any": "o-standout-vehicle-138",
+  "merge_any": "o-vehicle-spawn-283",
   "n": "Bravado Banshee",
   "c": "veh_standout",
   "u": [
@@ -5426,9 +5425,9 @@
   "f": []
  },
  {
-  "merge_any": "xv17",
+  "merge_any": "o-vehicle-spawn-060",
   "n": "Truffade Thrax",
-  "c": "veh_randy",
+  "c": "veh_standout",
   "u": [
    [
     "pushsquare.com",

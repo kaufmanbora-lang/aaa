@@ -264,5 +264,62 @@
     "символы монумента вместе с подсказками из других мест дают код 7304 — он открывает ритуальную комнату в хижине у Lake Tallaloko (после 2-й главы)"
    ]
   ]
+ },
+ {
+  "redirect": "xv8",
+  "to": "o-vehicle-request-023",
+  "note": "Mamba GT at the Leaf Links mansion: exact pin added upstream on 2026-12-06"
+ },
+ {
+  "redirect": "xv42",
+  "to": "o-wyman-car-010",
+  "note": "'64 Mamba GT wreck by the Thrillbilly Mud Club: exact Wyman part pin exists"
+ },
+ {
+  "redirect": "xv17",
+  "to": "o-vehicle-request-022",
+  "note": "Truffade Thrax on Dalton Island: exact pin added upstream on 2026-12-06"
+ },
+ {
+  "id": "xm-lc-postcard",
+  "n": "Открытка Liberty City в мотеле Starlet (намёк на GTA 7?)",
+  "c": "secret",
+  "r": 3,
+  "x": -5352,
+  "y": 3492,
+  "sub": "Пасхалка",
+  "s": [
+   "web"
+  ],
+  "v": 3,
+  "u": [
+   [
+    "dexerto.com",
+    "https://www.dexerto.com/gaming/gta-6-players-convinced-postcard-easter-egg-confirms-gta-7s-setting-3434279/"
+   ],
+   [
+    "rockstarintel.com",
+    "https://rockstarintel.com/first-potential-gta-7-liberty-city-hint-found-in-gta-vi/"
+   ],
+   [
+    "gta6track.com",
+    "https://www.gta6track.com/news/gta-6-liberty-city-postcard-starlet-motel-gta-7-theory"
+   ],
+   [
+    "3dmgame.com",
+    "https://en.3dmgame.com/news/12777"
+   ]
+  ],
+  "t": "На ресепшене мотеля Starlet, где Jason и Lucia живут во 2-й главе, за стойкой висит полка с ячейками для почты: в седьмой ячейке с номером 107 лежит открытка с видом Liberty City. Игроки считают это намёком на место действия GTA 7; Rockstar ничего не подтверждала, а Liberty City в игре упоминают часто.",
+  "f": [
+   [
+    "Привязка на карте",
+    "ресепшен Starlet Motel"
+   ],
+   [
+    "Когда",
+    "во 2-й главе, пока мотель служит убежищем"
+   ]
+  ]
  }
 ]

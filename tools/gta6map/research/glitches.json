@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-05",
+  "last_checked": "2026-12-07",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -70,6 +70,11 @@
     "date": "2026-12-05",
     "searches": 3,
     "result": "No update after 01.003.000. Stash bag duplication still reported working on that build (latest dated reports from 1 December); Rockstar has not commented. No new glitches or location-based secrets in the news. The open map now pins the whole Vice City portal chain (tower, 12 substations, Reactor 2), so the hand-made portal pin was folded into the exact one."
+   },
+   {
+    "date": "2026-12-07",
+    "searches": 4,
+    "result": "Covers 6 and 7 December. No update after 01.003.000 (a 6 December guide found no newer patch notes; 01.004.000 is only a fan wish list). Stash bag duplication still listed as working on 01.003.000; no dated report newer than early December. No change for the other glitches. New secret added to extras_manual.json: Liberty City postcard in slot 107 at the Starlet Motel reception (Dexerto, RockstarINTEL, gta6track, 3DM). Frampton bunker and the Kalaga dam controls were already on the open map."
    }
   ]
  },
@@ -349,7 +354,9 @@
     "https://www.gtaboom.com/the-gta-6-stash-money-glitch-still-works-after-update-5969",
     "https://vgtimes.com/gaming-news/176286-gta-6-money-duplication-glitch-still-works-after-latest-update.html",
     "https://www.player.one/gta-6-infinite-money-glitch-still-works-after-patch-how-duplicate-stash-bags-164683",
-    "https://en.gamegpu.com/news/igry/noyabrskij-patch-dlya-gta-6-ustranil-sotni-oshibok-no-ostavil-rabochim-bag-s-dublirovaniem-tsennosti-dobychi"
+    "https://en.gamegpu.com/news/igry/noyabrskij-patch-dlya-gta-6-ustranil-sotni-oshibok-no-ostavil-rabochim-bag-s-dublirovaniem-tsennosti-dobychi",
+    "https://endgametools.com/en/gta-6/news/gta-6-money-glitch",
+    "https://bromodding.com/gta-6-money-glitch/"
    ],
    "verified": true,
    "desc_ru": "Дюп сумки с добычей: держа заполненную сумку (Stash Bag), присядьте, выбросьте её через раздел предметов в колесе оружия и подберите снова, двигая только камеру, — по сообщениям, при каждом подборе к сумме добавляется исходная стоимость сумки. Трюк не привязан к месту: метка стоит у склада Apollo Aggregates, который советовали первые гайды (сам глитч с возрождением добычи на этом складе закрыт патчем 01.003.000). Пределы в гайдах расходятся — 8–12 повторов на сумку, потолок от $130 000 до $277 200 на сумку. Сумки затем продают скупщику. У части игроков трюк не выходит: пропадает подсказка подобрать сумку. Патч 01.003.000 от 30.11.2026 его не закрыл: несколько изданий проверили его после патча, на 02.12.2026 он работает.",

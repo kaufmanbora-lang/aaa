@@ -108,7 +108,7 @@ MAN = {
     ('c', 15): at(-7150, 620, 'богатые дома на севере Capri', 1), ('c', 16): at(-7180, 560, 'богатые дома на севере Capri', 1),
     ('c', 19): at(-7100, 480, 'общественные парковки на севере Capri', 1),
     ('c', 21): at(794, 464, 'у домов на Starfish Island', 1),
-    ('c', 24): A('Delamore Bridge', ap=1, where='особняк на Delamore Drive, Leaf Links'),
+    ('c', 24): {'merge': 'o-vehicle-request-023', 'x': 521, 'y': 2264, 'where': 'особняк в Leaf Links', 'ap': 1},
     ('c', 62): at(430, -420, 'контейнер в Port Vice City', 1),
     ('s', 11): at(1700, -1400, 'парковка за Dalton Island Club', 1),
     ('s', 19): at(520, 2640, 'причалы Leaf Links Country Club', 1),
@@ -193,7 +193,10 @@ def existing(name, p):
     if not p:
         return None
     if p.get('merge'):
-        return next((m for m in VEH if m['id'] == p['merge']), None)
+        hit = next((m for m in VEH if m['id'] == p['merge']), None)
+        if hit is not None:
+            return hit
+        # the pin this find was tied to by hand is gone (renamed or merged upstream): match it like any other find
     if 'wreck' in name.lower():
         # Wyman's wrecks: the open map pins every part exactly, so a guide's "wreck near X" belongs to the nearest part of that car
         model = next((w for w in ('transgressor', 'riata', 'mamba', 'kit car') if w in name.lower()), None)
