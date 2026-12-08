@@ -2984,40 +2984,18 @@
   "force_new": 1
  },
  {
-  "id": "xcr43-99d47",
+  "merge_any": "o-vehicle-spawn-389",
   "n": "Buckingham Valkyrie",
   "c": "veh_standout",
-  "r": 3,
-  "sub": "Редкая машина — один источник",
-  "x": -6950,
-  "y": -6391,
-  "t": "Военный вертолёт Buckingham Valkyrie, по данным одного источника, стоит на базе Mile Zero Air Station (Goose Key). Не подтверждено другими гайдами.",
   "u": [
    [
     "damnmodz.com",
     "https://damnmodz.com/wiki/gta-6/vehicles/police-cars/"
    ]
   ],
-  "f": [
-   [
-    "Привязка на карте",
-    "Mile Zero Air Station"
-   ],
-   [
-    "Расхождение в гайдах",
-    "встречаются и другие места появления — см. источники"
-   ],
-   [
-    "Проверка",
-    "место назвал только один источник — другие гайды его пока не подтверждают"
-   ]
-  ],
-  "s": [
-   "web"
-  ],
-  "v": 1,
+  "v": 2,
   "fld": {},
-  "force_new": 1
+  "f": []
  },
  {
   "id": "xcr44-83e72",
@@ -4209,40 +4187,6 @@
   "fld": {},
   "force_new": 1,
   "ic": "plane"
- },
- {
-  "id": "xar622",
-  "n": "Вертолёт: вертолётная площадка на севере Ambrosia",
-  "c": "veh_standout",
-  "r": 3,
-  "sub": "Место появления — модель в гайдах не названа",
-  "x": -2935,
-  "y": 4457,
-  "t": "Вертолёт в северной части Амброзии, округ Келли. Модель не указана, спавн не гарантирован.",
-  "u": [
-   [
-    "powerpyx.com",
-    "https://www.powerpyx.com/gta-6-helicopter-plane-locations/"
-   ],
-   [
-    "gta-xtreme.com",
-    "https://www.gta-xtreme.com/gta-6/locations/helicopters"
-   ]
-  ],
-  "f": [
-   [
-    "Привязка на карте",
-    "вертолётная площадка на севере Ambrosia"
-   ]
-  ],
-  "s": [
-   "web"
-  ],
-  "v": 3,
-  "fld": {},
-  "force_new": 1,
-  "ic": "heli",
-  "ap": 1
  },
  {
   "id": "xar634",

@@ -572,9 +572,10 @@ manual_path = os.path.join(HERE, 'extras_manual.json')      # finds added by han
 if not args.no_extras and os.path.exists(manual_path):
     _man = json.load(open(manual_path, encoding='utf8'))
     _redir = {e['redirect']: e['to'] for e in _man if e.get('redirect')}     # {"redirect": old research id, "to": map pin id}
+    _redir_text = {e['redirect'] for e in _man if e.get('redirect') and e.get('keep_text')}     # the guide text is fuller: keep it
     extras += [e for e in _man if not e.get('redirect')]
 else:
-    _redir = {}
+    _redir, _redir_text = {}, set()
 _by_id = {q['id']: q for q in derived + ign_markers}
 _any_id = {q['id']: q for q in derived + ign_markers + om_markers}
 _by_name = collections.defaultdict(list)
@@ -583,7 +584,10 @@ for q in om_markers + derived + ign_markers:
 final_extras, n_em = [], 0
 for e in extras:
     if e.get('id') in _redir and _redir[e['id']] in _any_id:
+        keep = e['id'] in _redir_text and e.get('t')
         e = dict(e, merge_any=_redir[e['id']])       # the open map now has this exact pin: fold the older guess into it
+        if keep:
+            e['set'] = {'t': e['t']}
     tgt = _by_id.get(e.get('merge')) if e.get('merge') else None
     if e.get('merge') and tgt is None:
         continue

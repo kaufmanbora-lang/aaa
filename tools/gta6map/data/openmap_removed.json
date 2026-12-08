@@ -55,5 +55,9 @@
   { "id": "magazine-101", "reason": "Duplicate of magazine-037 (same name and spot), added by a data sync" },
   { "id": "luxury-watch-037", "reason": "Duplicate of luxury-watch-017 (same name and spot), added by a data sync" },
   { "id": "magazine-091", "reason": "Duplicate of magazine-089 (same name and spot), added by a data sync" },
-  { "id": "meteorite-134", "reason": "Duplicate of meteorite-001 (under the dead tree, 0.36 map units away), added by a data sync" }
+  { "id": "meteorite-134", "reason": "Duplicate of meteorite-001 (under the dead tree, 0.36 map units away), added by a data sync" },
+  { "id": "collectible-card-115", "reason": "A yellow loot box, not a card (#137); now yellow-loot-box-9115" },
+  { "id": "unique-weapon-081", "reason": "Not in the game where shown (#141); gone from gtabase" },
+  { "id": "hidden-package-185", "reason": "Not in the game where shown (#148); gone from gtabase" },
+  { "id": "landmark-055", "reason": "Misplaced copy of landmark-062, IAA's Friends of Freedom (#149)" }
 ]

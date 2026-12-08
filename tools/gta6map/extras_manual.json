@@ -321,5 +321,23 @@
     "во 2-й главе, пока мотель служит убежищем"
    ]
   ]
+ },
+ {
+  "redirect": "xs12",
+  "to": "o-side-mission-039",
+  "keep_text": 1,
+  "note": "Circles of Hell house: exact side-mission pin added upstream on 2026-12-07"
+ },
+ {
+  "redirect": "xs50",
+  "to": "o-strangers-012",
+  "keep_text": 1,
+  "note": "Jose Bermudez at the Friends of Freedom memorial: exact pin added upstream"
+ },
+ {
+  "redirect": "xs0",
+  "to": "o-random-event-815",
+  "keep_text": 1,
+  "note": "UFO abduction start: exact abandoned-car pin added upstream"
  }
 ]

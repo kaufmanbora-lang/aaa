@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-07",
+  "last_checked": "2026-12-08",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -75,6 +75,11 @@
     "date": "2026-12-07",
     "searches": 4,
     "result": "Covers 6 and 7 December. No update after 01.003.000 (a 6 December guide found no newer patch notes; 01.004.000 is only a fan wish list). Stash bag duplication still listed as working on 01.003.000; no dated report newer than early December. No change for the other glitches. New secret added to extras_manual.json: Liberty City postcard in slot 107 at the Starlet Motel reception (Dexerto, RockstarINTEL, gta6track, 3DM). Frampton bunker and the Kalaga dam controls were already on the open map."
+   },
+   {
+    "date": "2026-12-08",
+    "searches": 3,
+    "result": "No update after 01.003.000 (no newer patch notes as of 6-7 December). Stash bag duplication still listed as working on that build by several guides dated up to about 7 December. No new glitches. Secrets in the news (alien bunker / UFO abduction, Liberty City postcard, Vice City portal) are already on the map."
    }
   ]
  },
