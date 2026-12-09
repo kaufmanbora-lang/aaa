@@ -381,6 +381,33 @@ FAMILY = {'veh_standout': VEHS, 'veh_randy': VEHS, 'veh_moses': VEHS, 'bank': ('
           'gas': ('gas', 'store'), 'wpickup': ('weapon',)}
 NAMED = set(VEHS) | {'weapon', 'valuable'}
 om_markers, om_ids, om_types = [], [], {}
+def lock_from_text(text):
+    """Lock, alarm and tracker facts a community hint states in plain words. Only unambiguous wording counts:
+    a "locked gate" or an "alarmed shutter" says nothing about the car itself."""
+    t = ' ' + (text or '').lower().replace('allarm', 'alarm') + ' '
+    out = {}
+    if re.search(r'key cloner', t):
+        out['Access'] = 'Key Cloner'
+    elif re.search(r'(?<!can be )(?<!be )\bunlocked\b(?! (here|after|by|when|in|once|at|during|via|through|for|if)\b)', t) \
+            and not re.search(r'unlocked (door|gate|garage|side|shutter)', t):
+        out['Access'] = 'Unlocked'
+    elif re.search(r'(^|[.;:!]\s*|\s)locked[,.;]', t) and not re.search(r'locked (gate|garage|door|shutter|room)', t):
+        out['Access'] = 'Locked'
+    if re.search(r'no alarm|no security', t):
+        out['Security'] = 'None'
+    elif re.search(r'\balarmed\b(?! (shutter|door|gate|garage|hangar|building|warehouse|house|shed))', t) or re.search(r'[,;]\s*alarm[,.;]', t):
+        out['Security'] = 'Alarmed'
+    if re.search(r'no tracker|without a tracker|not tracked', t):
+        out['Tracker'] = 'None'
+    elif re.search(r'advanced tracker', t):
+        out['Tracker'] = 'Advanced'
+    elif re.search(r'standard (gps )?tracker', t):
+        out['Tracker'] = 'Standard'
+    elif re.search(r'(has|with) a tracker', t):
+        out['Tracker'] = 'Tracker'
+    return out
+
+
 used_ign, n_merge, n_dup, dists = set(), 0, 0, []
 n_generic = 0
 
@@ -449,6 +476,10 @@ for l in OM:
         used_ign.add(mk['id']); n_merge += 1; dists.append(d)
         mk['s'].append('om')
         mk['_om'] = oid
+        if mk['c'] in VEHS:
+            for k, v in lock_from_text(text).items():
+                if not (mk.setdefault('_fld', {}).get(k) or '').strip('? '):
+                    mk['_fld'][k] = v
         if d >= 3.0:
             mk['v'] = 3      # the same thing pinned separately on two maps
         if mk['id'].startswith('k'):
@@ -493,6 +524,8 @@ for l in OM:
     mk = {'id': 'o-' + oid, 'c': cat, 'n': name, 'x': round(x), 'y': round(y), 'r': r, 's': ['om'], 'v': 2, '_om': oid, '_omfd': fd}
     if also_ign:
         mk['s'].append('ign'); mk['v'] = 3      # the same spot is marked on the IGN map too
+    if cat in VEHS and lock_from_text(text):
+        mk['_fld'] = lock_from_text(text)
     if sub:
         mk['sub'] = sub
     if facts:
