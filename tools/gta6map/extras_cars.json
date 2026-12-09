@@ -1032,6 +1032,32 @@
   "f": []
  },
  {
+  "merge_any": "o-wyman-car-009",
+  "n": "'64 Mamba GT — wreck (collapsed bridge)",
+  "c": "veh_randy",
+  "u": [
+   [
+    "pcgamer.com",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mamba-gt-locations/"
+   ],
+   [
+    "theclick.gg",
+    "https://www.theclick.gg/gta-6-mamba-gt-locations/"
+   ],
+   [
+    "pakgamershub.com",
+    "https://www.pakgamershub.com/unearthing-the-mamba-gt-a-complete-guide-to-wymans-final-classic-car-in-gta-6/"
+   ],
+   [
+    "gamesradar.com",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-mamba-gt-locations-wyman/"
+   ]
+  ],
+  "v": 3,
+  "fld": {},
+  "f": []
+ },
+ {
   "merge_any": "o-wyman-car-013",
   "n": "Reynolds Kit Car — wreck (Wild Hog Point container)",
   "c": "veh_randy",
@@ -2500,8 +2526,8 @@
   "c": "veh_standout",
   "r": 3,
   "sub": "Редкая машина (по гайдам)",
-  "x": 1737,
-  "y": 838,
+  "x": 1743,
+  "y": 770,
   "t": "На вертолётной площадке на крыше прибрежного отеля в Оушен-Бич стоит вертолёт — по одному источнику тёмный Buckingham SuperVolito, запертый. Спавн не гарантирован: площадка может быть пустой.",
   "u": [
    [

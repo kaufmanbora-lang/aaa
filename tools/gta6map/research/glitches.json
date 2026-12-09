@@ -2,7 +2,7 @@
  "meta": {
   "generated": "2026-11-24",
   "game": "Grand Theft Auto VI (PS5 / Xbox Series X|S), story mode, released 2026-11-19",
-  "latest_patch": "01.003.000 (2026-11-30)",
+  "latest_patch": "01.003.001 (2026-12-08)",
   "method": "40 web searches. Everything below is compiled from search-result summaries only; no source page was opened, so wording, dates and details were not checked against the pages themselves.",
   "status_rule": "working = reported working after 01.002.002, or not mentioned in any patch notes (see status_basis for which); patched = fixed in a named update; unclear = mixed or conflicting reports, or only a headline is known.",
   "status_basis_values": {
@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-09",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -80,6 +80,11 @@
     "date": "2026-12-08",
     "searches": 3,
     "result": "No update after 01.003.000 (no newer patch notes as of 6-7 December). Stash bag duplication still listed as working on that build by several guides dated up to about 7 December. No new glitches. Secrets in the news (alien bunker / UFO abduction, Liberty City postcard, Vice City portal) are already on the map."
+   },
+   {
+    "date": "2026-12-09",
+    "searches": 6,
+    "result": "New update 01.003.001 on 8 December (mission, autosave, wanted level and graphics fixes). Stash bag duplication marked patched: not in the notes, but several outlets could no longer reproduce it on PS5 and Xbox. Phone wall-clip glitch patched (map clipping with the phone is in the notes). No post-patch report on the Advanced Tracker bypass, Donnie's payment or the first-person garage trick. No new location-based secrets."
    }
   ]
  },
@@ -129,6 +134,18 @@
     "https://www.forbes.com/sites/paultassi/2026/11/30/new-gta-6-patch-notes-weather-progression-framerate-money-fixes/",
     "https://gamerant.com/gta-6-update-1-003-patch-notes/",
     "https://tech.yahoo.com/gaming/articles/gta-6-patch-removes-popular-163359759.html"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "version": "01.003.001 (1.0.3.1 on Xbox)",
+   "notes": "Third post-launch update, fixes only; Rockstar added the notes to the existing Title Update 930.087.001 support page. As relayed by outlets: 'Fully Catered' no longer appears twice in the mission list or crashes on completion; 'Power Play' lets you photograph the objective items and flip the whiteboard; 'The Cartel Heist' explosive bags no longer go missing from the van after dying; further autosave improvements; incorrect Wanted Level application; players no longer get stuck in Joey's Mod Shop; heat haze, merged or invisible character models and level-of-detail pop-in; map clipping when using the in-game phone; localisation issues; more crash fixes. NOT mentioned in the notes but reported by several outlets after hands-on tests: the stash bag duplication no longer works (the bag can still be dropped and picked up, its value no longer grows); the phone wall-clip routes are closed. Reported size about 600 MB on PS5 and 1.77 GB on Xbox Series X|S.",
+   "sources": [
+    "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/",
+    "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+    "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/",
+    "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
    ]
   }
  ],
@@ -340,11 +357,11 @@
    "spot": "Anywhere quiet. Guides use the Apollo Aggregates warehouse because the bags can be filled there.",
    "steps": "Hold a filled stash bag, crouch, drop the bag from the items side of the weapon wheel and pick it up again without moving the character. Each pickup is reported to add the bag's original value again. One guide uses two bags at once.",
    "gives": "Claims range from about $600,000 in under three minutes (two bags) to over $1.5 million in five minutes. Limits conflict between guides: about 8-12 repeats per bag; per-bag caps reported from about $130,000 (ComicBook) to $277,200 (Vice).",
-   "status": "working",
+   "status": "patched",
    "status_basis": "post_patch_reports",
    "last_confirmed": "2026-12-02",
    "version": "01.003.000",
-   "patched_in": null,
+   "patched_in": "01.003.001",
    "sources": [
     "https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/",
     "https://comicbook.com/gaming/news/ultra-fast-gta-6-stash-bag-money-glitch-lets-users-make-1-5-million-in-5-minutes/",
@@ -361,11 +378,15 @@
     "https://www.player.one/gta-6-infinite-money-glitch-still-works-after-patch-how-duplicate-stash-bags-164683",
     "https://en.gamegpu.com/news/igry/noyabrskij-patch-dlya-gta-6-ustranil-sotni-oshibok-no-ostavil-rabochim-bag-s-dublirovaniem-tsennosti-dobychi",
     "https://endgametools.com/en/gta-6/news/gta-6-money-glitch",
-    "https://bromodding.com/gta-6-money-glitch/"
+    "https://bromodding.com/gta-6-money-glitch/",
+    "https://www.gtaboom.com/update-1003001-rockstar-finally-fixed-the-gta-6-stash-bag-money-glitch-2640",
+    "https://www.vice.com/en/article/gta-6-update-1-003-001-money-glitch/",
+    "https://comicbook.com/gaming/news/new-gta-6-update-just-removed-the-games-infinite-money-glitch-but-players-are-already-scrambling-to-find-another/",
+    "https://sirusgaming.com/gta-6-update-1-0-3-1-patch-notes/"
    ],
    "verified": true,
    "desc_ru": "Дюп сумки с добычей: держа заполненную сумку (Stash Bag), присядьте, выбросьте её через раздел предметов в колесе оружия и подберите снова, двигая только камеру, — по сообщениям, при каждом подборе к сумме добавляется исходная стоимость сумки. Трюк не привязан к месту: метка стоит у склада Apollo Aggregates, который советовали первые гайды (сам глитч с возрождением добычи на этом складе закрыт патчем 01.003.000). Пределы в гайдах расходятся — 8–12 повторов на сумку, потолок от $130 000 до $277 200 на сумку. Сумки затем продают скупщику. У части игроков трюк не выходит: пропадает подсказка подобрать сумку. Патч 01.003.000 от 30.11.2026 его не закрыл: несколько изданий проверили его после патча, на 02.12.2026 он работает.",
-   "notes": "Added 2026-11-28 from search-result summaries of four outlets; no page was opened. One site (217gs.com) describes a different mechanism and a patch date that no other source repeats - not used. Yields are unverified claims."
+   "notes": "Added 2026-11-28 from search-result summaries of four outlets; no page was opened. One site (217gs.com) describes a different mechanism and a patch date that no other source repeats - not used. Yields are unverified claims. 2026-12-09: marked patched. Update 01.003.001 (8 December) does not list it, but hands-on tests by several outlets on PS5 and Xbox (GTA BOOM, VICE, Sirus Gaming, and per Stupid Dope also IGN, Insider Gaming and GamesRadar+) found the value no longer duplicates."
   },
   {
    "name": "Advanced Tracker bypass - Jason drives while Lucia leads",
@@ -401,11 +422,11 @@
    "spot": "No fixed place: any tight gap, e.g. between a parked car and a fence or wall, or a tight corner.",
    "steps": "Squeeze Jason into a tight gap between a parked car and a fence (or crouch into a tight corner, or park a car at an angle to narrow the gap), then take out the in-game phone. The character clips into the wall or drops through the map; there is no way back up, so save first and reload.",
    "gives": "Under-the-map / inside-wall access. Nothing in the results says it gets you into locked interiors.",
-   "status": "unclear",
+   "status": "patched",
    "status_basis": "not_in_patch_notes",
    "last_confirmed": null,
    "version": null,
-   "patched_in": null,
+   "patched_in": "01.003.001",
    "sources": [
     "https://beebom.com/gta-6-bugs-tracker/",
     "https://meowdb.com/gta6/glitches",
