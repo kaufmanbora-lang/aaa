@@ -311,6 +311,21 @@
  },
  {
   "k": "vehicle",
+  "n": "Buckingham Windsor Drop",
+  "t": "Buckingham Windsor Drop часто припаркован у входа в отель Y в Вашингтон-Бич. Спавн не гарантирован; по другому гайду машину чаще видят у отеля Ocean View в Оушен-Бич.",
+  "u": [
+   [
+    "playstationtrophies.org",
+    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ],
+   [
+    "xboxachievements.com",
+    "https://www.xboxachievements.com/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ]
+  ]
+ },
+ {
+  "k": "vehicle",
   "n": "Bravado Gauntlet Hellfire",
   "t": "Bravado Gauntlet Hellfire может стоять на многоуровневой парковке в квартале за отелем Ocean View, сразу за магазином Ferruccio Tucci. Спавн не гарантирован; другой гайд называет парковку бара Fin and Farm.",
   "u": [
@@ -332,21 +347,6 @@
    [
     "insider-gaming.com",
     "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
-   ]
-  ]
- },
- {
-  "k": "vehicle",
-  "n": "Buckingham Jubilee",
-  "t": "Buckingham Jubilee припаркован перед домом в жилом комплексе на северо-западе Белвилла (другой гайд пишет о доме на юге города). Машина из списка Рэнди; фиксированный спавн подтверждают не все источники.",
-  "u": [
-   [
-    "gameshorizon.com",
-    "https://gameshorizon.com/guides/gta-6-all-randys-wishlist-cars-locations/"
-   ],
-   [
-    "playstationtrophies.org",
-    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
    ]
   ]
  },
@@ -522,6 +522,17 @@
    [
     "game8.co",
     "https://game8.co/games/GTA-6/archives/638692"
+   ]
+  ]
+ },
+ {
+  "k": "vehicle",
+  "n": "Buckingham Windsor Drop",
+  "t": "Кабриолет Buckingham Windsor Drop может стоять у домов на берегу озера Таллалоко на востоке округа Ламмокс. Спавн не гарантирован.",
+  "u": [
+   [
+    "pushsquare.com",
+    "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
    ]
   ]
  },

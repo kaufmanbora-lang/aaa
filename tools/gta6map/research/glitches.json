@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-09",
+  "last_checked": "2026-12-10",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -85,6 +85,11 @@
     "date": "2026-12-09",
     "searches": 6,
     "result": "New update 01.003.001 on 8 December (mission, autosave, wanted level and graphics fixes). Stash bag duplication marked patched: not in the notes, but several outlets could no longer reproduce it on PS5 and Xbox. Phone wall-clip glitch patched (map clipping with the phone is in the notes). No post-patch report on the Advanced Tracker bypass, Donnie's payment or the first-person garage trick. No new location-based secrets."
+   },
+   {
+    "date": "2026-12-10",
+    "searches": 4,
+    "result": "No update after 01.003.001 (8 December). New money trick reported within hours of that patch by several outlets (Hand Over Bag twice from cover) - added as working. No post-patch report on the Advanced Tracker bypass or Donnie's payment. Secrets in the news (Scarface scene at the Sunlite Motel, radio-tower egg, Undead Nightmare painting) are already on the map."
    }
   ]
  },
@@ -410,6 +415,29 @@
    "verified": true,
    "desc_ru": "Обход красного (продвинутого) трекера: вскройте машину через Key Cloner, оставьте Jason ждать внутри, сядьте за Lucia в другую машину и прикажите Jason ехать следом. Пока он едет за вами, трекер, по сообщениям, не срабатывает даже на малой скорости — редкую машину можно довезти до Рэнди без погони. Работает ещё до того, как Рэнди открывает собственную услугу снятия продвинутого трекера. Трюк не привязан к месту: метка стоит у автосалона Рэнди, куда машины сдают. Скорее всего, это баг, который Rockstar может исправить.",
    "notes": "Added 2026-11-29 from search-result summaries; no page was opened. The claim that the tracker only checks the active player's speed is one site's guess about the mechanics, not confirmed."
+  },
+  {
+   "name": "Stash bag value doubling - Hand Over Bag twice from cover",
+   "kind": "duplication",
+   "region": "Not tied to one place: needs Jason and Lucia together, a filled stash bag and something to take cover against",
+   "area": "La Perle, Vice City (fence only)",
+   "landmark": "Tyrone's apartment (fence) - where stash bags are sold; the pin marks a place to cash in, not a required spot",
+   "spot": "Anywhere with cover.",
+   "steps": "With Jason and Lucia together and a filled stash bag, take cover and select 'Hand Over Bag' twice in a row; the bag's value is reported to double. Timing matters.",
+   "gives": "Guides claim millions in minutes once the timing is learned; unverified.",
+   "status": "working",
+   "status_basis": "post_patch_reports",
+   "last_confirmed": "2026-12-09",
+   "version": "01.003.001",
+   "patched_in": null,
+   "sources": [
+    "https://www.vice.com/en/article/gta-6-money-glitch-after-patch/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-new-money-glitch-after-patch-1-003-001/",
+    "https://vgtimes.com/gaming-news/177369-gta-6s-easy-money-exploit-is-gone-after-19-days.html"
+   ],
+   "verified": true,
+   "desc_ru": "Новый денежный трюк, найденный через несколько часов после патча 01.003.001 (тот закрыл прежний дюп сумки). Когда Jason и Lucia вместе, встаньте в укрытие с заполненной сумкой (Stash Bag) и дважды подряд выберите «Hand Over Bag» — по сообщениям, стоимость сумки удваивается. Нужны оба героя, полная сумка и любое укрытие; важно попасть в тайминг. Трюк не привязан к месту: метка стоит у скупщика Tyrone, которому сдают сумки. Его описывают несколько изданий, но Rockstar может закрыть его любым патчем.",
+   "notes": "Added 2026-12-10 from search-result summaries (VICE, games.gg, VGTimes); no page was opened. Power Up Gaming describes a different variant (bags in a vehicle trunk plus save reloads) - single source and at odds with post-patch retests of the warehouse loop, not added."
   }
  ],
  "unplaced": [

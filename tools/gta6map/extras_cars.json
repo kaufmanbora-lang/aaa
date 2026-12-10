@@ -544,9 +544,9 @@
   "f": []
  },
  {
-  "merge_any": "o-vehicle-spawn-091",
+  "merge_any": "o-vehicle-request-028",
   "n": "Gallivanter Baller ST-D",
-  "c": "veh_standout",
+  "c": "veh_randy",
   "u": [
    [
     "beebom.com",
@@ -1632,14 +1632,9 @@
   "f": []
  },
  {
-  "id": "xcr10-9d802",
+  "merge_any": "o-vehicle-request-024",
   "n": "Buckingham Windsor Drop",
-  "c": "veh_standout",
-  "r": 3,
-  "sub": "Редкая машина (по гайдам)",
-  "x": -561,
-  "y": 1480,
-  "t": "Buckingham Windsor Drop из списка желаний Рэнди. Стоит в автосалоне Status Auto Imports на западе Бэйсайда: зайдите внутрь, сразу направо и в дальний конец шоурума. Появляется не всегда — если машины нет, вернитесь позже.",
+  "c": "veh_randy",
   "u": [
    [
     "pushsquare.com",
@@ -1652,40 +1647,11 @@
    [
     "powerupgaming.co.uk",
     "https://powerupgaming.co.uk/2026/11/24/gta-6-every-car-on-randys-wish-list-and-how-to-steal-them/"
-   ],
-   [
-    "beebom.com",
-    "https://beebom.com/gta-6-randys-wishlist-car-locations/"
-   ],
-   [
-    "gamerant.com",
-    "https://gamerant.com/gta-6-all-randy-wish-list-vehicles-locations/"
-   ],
-   [
-    "playstationtrophies.org",
-    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
-   ],
-   [
-    "xboxachievements.com",
-    "https://www.xboxachievements.com/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
    ]
-  ],
-  "f": [
-   [
-    "Привязка на карте",
-    "автосалон Status Auto Imports, Bayside"
-   ],
-   [
-    "Расхождение в гайдах",
-    "встречаются и другие места появления — см. источники"
-   ]
-  ],
-  "s": [
-   "web"
   ],
   "v": 3,
   "fld": {},
-  "force_new": 1
+  "f": []
  },
  {
   "id": "xcr11-6595f",
@@ -2033,6 +1999,28 @@
    "Security": "Alarmed",
    "Tracker": "Advanced"
   },
+  "f": []
+ },
+ {
+  "merge_any": "o-vehicle-spawn-090",
+  "n": "Buckingham Windsor Drop",
+  "c": "veh_standout",
+  "u": [
+   [
+    "beebom.com",
+    "https://beebom.com/gta-6-randys-wishlist-car-locations/"
+   ],
+   [
+    "gamerant.com",
+    "https://gamerant.com/gta-6-all-randy-wish-list-vehicles-locations/"
+   ],
+   [
+    "insider-gaming.com",
+    "https://insider-gaming.com/where-to-find-all-of-randys-wishlist-supercars-in-gta-6-car-locations-tips/"
+   ]
+  ],
+  "v": 2,
+  "fld": {},
   "f": []
  },
  {
@@ -2470,6 +2458,32 @@
    [
     "xboxachievements.com",
     "https://www.xboxachievements.com/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ]
+  ],
+  "v": 2,
+  "fld": {},
+  "f": []
+ },
+ {
+  "merge_any": "o-vehicle-request-025",
+  "n": "Buckingham Jubilee",
+  "c": "veh_randy",
+  "u": [
+   [
+    "gameshorizon.com",
+    "https://gameshorizon.com/guides/gta-6-all-randys-wishlist-cars-locations/"
+   ],
+   [
+    "playstationtrophies.org",
+    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ],
+   [
+    "pushsquare.com",
+    "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
+   ],
+   [
+    "consolepcgaming.com",
+    "https://consolepcgaming.com/gta-6-randys-wish-list-cars-locations-map/"
    ]
   ],
   "v": 2,
@@ -4054,20 +4068,6 @@
    [
     "sportskeeda.com",
     "https://www.sportskeeda.com/gta/all-hidden-cars-shipping-containers-gta-6-find"
-   ]
-  ],
-  "v": 2,
-  "fld": {},
-  "f": []
- },
- {
-  "merge_any": "o-vehicle-spawn-090",
-  "n": "Buckingham Windsor Drop",
-  "c": "veh_standout",
-  "u": [
-   [
-    "pushsquare.com",
-    "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
    ]
   ],
   "v": 2,

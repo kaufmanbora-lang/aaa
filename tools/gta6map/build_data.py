@@ -681,7 +681,7 @@ if os.path.exists(gp):
     GJ = json.load(open(gp, encoding='utf8'))
     patch = (GJ.get('patches') or [{}])[-1]
     patch_txt = f"{patch.get('version', '')} от {patch.get('date', '')}".strip(' от')
-    ANCH = [('apollo aggregates', 'Vapid Rumpo', None), ('donnie', "Donnie's Trailer", None), ('leonida auto world', 'Randy', 'contact')]
+    ANCH = [('apollo aggregates', 'Vapid Rumpo', None), ('donnie', "Donnie's Trailer", None), ('leonida auto world', 'Randy', 'contact'), ("tyrone's apartment", 'Tyrone', 'contact')]
 
     def anchor(text):
         low = text.lower()
@@ -698,7 +698,7 @@ if os.path.exists(gp):
     GK = {'money': 'Денежный глитч', 'duplication': 'Дюп', 'out_of_bounds': 'Выход за карту', 'safe_spot': 'Безопасная точка',
           'infinite': 'Бесконечный ресурс', 'physics': 'Физика', 'interior': 'Закрытый интерьер', 'other': 'Баг',
           'tracker': 'Обход трекера'}
-    GN = [('stash bag', 'Дюп сумки с добычей (Stash Bag)'), ('advanced tracker bypass', 'Обход красного трекера: Jason едет за Lucia'), ('character-switch', 'Глитч Apollo Aggregates: смена персонажа'), ('van drive', 'Глитч Apollo Aggregates: уехать на фургоне'),
+    GN = [('hand over bag', 'Денежный трюк: дважды передать сумку из укрытия'), ('stash bag duplication', 'Дюп сумки с добычей (Stash Bag)'), ('advanced tracker bypass', 'Обход красного трекера: Jason едет за Lucia'), ('character-switch', 'Глитч Apollo Aggregates: смена персонажа'), ('van drive', 'Глитч Apollo Aggregates: уехать на фургоне'),
           ('save and reload', 'Денежный глитч Apollo Aggregates: сохранение и загрузка'),
           ("donnie's payment", 'Баг: плата Донни не появляется у трейлера')]
 
