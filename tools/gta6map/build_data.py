@@ -606,9 +606,10 @@ if not args.no_extras and os.path.exists(manual_path):
     _man = json.load(open(manual_path, encoding='utf8'))
     _redir = {e['redirect']: e['to'] for e in _man if e.get('redirect')}     # {"redirect": old research id, "to": map pin id}
     _redir_text = {e['redirect'] for e in _man if e.get('redirect') and e.get('keep_text')}     # the guide text is fuller: keep it
+    _redir_set = {e['redirect']: e['set'] for e in _man if e.get('redirect') and e.get('set')}      # name / rarity to carry over
     extras += [e for e in _man if not e.get('redirect')]
 else:
-    _redir, _redir_text = {}, set()
+    _redir, _redir_text, _redir_set = {}, set(), {}
 _by_id = {q['id']: q for q in derived + ign_markers}
 _any_id = {q['id']: q for q in derived + ign_markers + om_markers}
 _by_name = collections.defaultdict(list)
@@ -618,9 +619,10 @@ final_extras, n_em = [], 0
 for e in extras:
     if e.get('id') in _redir and _redir[e['id']] in _any_id:
         keep = e['id'] in _redir_text and e.get('t')
+        _set = dict(_redir_set.get(e['id']) or {}, **({'t': e['t']} if keep else {}))
         e = dict(e, merge_any=_redir[e['id']])       # the open map now has this exact pin: fold the older guess into it
-        if keep:
-            e['set'] = {'t': e['t']}
+        if _set:
+            e['set'] = _set
     tgt = _by_id.get(e.get('merge')) if e.get('merge') else None
     if e.get('merge') and tgt is None:
         continue
@@ -681,7 +683,8 @@ if os.path.exists(gp):
     GJ = json.load(open(gp, encoding='utf8'))
     patch = (GJ.get('patches') or [{}])[-1]
     patch_txt = f"{patch.get('version', '')} от {patch.get('date', '')}".strip(' от')
-    ANCH = [('apollo aggregates', 'Vapid Rumpo', None), ('donnie', "Donnie's Trailer", None), ('leonida auto world', 'Randy', 'contact'), ("tyrone's apartment", 'Tyrone', 'contact')]
+    ANCH = [('apollo aggregates', 'Vapid Rumpo', None), ('donnie', "Donnie's Trailer", None), ('leonida auto world', 'Randy', 'contact'), ("tyrone's apartment", 'Tyrone', 'contact'),
+            ('top fun drones - vice beach', 'Top Fun Drones - St. Vitus Medical Center', 'drone')]
 
     def anchor(text):
         low = text.lower()
@@ -697,8 +700,8 @@ if os.path.exists(gp):
     TRK_GLITCH = 'stale' if _trk and all(stale(it) for it in _trk) else bool(_trk)
     GK = {'money': 'Денежный глитч', 'duplication': 'Дюп', 'out_of_bounds': 'Выход за карту', 'safe_spot': 'Безопасная точка',
           'infinite': 'Бесконечный ресурс', 'physics': 'Физика', 'interior': 'Закрытый интерьер', 'other': 'Баг',
-          'tracker': 'Обход трекера'}
-    GN = [('hand over bag', 'Денежный трюк: дважды передать сумку из укрытия'), ('stash bag duplication', 'Дюп сумки с добычей (Stash Bag)'), ('advanced tracker bypass', 'Обход красного трекера: Jason едет за Lucia'), ('character-switch', 'Глитч Apollo Aggregates: смена персонажа'), ('van drive', 'Глитч Apollo Aggregates: уехать на фургоне'),
+          'tracker': 'Обход трекера', 'godmode': 'Неуязвимость'}
+    GN = [('god mode', 'Неуязвимость (God Mode) у фургона Top Fun Drones'), ('hand over bag', 'Денежный трюк: дважды передать сумку из укрытия'), ('stash bag duplication', 'Дюп сумки с добычей (Stash Bag)'), ('advanced tracker bypass', 'Обход красного трекера: Jason едет за Lucia'), ('character-switch', 'Глитч Apollo Aggregates: смена персонажа'), ('van drive', 'Глитч Apollo Aggregates: уехать на фургоне'),
           ('save and reload', 'Денежный глитч Apollo Aggregates: сохранение и загрузка'),
           ("donnie's payment", 'Баг: плата Донни не появляется у трейлера')]
 

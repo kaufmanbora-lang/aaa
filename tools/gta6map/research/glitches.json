@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-10",
+  "last_checked": "2026-12-12",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -90,6 +90,11 @@
     "date": "2026-12-10",
     "searches": 4,
     "result": "No update after 01.003.001 (8 December). New money trick reported within hours of that patch by several outlets (Hand Over Bag twice from cover) - added as working. No post-patch report on the Advanced Tracker bypass or Donnie's payment. Secrets in the news (Scarface scene at the Sunlite Motel, radio-tower egg, Undead Nightmare painting) are already on the map."
+   },
+   {
+    "date": "2026-12-12",
+    "searches": 8,
+    "result": "Covers 11 and 12 December (the 11 December run was delayed). No update after 01.003.001 (8 December) and no hotfix reported. New: god-mode trick at the Top Fun Drones van in Vice Beach (Beebom, PlayDay, Rosenberry Rooms) - added as 'unclear' because reports after the 8 December patch conflict. Hand Over Bag trick: no newer report than 9 December, still listed as working. One outlet says the 8 December update fixed a Lucia clothing glitch - wardrobe glitch moved to 'unclear'. No post-patch report on the Advanced Tracker bypass or Donnie's payment. No new location-based secrets this week; the ones in the news (Undead Nightmare painting, Vice City portal, egg on the radio mast) are already on the map."
    }
   ]
  },
@@ -438,6 +443,30 @@
    "verified": true,
    "desc_ru": "Новый денежный трюк, найденный через несколько часов после патча 01.003.001 (тот закрыл прежний дюп сумки). Когда Jason и Lucia вместе, встаньте в укрытие с заполненной сумкой (Stash Bag) и дважды подряд выберите «Hand Over Bag» — по сообщениям, стоимость сумки удваивается. Нужны оба героя, полная сумка и любое укрытие; важно попасть в тайминг. Трюк не привязан к месту: метка стоит у скупщика Tyrone, которому сдают сумки. Его описывают несколько изданий, но Rockstar может закрыть его любым патчем.",
    "notes": "Added 2026-12-10 from search-result summaries (VICE, games.gg, VGTimes); no page was opened. Power Up Gaming describes a different variant (bags in a vehicle trunk plus save reloads) - single source and at odds with post-patch retests of the warehouse loop, not added."
+  },
+  {
+   "name": "God mode (invincibility) at the Top Fun Drones van - Vice Beach",
+   "kind": "godmode",
+   "region": "Vice Beach, Vice City",
+   "area": "Washington Beach",
+   "landmark": "Top Fun Drones - Vice Beach: the drone-race van in Washington Beach (the hub for the St. Vitus Medical Center, Leaf Links and Vice Regal Hotel races)",
+   "spot": "At the drone-race van. Guides name this van as the easiest one; the same trick is described for drone-race vans in general.",
+   "steps": "Start the drone race at the van and interrupt the start animation, timed so that a passing NPC pushes the character. Afterwards the character takes no damage. To switch it off, use the repair option at a gas station: the game puts you back in the drone race, then back out of it.",
+   "gives": "Invincibility without cheats. Limits reported by guides: the weapon wheel cannot be opened (only the weapon in hand is usable) and goods robbed while it is active cannot be sold. Outlets describe using it to rob businesses without taking damage.",
+   "status": "unclear",
+   "status_basis": "mixed_reports",
+   "last_confirmed": "2026-12-09",
+   "version": "01.003.001",
+   "patched_in": null,
+   "sources": [
+    "https://beebom.com/gta-6-god-mode-invincibility/",
+    "https://playday.one/2026/12/09/gta-6-god-mode-invincibility-glitch/",
+    "https://www.rosenberryrooms.com/how-to-unlock-god-mode-in-gta-6-without-cheats/",
+    "https://playday.one/2026/12/09/gta-6-new-infinite-money-glitch-december-9/"
+   ],
+   "verified": true,
+   "desc_ru": "Неуязвимость без чит-кодов. У фургона гонок дронов Top Fun Drones в Vice Beach (район Washington Beach) начните гонку и прервите анимацию старта так, чтобы в этот момент героя толкнул прохожий, — после этого персонаж не получает урона. Ограничения: колесо оружия не открывается (остаётся только оружие в руках), а награбленное в этом режиме нельзя продать. Чтобы выключить, закажите ремонт на заправке — игра вернёт к гонке дронов, выйдите из неё. Гайды советуют именно этот фургон и используют трюк для ограблений без урона. После патча 01.003.001 (8 декабря) сведения расходятся: один гайд пишет, что способ перепроверен и работает, другое издание — что у части игроков он уже не получается. Перед попыткой сохранитесь вручную. Метка стоит у точки гонок дронов Vice Beach.",
+   "notes": "Added 2026-12-12 from search-result summaries (Beebom, PlayDay, Rosenberry Rooms; a Portuguese guide at criticalhits.com.br repeats it); no page was opened. Beebom's own test predates 01.003.001. Rosenberry Rooms says it was re-confirmed after 8 December; PlayDay (9 December) reports conflicting results after that update - hence 'unclear'. The pin is anchored to the map's Vice Beach drone-race point (the open map files that hub under the district Vice Beach; GTADB places the neighbouring Vice Regal Hotel in Washington Beach); the van itself may stand some tens of metres away."
   }
  ],
  "unplaced": [
@@ -589,17 +618,18 @@
    "spot": "Not a map location.",
    "steps": "Uses the outfit and body-armour systems: when Lucia's body armour is destroyed, the top underneath does not come back.",
    "gives": "Cosmetic glitch only.",
-   "status": "working",
-   "status_basis": "not_in_patch_notes",
+   "status": "unclear",
+   "status_basis": "mixed_reports",
    "last_confirmed": null,
    "version": null,
    "patched_in": null,
    "sources": [
-    "https://gamebyte.com/gta-6-topless-glitch"
+    "https://gamebyte.com/gta-6-topless-glitch",
+    "https://www.analyticsinsight.net/amp/story/news/rockstar-fixes-gta-6s-bottomless-lucia-exploit-with-december-update"
    ],
    "verified": false,
-   "desc_ru": "Косметический глитч с одеждой Лусии: после разрушения бронежилета верх одежды не возвращается. К месту на карте не привязан; может быть исправлен.",
-   "notes": "Single source. Probably not wanted on a map; listed for completeness."
+   "desc_ru": "Косметический глитч с одеждой Лусии: после разрушения бронежилета верх одежды не возвращается. К месту на карте не привязан. Одно издание пишет, что патч от 8 декабря исправил похожий глитч с одеждой Лусии, — тот ли это баг, неясно.",
+   "notes": "Single source. Probably not wanted on a map; listed for completeness. 2026-12-12: one outlet (Analytics Insight) reports that the 8 December update fixed a 'bottomless Lucia' clothing glitch; it is not in the relayed patch notes and may be a different glitch, so the status is 'unclear' rather than 'patched'."
   },
   {
    "name": "First-person camera lock",

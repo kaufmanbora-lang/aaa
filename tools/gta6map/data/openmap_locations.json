@@ -11,7 +11,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "haircut-001",
@@ -25,7 +26,8 @@
         "area": "Hamlet",
         "region": "hamlet",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "tattoo-001",
@@ -39,7 +41,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "safehouse-001",
@@ -465,7 +468,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "ammu-nation-001",
@@ -493,7 +497,8 @@
         "area": "Watson Bay",
         "region": "watson",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "gang-compound-001",
@@ -507,7 +512,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "public-transport-001",
@@ -5774,7 +5780,8 @@
         "screenshot": "screenshots/gta6-vehicle-mod-shop-015.webp",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "vehicle-mod-shop-016",
@@ -12911,8 +12918,8 @@
         "kind": "card",
         "x": 352.1,
         "y": 378.2,
-        "name": "Collectible Card",
-        "type": "Collectible card",
+        "name": "Los Santos Corkers card: Anthony Herndon",
+        "type": "Los Santos Corkers card",
         "description": "Anthony Herndon",
         "screenshot": "screenshots/gta6-collectible-card-093.webp",
         "region": "keys",
@@ -25576,7 +25583,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "gang-operation-041",
@@ -29508,7 +29516,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "standout-vehicle-065",
@@ -37761,8 +37770,8 @@
         "kind": "card",
         "x": 411.6,
         "y": 715.9,
-        "name": "Taylor Blanc card",
-        "type": "Collectible card",
+        "name": "Liberty City Penetrators card: Taylor Blanc",
+        "type": "Liberty City Penetrators card",
         "description": "In yellow box",
         "screenshot": "screenshots/collectible-card-098.webp",
         "area": "Key Lento",
@@ -37808,20 +37817,6 @@
         "screenshot": "screenshots/weapon-spawn-006.webp",
         "area": "Hamlet",
         "region": "hamlet",
-        "confidence": "community",
-        "source_urls": []
-    },
-    {
-        "id": "book-swap-008",
-        "kind": "magazine",
-        "x": 420.4,
-        "y": 715.6,
-        "name": "Book: An Alien Love Saga",
-        "type": "Magazine",
-        "description": "Dicked down in Deep Space: An Alien Love Saga book by Benjamin Williams",
-        "screenshot": "screenshots/book-swap-008.webp",
-        "area": "Key Lento",
-        "region": "keys",
         "confidence": "community",
         "source_urls": []
     },
@@ -38369,7 +38364,8 @@
         "area": "Vice Beach",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "garage-014",
@@ -38383,7 +38379,8 @@
         "area": "Vice Beach",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "card-vice-city-narcos-002",
@@ -38418,8 +38415,8 @@
         "kind": "card",
         "x": 437.2,
         "y": 617.5,
-        "name": "Vaccerine card",
-        "type": "Collectible card",
+        "name": "Ed Comics Universe card: Vaccerine",
+        "type": "Ed Comics card",
         "description": "At the top of the Ammu-Nation Ad",
         "screenshot": "screenshots/collectible-card-111.webp",
         "area": "Hamlet",
@@ -40166,7 +40163,7 @@
         "x": 429.3,
         "y": 642.1,
         "name": "Un Extraño Rescate",
-        "type": "Comic",
+        "type": "Comics",
         "description": "Climb one of the towers (some light parkour) and drop in through a roof hatch. Downstairs, a door asks for a code (2341). At the back is an operations room with a recording on a table next to a phone. All the buttons on the board must be blue. Don't take the middle door: there is only radiation behind it. Solving the puzzle frees an alien, who is beamed up to a UFO that then destroys the FIB cars.",
         "screenshot": "screenshots/comics-002.webp",
         "area": "Hamlet",
@@ -40318,8 +40315,8 @@
         "kind": "card",
         "x": 311.4,
         "y": 416.4,
-        "name": "Demario Richardson Signed Card",
-        "type": "Collectible card",
+        "name": "Liberty City Penetrators card: Demario Richardson (Signed)",
+        "type": "Liberty City Penetrators card",
         "description": "Rob the Pawn shop will find it in the storage room in the back on the self",
         "screenshot": "screenshots/collectible-card-112.webp",
         "area": "Port Gellhorn",
@@ -41695,8 +41692,8 @@
         "kind": "card",
         "x": 346.5,
         "y": 475.2,
-        "name": "Lob Dunks card: Angelou Miles",
-        "type": "Collectible card",
+        "name": "Liberty City Penetrators card: D'Angelou Miles",
+        "type": "Liberty City Penetrators card",
         "description": "In a box up top, near the other card (there are two cards here).",
         "screenshot": null,
         "region": "keys",
@@ -42557,7 +42554,7 @@
         "y": 400.34375,
         "name": "Yellow Loot Box (gas station roof)",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Axel Hughes card (Backyard Wrestling) here. On the roof of the gas station.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Axel Hughes card (Backyard Wrestling). On the roof of the gas station.",
         "screenshot": "screenshots/gta6-yellow-loot-box-9115.webp"
     },
     {
@@ -43741,8 +43738,8 @@
         "kind": "card",
         "x": 434.5625,
         "y": 699.5625,
-        "name": "Sue Prettyman card (Standard)",
-        "type": "Collectible card",
+        "name": "Vice City Club De Fútbol card: Sue Prettyman (Standard)",
+        "type": "Vice City Club De Futbol card",
         "description": "In a yellow box near the Nine1Nine Georgia card, in the same building.",
         "screenshot": "screenshots/gta6-collectible-card-117.webp"
     },
@@ -44898,7 +44895,7 @@
     },
     {
         "id": "vehicle-request-017",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 569.6875,
         "y": 524.1875,
         "name": "Benefactor Dubsta (Randy's request)",
@@ -44994,16 +44991,6 @@
         "name": "Bear Protesters (animal transport)",
         "type": "Random event",
         "description": "Protesters block a truck carrying a live bear.",
-        "screenshot": null
-    },
-    {
-        "id": "magazine-052",
-        "kind": "magazine",
-        "x": 443.65625,
-        "y": 679.78125,
-        "name": "Styling Magazine: Beard Style",
-        "type": "Jason's Magazine Style",
-        "description": "On the bed: read it to unlock a new beard style.",
         "screenshot": null
     },
     {
@@ -45132,7 +45119,7 @@
         "x": 503.875,
         "y": 456.5625,
         "name": "Right Wing: America's Hero card: The Educated Woman",
-        "type": "Collectible card",
+        "type": "Right Wing card",
         "description": "In the alley on the right, up the ladder.",
         "screenshot": "screenshots/gta6-collectible-card-121.webp"
     },
@@ -45281,8 +45268,8 @@
         "kind": "card",
         "x": 431.28125,
         "y": 379.25,
-        "name": "Malik Rivers card",
-        "type": "Collectible card",
+        "name": "Vice City Manatees card: Maleek Rivers",
+        "type": "Vice City Manatees card",
         "description": "In the house, on a shelf in the trophy/sports room. Enter through the back door.",
         "screenshot": "screenshots/gta6-collectible-card-122.webp"
     },
@@ -45583,7 +45570,7 @@
         "y": 697.75,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). In the garage of the house. A member found the Ali Zeidan card here.",
+        "description": "Random contents (a card, cash, jewelry...). In the garage of the house. Can contain the Ali Zeidan card.",
         "screenshot": null
     },
     {
@@ -45593,7 +45580,7 @@
         "y": 709.28125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A closed yellow metal box on the shoreline. A member found $549 in cash.",
+        "description": "Random contents (a card, cash, jewelry...). A closed yellow metal box on the shoreline. Can contain $549 in cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-008.webp"
     },
     {
@@ -45613,7 +45600,7 @@
         "y": 398.65625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). On the first level of the water tower. A member found cash.",
+        "description": "Random contents (a card, cash, jewelry...). On the first level of the water tower. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-009.webp"
     },
     {
@@ -45623,7 +45610,7 @@
         "y": 625.9375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). In the back corner of the building, under the shelves. A member found the J.D. Wild card.",
+        "description": "Random contents (a card, cash, jewelry...). In the back corner of the building, under the shelves. Can contain the J.D. Wild card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-010.webp"
     },
     {
@@ -45633,7 +45620,7 @@
         "y": 471.40625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). At the back of the tent. A member found cash.",
+        "description": "Random contents (a card, cash, jewelry...). At the back of the tent. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-011.webp"
     },
     {
@@ -45643,7 +45630,7 @@
         "y": 620.3125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). Up the stairs. A member found sunglasses.",
+        "description": "Random contents (a card, cash, jewelry...). Up the stairs. Can contain sunglasses.",
         "screenshot": "screenshots/gta6-yellow-loot-box-012.webp"
     },
     {
@@ -45653,7 +45640,7 @@
         "y": 366.1875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). At the back of a big building. A member found the Lionel Taber card.",
+        "description": "Random contents (a card, cash, jewelry...). At the back of a big building. Can contain the Lionel Taber card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-013.webp"
     },
     {
@@ -45663,7 +45650,7 @@
         "y": 451.21875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found drugs in it; more drugs are scattered around the huts.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain drugs; more drugs are scattered around the huts.",
         "screenshot": "screenshots/gta6-yellow-loot-box-014.webp"
     },
     {
@@ -45673,7 +45660,7 @@
         "y": 709.8125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Romss card.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Romss card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-015.webp"
     },
     {
@@ -45683,7 +45670,7 @@
         "y": 416.8125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A yellow case on the side of the house. A member found the Carl Kasey card (Vice City Narcos).",
+        "description": "Random contents (a card, cash, jewelry...). A yellow case on the side of the house. Can contain the Carl Kasey card (Vice City Narcos).",
         "screenshot": "screenshots/gta6-yellow-loot-box-016.webp"
     },
     {
@@ -45828,12 +45815,12 @@
     },
     {
         "id": "card-los-santos-pounders-012",
-        "kind": "card",
+        "kind": "loot",
         "x": 444.75,
         "y": 673.8125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Los Santos Pounders: Granian Beach card here. At the top of the tower, in the phone box.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Los Santos Pounders: Granian Beach card. At the top of the tower, in the phone box.",
         "screenshot": "screenshots/gta6-card-los-santos-pounders-012.webp"
     },
     {
@@ -45873,7 +45860,7 @@
         "y": 391.9375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). Inside the building. A member found the Seo-Jun Kim card.",
+        "description": "Random contents (a card, cash, jewelry...). Inside the building. Can contain the Seo-Jun Kim card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-017.webp"
     },
     {
@@ -45953,7 +45940,7 @@
         "y": 708.78125,
         "name": "SCOOP Container (garage)",
         "type": "Scoop Container",
-        "description": "Open it with the Cut-Off Tool. Inside the garage; the door has an alarm. A member found the Tyson Brooks card (Los Santos Pounders) inside.",
+        "description": "Open it with the Cut-Off Tool. Inside the garage; the door has an alarm. Can contain the Tyson Brooks card (Los Santos Pounders).",
         "screenshot": "screenshots/gta6-scoop-container-002.webp"
     },
     {
@@ -46013,7 +46000,7 @@
         "y": 385.90625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). In the warehouse. A member found $180.",
+        "description": "Random contents (a card, cash, jewelry...). In the warehouse. Can contain $180.",
         "screenshot": "screenshots/gta6-yellow-loot-box-018.webp"
     },
     {
@@ -46078,12 +46065,12 @@
     },
     {
         "id": "card-americas-next-top-hooker-015",
-        "kind": "card",
+        "kind": "loot",
         "x": 276.96875,
         "y": 410.5625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Crystal card (America's Next Top Hooker) here. In a yellow box at the top of the tower.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Crystal card (America's Next Top Hooker). In a yellow box at the top of the tower.",
         "screenshot": "screenshots/gta6-card-americas-next-top-hooker-015.webp"
     },
     {
@@ -46373,7 +46360,7 @@
         "y": 405.25,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A yellow telephone box. A member found the Delord Nathan Alford card.",
+        "description": "Random contents (a card, cash, jewelry...). A yellow telephone box. Can contain the Delord Nathan Alford card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-019.webp"
     },
     {
@@ -47063,7 +47050,7 @@
         "y": 259.25,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). In a lock box inside a blue storage container. A member found the Brandon Roncevic card (Lob Dunks).",
+        "description": "Random contents (a card, cash, jewelry...). In a lock box inside a blue storage container. Can contain the Brandon Roncevic card (Lob Dunks).",
         "screenshot": "screenshots/gta6-yellow-loot-box-020.webp"
     },
     {
@@ -47153,7 +47140,7 @@
         "y": 255.09375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A yellow lock box on the beach. A member found the Crystal card (America's Next Top Hooker).",
+        "description": "Random contents (a card, cash, jewelry...). A yellow lock box on the beach. Can contain the Crystal card (America's Next Top Hooker).",
         "screenshot": "screenshots/gta6-yellow-loot-box-021.webp"
     },
     {
@@ -47173,7 +47160,7 @@
         "y": 602.09375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). Near the warehouse of the drug deal gone wrong. A member found the Gerry Northgate card (Vice City Club de Futbol).",
+        "description": "Random contents (a card, cash, jewelry...). Near the warehouse of the drug deal gone wrong. Can contain the Gerry Northgate card (Vice City Club de Futbol).",
         "screenshot": "screenshots/gta6-yellow-loot-box-022.webp"
     },
     {
@@ -47443,7 +47430,7 @@
         "y": 278.9375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Liberty City Wrath: Tyson Briggs card here.",
+        "description": "Can contain the Liberty City Wrath: Tyson Briggs card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-025.webp"
     },
     {
@@ -47463,7 +47450,7 @@
         "y": 483.5625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Vice City Club De Fútbol: Gerry Northgate card here. In the next garage under the bridge.",
+        "description": "Can contain the Vice City Club De Fútbol: Gerry Northgate card. In the next garage under the bridge.",
         "screenshot": "screenshots/gta6-yellow-loot-box-026.webp"
     },
     {
@@ -47753,7 +47740,7 @@
         "y": 607.71875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On the roof of the sunken yacht. A member found a brick of cocaine in it.",
+        "description": "On the roof of the sunken yacht. Can contain a brick of cocaine.",
         "screenshot": "screenshots/gta6-yellow-loot-box-035.webp"
     },
     {
@@ -47853,7 +47840,7 @@
         "y": 419.34375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Vice City Manatees: Ali Zeidan card here. Under the ramp.",
+        "description": "Can contain the Vice City Manatees: Ali Zeidan card. Under the ramp.",
         "screenshot": "screenshots/gta6-yellow-loot-box-036.webp"
     },
     {
@@ -47973,7 +47960,7 @@
         "y": 282.5625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found 4 acid packs (about $190 each) in it.",
+        "description": "Can contain 4 acid packs (about $190 each).",
         "screenshot": "screenshots/gta6-yellow-loot-box-037.webp"
     },
     {
@@ -48013,7 +48000,7 @@
         "y": 217.78125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found Molotov cocktails in it.",
+        "description": "Can contain Molotov cocktails.",
         "screenshot": "screenshots/gta6-yellow-loot-box-039.webp"
     },
     {
@@ -48183,7 +48170,7 @@
         "y": 524.8125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Delights: Crystal card here. Top floor by the roof access. Another card lies on the floor here.",
+        "description": "Can contain the Delights: Crystal card. Top floor by the roof access. Another card lies on the floor here.",
         "screenshot": "screenshots/gta6-yellow-loot-box-042.webp"
     },
     {
@@ -48232,7 +48219,7 @@
         "x": 380.625,
         "y": 451.875,
         "name": "Small Weed Farm",
-        "type": "Gang Operation",
+        "type": "Gang operation",
         "description": "Knock out the man at the front and enter the room: a small weed farm, loot around $1,000.",
         "screenshot": "screenshots/gta6-gang-operation-046.webp"
     },
@@ -48353,7 +48340,7 @@
         "y": 408.8125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the small building, on the table. A member found $72 in cash in it.",
+        "description": "In the small building, on the table. Can contain $72 in cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-045.webp"
     },
     {
@@ -48373,7 +48360,7 @@
         "y": 404.78125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Liberty City Penetrators: Taylor Blanc card here. Behind the house.",
+        "description": "Can contain the Liberty City Penetrators: Taylor Blanc card. Behind the house.",
         "screenshot": "screenshots/gta6-yellow-loot-box-046.webp"
     },
     {
@@ -48533,7 +48520,7 @@
         "y": 425.375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Axel Hughes card (Backyard Wrestling) here. Outside, at the back of a shop, in a phone box.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Axel Hughes card (Backyard Wrestling). Outside, at the back of a shop, in a phone box.",
         "screenshot": "screenshots/gta6-yellow-loot-box-049.webp"
     },
     {
@@ -48573,7 +48560,7 @@
         "y": 437.78125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Bryson Powers rookie card (Vice City Narcos) here. In an emergency phone box on a structure on the rooftop, south corner.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Bryson Powers rookie card (Vice City Narcos). In an emergency phone box on a structure on the rooftop, south corner.",
         "screenshot": "screenshots/gta6-yellow-loot-box-051.webp"
     },
     {
@@ -48763,7 +48750,7 @@
         "y": 412.8125,
         "name": "SCOOP Container (Wyman kit car)",
         "type": "Scoop Container",
-        "description": "Open it with the Cut-Off Tool. A member found a Wyman kit car inside.",
+        "description": "Open it with the Cut-Off Tool. Can contain a Wyman kit car.",
         "screenshot": "screenshots/gta6-scoop-container-005.webp"
     },
     {
@@ -48863,7 +48850,7 @@
         "y": 337.21875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Tyson Brooks card (Los Santos Pounders) here. In the yellow lockbox at the camp.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Tyson Brooks card (Los Santos Pounders). In the yellow lockbox at the camp.",
         "screenshot": "screenshots/gta6-yellow-loot-box-058.webp"
     },
     {
@@ -48873,7 +48860,7 @@
         "y": 394.78125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Xavier Gomez card (Los Santos Corkers) here.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Xavier Gomez card (Los Santos Corkers).",
         "screenshot": "screenshots/gta6-yellow-loot-box-059.webp"
     },
     {
@@ -48913,7 +48900,7 @@
         "y": 658.75,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). In the construction site toilet, right next to the jump. A member found the Vicki card (Delights) here.",
+        "description": "Random contents (a card, cash, jewelry...). In the construction site toilet, right next to the jump. Can contain the Vicki card (Delights).",
         "screenshot": "screenshots/gta6-yellow-loot-box-061.webp"
     },
     {
@@ -48933,7 +48920,7 @@
         "y": 434.5,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Luke X card (Backyard Wrestling) here. In the emergency phone box on the roof of the Flash FM building.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Luke X card (Backyard Wrestling). In the emergency phone box on the roof of the Flash FM building.",
         "screenshot": "screenshots/gta6-yellow-loot-box-063.webp"
     },
     {
@@ -49003,7 +48990,7 @@
         "y": 407.46875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found a weed stash worth $300 here.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain a weed stash worth $300.",
         "screenshot": "screenshots/gta6-yellow-loot-box-065.webp"
     },
     {
@@ -49023,7 +49010,7 @@
         "y": 690.1875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Antoine Bello card (Vice City Narcos) here. In a toolbox on the roof.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Antoine Bello card (Vice City Narcos). In a toolbox on the roof.",
         "screenshot": "screenshots/gta6-yellow-loot-box-066.webp"
     },
     {
@@ -49033,7 +49020,7 @@
         "y": 477.71875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Lucky card (Delights) here. In the yellow phone box on the rooftop.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Lucky card (Delights). In the yellow phone box on the rooftop.",
         "screenshot": "screenshots/gta6-yellow-loot-box-067.webp"
     },
     {
@@ -49192,7 +49179,7 @@
         "x": 297.78125,
         "y": 507.25,
         "name": "Sugar Shack",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-104.webp"
     },
@@ -49238,7 +49225,7 @@
     },
     {
         "id": "atm-194",
-        "kind": "bank",
+        "kind": "shop",
         "x": 308.1875,
         "y": 496.15625,
         "name": "ATM",
@@ -50043,7 +50030,7 @@
         "y": 628.3125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Hidden among the furniture. A member found $500 here.",
+        "description": "Hidden among the furniture. Can contain $500.",
         "screenshot": "screenshots/gta6-yellow-loot-box-082.webp"
     },
     {
@@ -50053,7 +50040,7 @@
         "y": 716.8125,
         "name": "SCOOP Container (dock)",
         "type": "Scoop Container",
-        "description": "On the dock. Open it with the Cut-Off Tool; a member found sticky bombs inside.",
+        "description": "On the dock. Open it with the Cut-Off Tool; it can contain sticky bombs.",
         "screenshot": "screenshots/gta6-scoop-container-007.webp"
     },
     {
@@ -50113,7 +50100,7 @@
         "y": 715.53125,
         "name": "SCOOP Container (boat)",
         "type": "Scoop Container",
-        "description": "On the boat. Open it with the Cut-Off Tool; a member found cocaine inside.",
+        "description": "On the boat. Open it with the Cut-Off Tool; it can contain cocaine.",
         "screenshot": "screenshots/gta6-scoop-container-008.webp"
     },
     {
@@ -50223,7 +50210,7 @@
         "y": 406.25,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "At the top of the silo. A member found cash inside.",
+        "description": "At the top of the silo. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-088.webp"
     },
     {
@@ -50463,7 +50450,7 @@
         "y": 355.4375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found Crystal (drugs) inside.",
+        "description": "Can contain Crystal (drugs).",
         "screenshot": "screenshots/gta6-yellow-loot-box-093.webp"
     },
     {
@@ -50593,7 +50580,7 @@
         "y": 289.6875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the yellow phone box on the corner. A member found the Christian Delgado card here.",
+        "description": "In the yellow phone box on the corner. Can contain the Christian Delgado card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-096.webp"
     },
     {
@@ -50643,7 +50630,7 @@
         "y": 425.96875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On top of the tower. A member found money inside.",
+        "description": "On top of the tower. Can contain money.",
         "screenshot": "screenshots/gta6-yellow-loot-box-098.webp"
     },
     {
@@ -50733,7 +50720,7 @@
         "y": 282.8125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On the trash cans. A member found the Sammy Woodsworth card here.",
+        "description": "On the trash cans. Can contain the Sammy Woodsworth card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-102.webp"
     },
     {
@@ -50793,7 +50780,7 @@
         "y": 272.65625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Next to the Waterfall meditation spot. A member found adrenaline and $160 inside.",
+        "description": "Next to the Waterfall meditation spot. Can contain adrenaline and $160.",
         "screenshot": "screenshots/gta6-yellow-loot-box-103.webp"
     },
     {
@@ -50803,7 +50790,7 @@
         "y": 623.40625,
         "name": "SCOOP Container",
         "type": "Scoop Container",
-        "description": "Open it with the Cut-Off Tool; a member found Molotov cocktails inside.",
+        "description": "Open it with the Cut-Off Tool; it can contain Molotov cocktails.",
         "screenshot": "screenshots/gta6-scoop-container-009.webp"
     },
     {
@@ -50833,7 +50820,7 @@
         "y": 284.84375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Armando Ibarra Jr. card here.",
+        "description": "Can contain the Armando Ibarra Jr. card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-104.webp"
     },
     {
@@ -51043,7 +51030,7 @@
         "y": 392.96875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Bambi card here.",
+        "description": "Can contain the Bambi card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-111.webp"
     },
     {
@@ -51093,7 +51080,7 @@
         "y": 378.4375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Right behind the house. A member found a card inside.",
+        "description": "Right behind the house. Can contain a card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-112.webp"
     },
     {
@@ -51123,7 +51110,7 @@
         "y": 653.71875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Inside the bridge checkpoint, behind an alarmed door. A member found cash.",
+        "description": "Inside the bridge checkpoint, behind an alarmed door. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-113.webp"
     },
     {
@@ -51183,7 +51170,7 @@
         "y": 490.28125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On the roof of the last building. A member found the Bambi (Standard) card here.",
+        "description": "On the roof of the last building. Can contain the Bambi (Standard) card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-114.webp"
     },
     {
@@ -51443,7 +51430,7 @@
         "y": 677.6875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On the roof: climb the stairs to the rooftop. A member found the Seo-Jun Kim card here.",
+        "description": "On the roof: climb the stairs to the rooftop. Can contain the Seo-Jun Kim card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-119.webp"
     },
     {
@@ -51483,7 +51470,7 @@
         "y": 478.46875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the yellow phone box behind the Mart. A member found a Vice City Manatees card here.",
+        "description": "In the yellow phone box behind the Mart. Can contain a Vice City Manatees card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-121.webp"
     },
     {
@@ -51493,7 +51480,7 @@
         "y": 516.40625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the phone box on top of the cell tower. A member found the Chico Bonez (Standard) card here.",
+        "description": "In the phone box on top of the cell tower. Can contain the Chico Bonez (Standard) card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-122.webp"
     },
     {
@@ -51623,7 +51610,7 @@
         "y": 584.78125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Carl Kasey card here.",
+        "description": "Can contain the Carl Kasey card.",
         "screenshot": null
     },
     {
@@ -51673,7 +51660,7 @@
         "y": 575.375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the cemetery. A member found the Granian Beach card (Los Santos Pounders) here.",
+        "description": "In the cemetery. Can contain the Granian Beach card (Los Santos Pounders).",
         "screenshot": "screenshots/gta6-yellow-loot-box-126.webp"
     },
     {
@@ -51723,7 +51710,7 @@
         "y": 480.15625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On the roof of the hotel. A member found cash inside.",
+        "description": "On the roof of the hotel. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-128.webp"
     },
     {
@@ -51743,7 +51730,7 @@
         "y": 317.28125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On top of the stairwell. A member found cash inside.",
+        "description": "On top of the stairwell. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-129.webp"
     },
     {
@@ -51773,7 +51760,7 @@
         "y": 510.0625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On the rooftop, in a yellow box on the wall. A member found the Katie K card here.",
+        "description": "On the rooftop, in a yellow box on the wall. Can contain the Katie K card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-131.webp"
     },
     {
@@ -51813,7 +51800,7 @@
         "y": 262.40625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Right next to the caravans. A member found a Delights card here.",
+        "description": "Right next to the caravans. Can contain a Delights card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-132.webp"
     },
     {
@@ -51863,7 +51850,7 @@
         "y": 406.75,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Diego (America's Next Top Hooker) card here.",
+        "description": "Can contain the Diego (America's Next Top Hooker) card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-134.webp"
     },
     {
@@ -53283,7 +53270,7 @@
         "y": 607.21875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found cash and a wallet inside.",
+        "description": "Can contain cash and a wallet.",
         "screenshot": "screenshots/gta6-yellow-loot-box-135.webp"
     },
     {
@@ -53373,7 +53360,7 @@
         "y": 439.96875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On the roof of the bigger building, in a yellow phone box on the wall near the door. A member found a Liberty City card here.",
+        "description": "On the roof of the bigger building, in a yellow phone box on the wall near the door. Can contain a Liberty City card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-138.webp"
     },
     {
@@ -53543,7 +53530,7 @@
         "y": 410.375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found jewelry inside.",
+        "description": "Can contain jewelry.",
         "screenshot": null
     },
     {
@@ -53663,7 +53650,7 @@
         "y": 695.0625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On a piece of wood on a pile of rocks. A member found jewelry inside.",
+        "description": "On a piece of wood on a pile of rocks. Can contain jewelry.",
         "screenshot": "screenshots/gta6-yellow-loot-box-141.webp"
     },
     {
@@ -53703,7 +53690,7 @@
         "y": 718.34375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Near the crocodile. A member found $250 inside.",
+        "description": "Near the crocodile. Can contain $250.",
         "screenshot": "screenshots/gta6-yellow-loot-box-142.webp"
     },
     {
@@ -53733,7 +53720,7 @@
         "y": 410.875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "By the trash and the microwave. A member found $423 inside.",
+        "description": "By the trash and the microwave. Can contain $423.",
         "screenshot": "screenshots/gta6-yellow-loot-box-144.webp"
     },
     {
@@ -53833,7 +53820,7 @@
         "y": 296.1875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the yellow phone box on the wall of the Hillcroft Pasture building. A member found the Skyla card here.",
+        "description": "In the yellow phone box on the wall of the Hillcroft Pasture building. Can contain the Skyla card.",
         "screenshot": null
     },
     {
@@ -54253,7 +54240,7 @@
         "y": 296.125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the phone box in front of the factory. A member found a basketball card here.",
+        "description": "In the phone box in front of the factory. Can contain a basketball card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-153.webp"
     },
     {
@@ -54303,7 +54290,7 @@
         "y": 335.9375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the small shed. A member found the Cherry O'Glade card here.",
+        "description": "In the small shed. Can contain the Cherry O'Glade card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-154.webp"
     },
     {
@@ -54413,7 +54400,7 @@
         "y": 638.15625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found a collectible card inside.",
+        "description": "Can contain a collectible card.",
         "screenshot": null
     },
     {
@@ -54503,7 +54490,7 @@
         "y": 349.90625,
         "name": "SCOOP Container (on the blue containers)",
         "type": "Scoop Container",
-        "description": "On top of some blue containers: you need a bigger vehicle to climb up. A member found a retro bike, drugs and a magazine inside.",
+        "description": "On top of some blue containers: you need a bigger vehicle to climb up. Can contain a retro bike, drugs and a magazine.",
         "screenshot": "screenshots/gta6-scoop-container-020.webp"
     },
     {
@@ -54563,7 +54550,7 @@
         "y": 371.3125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the container next to the trailer. A member found a flash grenade.",
+        "description": "In the container next to the trailer. Can contain a flash grenade.",
         "screenshot": "screenshots/gta6-yellow-loot-box-160.webp"
     },
     {
@@ -54573,7 +54560,7 @@
         "y": 376.03125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Inside an open container. A member found cash.",
+        "description": "Inside an open container. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-161.webp"
     },
     {
@@ -54703,7 +54690,7 @@
         "y": 716.5,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On the roof of the building: climb one of the ladders. A member found the Chrissy Deangelo card here.",
+        "description": "On the roof of the building: climb one of the ladders. Can contain the Chrissy Deangelo card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-163.webp"
     },
     {
@@ -55068,7 +55055,7 @@
     },
     {
         "id": "atm-195",
-        "kind": "bank",
+        "kind": "shop",
         "x": 290.5625,
         "y": 502.09375,
         "name": "ATM (Bank of Liberty)",
@@ -55133,7 +55120,7 @@
         "y": 444.8125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Wenyen Deng card here.",
+        "description": "Can contain the Wenyen Deng card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-165.webp"
     },
     {
@@ -55233,7 +55220,7 @@
         "y": 436.09375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "By the barrels. A member found Macizo cigars in it.",
+        "description": "By the barrels. Can contain Macizo cigars.",
         "screenshot": "screenshots/gta6-yellow-loot-box-169.webp"
     },
     {
@@ -55433,7 +55420,7 @@
         "y": 344.59375,
         "name": "SCOOP Container",
         "type": "Scoop Container",
-        "description": "A member found some cash inside.",
+        "description": "Can contain some cash.",
         "screenshot": "screenshots/gta6-scoop-container-030.webp"
     },
     {
@@ -55505,16 +55492,6 @@
         "type": "Yellow Loot Box",
         "description": "Inside the building.",
         "screenshot": "screenshots/gta6-yellow-loot-box-178.webp"
-    },
-    {
-        "id": "yellow-loot-box-179",
-        "kind": "loot",
-        "x": 335.71875,
-        "y": 314.78125,
-        "name": "Yellow Loot Box",
-        "type": "Yellow Loot Box",
-        "description": "Outside the trailer, on the left.",
-        "screenshot": null
     },
     {
         "id": "waink-curiosity-045",
@@ -55693,7 +55670,7 @@
         "y": 293.875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On top of a generator. A member found the Lucky (Delights) card here.",
+        "description": "On top of a generator. Can contain the Lucky (Delights) card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-183.webp"
     },
     {
@@ -55713,7 +55690,7 @@
         "y": 437.375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found adrenaline and medkits in it.",
+        "description": "Can contain adrenaline and medkits.",
         "screenshot": "screenshots/gta6-yellow-loot-box-184.webp"
     },
     {
@@ -55973,7 +55950,7 @@
         "y": 433.4375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On the roof. A member found the Christoph Schulz (Narcos) card here.",
+        "description": "On the roof. Can contain the Christoph Schulz (Narcos) card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-191.webp"
     },
     {
@@ -56683,7 +56660,7 @@
         "y": 390.25,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A yellow phone box. A member found a Vice City Manatees card here.",
+        "description": "A yellow phone box. Can contain a Vice City Manatees card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-208.webp"
     },
     {
@@ -56733,7 +56710,7 @@
         "y": 581.96875,
         "name": "SCOOP Container",
         "type": "Scoop Container",
-        "description": "Behind the building with the fireplace. A member found rocket ammo.",
+        "description": "Behind the building with the fireplace. Can contain rocket ammo.",
         "screenshot": "screenshots/gta6-scoop-container-039.webp"
     },
     {
@@ -56753,7 +56730,7 @@
         "y": 244.0625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Lupin Juarez card here.",
+        "description": "Can contain the Lupin Juarez card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-209.webp"
     },
     {
@@ -56903,7 +56880,7 @@
         "y": 518.59375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Under the stairs by the water, in the yellow phone box. A member found the Cousant Marcus card here.",
+        "description": "Under the stairs by the water, in the yellow phone box. Can contain the Cousant Marcus card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-213.webp"
     },
     {
@@ -57113,7 +57090,7 @@
         "y": 461.75,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the side entrance of the house. A member found the Julian Hall card here.",
+        "description": "In the side entrance of the house. Can contain the Julian Hall card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-217.webp"
     },
     {
@@ -57163,7 +57140,7 @@
         "y": 410.40625,
         "name": "SCOOP Container",
         "type": "Scoop Container",
-        "description": "A member found a Monster Futo inside.",
+        "description": "Can contain a Monster Futo.",
         "screenshot": "screenshots/gta6-scoop-container-042.webp"
     },
     {
@@ -57213,7 +57190,7 @@
         "y": 249.84375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A lockbox on the shore. A member found the Axel Hughes card here.",
+        "description": "A lockbox on the shore. Can contain the Axel Hughes card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-220.webp"
     },
     {
@@ -57363,7 +57340,7 @@
         "y": 454.75,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "On top of the tower. A member found the Alvin Orlowski card here.",
+        "description": "On top of the tower. Can contain the Alvin Orlowski card.",
         "screenshot": null
     },
     {
@@ -57458,7 +57435,7 @@
     },
     {
         "id": "vehicle-request-018",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 311.125,
         "y": 375.84375,
         "name": "'67 Transgressor (Wyman's request)",
@@ -57563,7 +57540,7 @@
         "y": 584.96875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the shed. A member found sunglasses.",
+        "description": "In the shed. Can contain sunglasses.",
         "screenshot": null
     },
     {
@@ -57593,7 +57570,7 @@
         "y": 609.5625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the D'Angelus Miles card here.",
+        "description": "Can contain the D'Angelus Miles card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-228.webp"
     },
     {
@@ -57673,7 +57650,7 @@
         "y": 624.25,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "In the phone box next to the power box. A member found the Dimitri Petrov card here.",
+        "description": "In the phone box next to the power box. Can contain the Dimitri Petrov card.",
         "screenshot": null
     },
     {
@@ -58153,7 +58130,7 @@
         "y": 438.59375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found sunglasses.",
+        "description": "Can contain sunglasses.",
         "screenshot": "screenshots/gta6-yellow-loot-box-246.webp"
     },
     {
@@ -58223,7 +58200,7 @@
         "y": 247.9375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Underdog (America's Next Top Hooker) card here.",
+        "description": "Can contain the Underdog (America's Next Top Hooker) card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-249.webp"
     },
     {
@@ -58353,7 +58330,7 @@
         "y": 334.09375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found jewelry ($50).",
+        "description": "Can contain jewelry ($50).",
         "screenshot": "screenshots/gta6-yellow-loot-box-252.webp"
     },
     {
@@ -58383,7 +58360,7 @@
         "y": 263.96875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "At the top of the tower. A member found parachutes and cash.",
+        "description": "At the top of the tower. Can contain parachutes and cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-254.webp"
     },
     {
@@ -58853,7 +58830,7 @@
         "y": 494.125,
         "name": "Yellow Loot Box: Kelly County #54",
         "type": "Yellow Loot Box",
-        "description": "At the top of the tower. A member found the Charlie Spears card here.",
+        "description": "At the top of the tower. Can contain the Charlie Spears card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-263.webp"
     },
     {
@@ -59035,16 +59012,6 @@
         "type": "Easter Egg",
         "description": "A Bugstar van from Los Santos next to a fumigation tent.",
         "screenshot": null
-    },
-    {
-        "id": "vehicle-spawn-082",
-        "kind": "vehicle",
-        "x": 468.28125,
-        "y": 416.71875,
-        "name": "Ocelot Jugular",
-        "type": "Standout vehicle",
-        "description": "",
-        "screenshot": "screenshots/gta6-vehicle-spawn-082.webp"
     },
     {
         "id": "hidden-package-167",
@@ -59333,7 +59300,7 @@
         "y": 405.0625,
         "name": "Yellow Loot Box: Port Gellhorn #41",
         "type": "Yellow Loot Box",
-        "description": "In the phone booth behind the shed. A member found the Perla card here.",
+        "description": "In the phone booth behind the shed. Can contain the Perla card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-273.webp"
     },
     {
@@ -59503,7 +59470,7 @@
         "y": 464.65625,
         "name": "Yellow Loot Box: La Perle #10",
         "type": "Yellow Loot Box",
-        "description": "On a picnic table. A member found the Andre Stevenson card here.",
+        "description": "On a picnic table. Can contain the Andre Stevenson card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-274.webp"
     },
     {
@@ -59523,7 +59490,7 @@
         "y": 389.25,
         "name": "Yellow Loot Box: Kelly County #56",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). On the beach by the pier. A member found the Blood Smith card (Backyard Wrestling) here.",
+        "description": "Random contents (a card, cash, jewelry...). On the beach by the pier. Can contain the Blood Smith card (Backyard Wrestling).",
         "screenshot": "screenshots/gta6-yellow-loot-box-276.webp"
     },
     {
@@ -59723,7 +59690,7 @@
         "y": 712.15625,
         "name": "Yellow Loot Box: Mariana County #36",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found sunglasses here.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain sunglasses.",
         "screenshot": "screenshots/gta6-yellow-loot-box-282.webp"
     },
     {
@@ -59873,7 +59840,7 @@
         "y": 346.15625,
         "name": "Yellow Loot Box: Port Gellhorn #42",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found a Backyard Wrestling card here.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain a Backyard Wrestling card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-287.webp"
     },
     {
@@ -59943,7 +59910,7 @@
         "y": 619.5625,
         "name": "Yellow Loot Box: Hamlet #12",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). On top of the Layin' Ink building. A member found drugs here.",
+        "description": "Random contents (a card, cash, jewelry...). On top of the Layin' Ink building. Can contain drugs.",
         "screenshot": "screenshots/gta6-yellow-loot-box-288.webp"
     },
     {
@@ -60103,7 +60070,7 @@
         "y": 426.6875,
         "name": "Yellow Loot Box: Gellhorn International Raceway #3",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found a wallet here.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain a wallet.",
         "screenshot": "screenshots/gta6-yellow-loot-box-275.webp"
     },
     {
@@ -60143,7 +60110,7 @@
         "y": 611.125,
         "name": "Yellow Loot Box: Hamlet #13",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A yellow phone box on the wall. A member found the Alvin Orlowski card (Liberty City Wrath) here.",
+        "description": "Random contents (a card, cash, jewelry...). A yellow phone box on the wall. Can contain the Alvin Orlowski card (Liberty City Wrath).",
         "screenshot": "screenshots/gta6-yellow-loot-box-293.webp"
     },
     {
@@ -60283,7 +60250,7 @@
         "y": 380.84375,
         "name": "SCOOP Container: Thrillbilly Mud Club #3",
         "type": "Scoop Container",
-        "description": "Open it with the Cut-Off Tool. Inside, in the brick shed (rightmost stall) on a server-farm shelf, a member found the Chico Bonez card (Backyard Wrestling).",
+        "description": "Open it with the Cut-Off Tool. Inside, in the brick shed (rightmost stall) on a server-farm shelf. Can contain the Chico Bonez card (Backyard Wrestling).",
         "screenshot": "screenshots/gta6-scoop-container-063.webp"
     },
     {
@@ -60673,7 +60640,7 @@
         "y": 391.875,
         "name": "Yellow Loot Box: Ambrosia #12",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). On top of the power station. A member found a wallet here.",
+        "description": "Random contents (a card, cash, jewelry...). On top of the power station. Can contain a wallet.",
         "screenshot": "screenshots/gta6-yellow-loot-box-296.webp"
     },
     {
@@ -60743,7 +60710,7 @@
         "y": 337.40625,
         "name": "SCOOP Container (warehouse)",
         "type": "Scoop Container",
-        "description": "Inside the warehouse. A member found Molotov cocktails in it.",
+        "description": "Inside the warehouse. Can contain Molotov cocktails.",
         "screenshot": "screenshots/gta6-scoop-container-064.webp"
     },
     {
@@ -60753,7 +60720,7 @@
         "y": 475.90625,
         "name": "Yellow Loot Box (top of the tower)",
         "type": "Yellow Loot Box",
-        "description": "In a yellow box at the top of the tower. A member found the Ali Zedan card (Vice City Manatees) here.",
+        "description": "In a yellow box at the top of the tower. Can contain the Ali Zedan card (Vice City Manatees).",
         "screenshot": null
     },
     {
@@ -60842,7 +60809,7 @@
         "x": 425.0625,
         "y": 488.75,
         "name": "Restaurant Santiago",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-105.webp"
     },
@@ -60885,16 +60852,6 @@
         "type": "Standout vehicle",
         "description": "In the first garage on the right.",
         "screenshot": "screenshots/gta6-vehicle-spawn-090.webp"
-    },
-    {
-        "id": "vehicle-spawn-091",
-        "kind": "vehicle",
-        "x": 530.5625,
-        "y": 499.71875,
-        "name": "Gallivanter Baller ST-D",
-        "type": "Standout vehicle",
-        "description": "In the second garage on the right.",
-        "screenshot": "screenshots/gta6-vehicle-spawn-091.webp"
     },
     {
         "id": "random-event-323",
@@ -60973,7 +60930,7 @@
         "y": 514,
         "name": "SCOOP Container (back of the ship)",
         "type": "Scoop Container",
-        "description": "At the back of the ship. A member found narcotics inside.",
+        "description": "At the back of the ship. Can contain narcotics.",
         "screenshot": null
     },
     {
@@ -61043,7 +61000,7 @@
         "y": 475.90625,
         "name": "SCOOP Container",
         "type": "Scoop Container",
-        "description": "A member found drugs inside.",
+        "description": "Can contain drugs.",
         "screenshot": "screenshots/gta6-scoop-container-068.webp"
     },
     {
@@ -61063,7 +61020,7 @@
         "y": 521.40625,
         "name": "Yellow Loot Box (rooftop)",
         "type": "Yellow Loot Box",
-        "description": "On the rooftop, near the north-west corner, south of the BASE jump cones. A member found the Carl Camp card (Los Santos Panic) here.",
+        "description": "On the rooftop, near the north-west corner, south of the BASE jump cones. Can contain the Carl Camp card (Los Santos Panic).",
         "screenshot": "screenshots/gta6-yellow-loot-box-298.webp"
     },
     {
@@ -61103,7 +61060,7 @@
         "y": 291.8125,
         "name": "Lockbox (trailer bathroom)",
         "type": "Yellow Loot Box",
-        "description": "A black lockbox in the trailer bathroom. A member found the Taylor Blanc card (Liberty City Penetrators) in it.",
+        "description": "A black lockbox in the trailer bathroom. Can contain the Taylor Blanc card (Liberty City Penetrators).",
         "screenshot": "screenshots/gta6-yellow-loot-box-303.webp"
     },
     {
@@ -61183,7 +61140,7 @@
         "y": 518.0625,
         "name": "SCOOP Container (scissor lift)",
         "type": "Scoop Container",
-        "description": "Use the scissor lift to reach it; it is on the other side. A member found a gun, body armor and explosives inside.",
+        "description": "Use the scissor lift to reach it; it is on the other side. Can contain a gun, body armor and explosives.",
         "screenshot": null
     },
     {
@@ -61313,7 +61270,7 @@
         "y": 532.46875,
         "name": "Wooden Crate (cash)",
         "type": "Scoop Container",
-        "description": "A member found money in the crate.",
+        "description": "Can contain money in the crate.",
         "screenshot": null
     },
     {
@@ -61383,7 +61340,7 @@
         "y": 470.53125,
         "name": "Yellow Loot Box (rooftop phone box)",
         "type": "Yellow Loot Box",
-        "description": "Take the elevator to the roof: in the yellow phone box. A member found a collectible card in it.",
+        "description": "Take the elevator to the roof: in the yellow phone box. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-308.webp"
     },
     {
@@ -61893,7 +61850,7 @@
         "y": 576.28125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Nicole card (Delights) here.",
+        "description": "Can contain the Nicole card (Delights).",
         "screenshot": "screenshots/gta6-yellow-loot-box-313.webp"
     },
     {
@@ -62043,7 +62000,7 @@
         "y": 386.125,
         "name": "SCOOP Container (behind the gun shop)",
         "type": "Scoop Container",
-        "description": "Round the back of the gun shop. A member found a grenade launcher inside.",
+        "description": "Round the back of the gun shop. Can contain a grenade launcher.",
         "screenshot": "screenshots/gta6-scoop-container-078.webp"
     },
     {
@@ -62113,7 +62070,7 @@
         "y": 499.9375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Mario card here.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Mario card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-316.webp"
     },
     {
@@ -62173,7 +62130,7 @@
         "y": 606.34375,
         "name": "Yellow Loot Box (phone box)",
         "type": "Yellow Loot Box",
-        "description": "In the yellow box on the wall, on the left side of the building (facing north). A member found cocaine in it.",
+        "description": "In the yellow box on the wall, on the left side of the building (facing north). Can contain cocaine.",
         "screenshot": "screenshots/gta6-yellow-loot-box-318.webp"
     },
     {
@@ -62303,7 +62260,7 @@
         "y": 590.5625,
         "name": "SCOOP Container ($332)",
         "type": "Scoop Container",
-        "description": "A member found $332 inside.",
+        "description": "Can contain $332.",
         "screenshot": "screenshots/gta6-scoop-container-081.webp"
     },
     {
@@ -62318,7 +62275,7 @@
     },
     {
         "id": "vehicle-request-019",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 356.375,
         "y": 437.1875,
         "name": "Mamba GT Shell (Wyman's request)",
@@ -62383,7 +62340,7 @@
         "y": 527.5,
         "name": "Yellow Loot Box (roof)",
         "type": "Yellow Loot Box",
-        "description": "Go round the back of the building to the ladder and climb onto the roof. A member found $180 inside.",
+        "description": "Go round the back of the building to the ladder and climb onto the roof. Can contain $180.",
         "screenshot": "screenshots/gta6-yellow-loot-box-323.webp"
     },
     {
@@ -62993,7 +62950,7 @@
         "y": 466.84375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found a vape inside.",
+        "description": "Can contain a vape.",
         "screenshot": "screenshots/gta6-yellow-loot-box-326.webp"
     },
     {
@@ -63113,7 +63070,7 @@
         "y": 300.53125,
         "name": "Yellow Loot Box (Kitty Litter garage)",
         "type": "Yellow Loot Box",
-        "description": "A member found money inside.",
+        "description": "Can contain money.",
         "screenshot": "screenshots/gta6-yellow-loot-box-332.webp"
     },
     {
@@ -63173,7 +63130,7 @@
         "y": 454.71875,
         "name": "Yellow Loot Box (warehouse)",
         "type": "Yellow Loot Box",
-        "description": "In the warehouse by the waste conveyor belt. A member found $1,328 inside.",
+        "description": "In the warehouse by the waste conveyor belt. Can contain $1,328.",
         "screenshot": "screenshots/gta6-yellow-loot-box-335.webp"
     },
     {
@@ -63323,7 +63280,7 @@
         "y": 478.65625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found a trading card in it.",
+        "description": "Can contain a trading card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-339.webp"
     },
     {
@@ -63453,7 +63410,7 @@
         "y": 389.5625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found some cash inside.",
+        "description": "Can contain some cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-342.webp"
     },
     {
@@ -63572,7 +63529,7 @@
         "x": 450.3125,
         "y": 506.9375,
         "name": "Alderney Joe's - Salton",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "Deli & sandwiches.",
         "screenshot": "screenshots/gta6-cafe-takeout-106.webp"
     },
@@ -63593,7 +63550,7 @@
         "y": 527.28125,
         "name": "Yellow Loot Box (stepladder)",
         "type": "Yellow Loot Box",
-        "description": "In a yellow container next to a stepladder. A member found jewelry and cash inside.",
+        "description": "In a yellow container next to a stepladder. Can contain jewelry and cash.",
         "screenshot": null
     },
     {
@@ -63653,7 +63610,7 @@
         "y": 506.1875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Perla card (Delights) here.",
+        "description": "Can contain the Perla card (Delights).",
         "screenshot": "screenshots/gta6-yellow-loot-box-349.webp"
     },
     {
@@ -63862,7 +63819,7 @@
         "x": 428.8125,
         "y": 702.4375,
         "name": "Key Lento Candy",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "Ice cream and shakes.",
         "screenshot": "screenshots/gta6-cafe-takeout-107.webp"
     },
@@ -63873,7 +63830,7 @@
         "y": 718,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...). A member found the Christian Delgado card (Liberty City Swingers) here.",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Christian Delgado card (Liberty City Swingers).",
         "screenshot": "screenshots/gta6-yellow-loot-box-358.webp"
     },
     {
@@ -63983,7 +63940,7 @@
         "y": 686.5625,
         "name": "SCOOP Container (acid)",
         "type": "Scoop Container",
-        "description": "A member found acid inside.",
+        "description": "Can contain acid.",
         "screenshot": "screenshots/gta6-scoop-container-088.webp"
     },
     {
@@ -64073,7 +64030,7 @@
         "y": 238.6875,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found some cash inside.",
+        "description": "Can contain some cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-364.webp"
     },
     {
@@ -64133,7 +64090,7 @@
         "y": 299.9375,
         "name": "Yellow Loot Box (back porch)",
         "type": "Yellow Loot Box",
-        "description": "On the back porch. A member found shrooms in it.",
+        "description": "On the back porch. Can contain shrooms.",
         "screenshot": "screenshots/gta6-yellow-loot-box-368.webp"
     },
     {
@@ -64193,7 +64150,7 @@
         "y": 474.09375,
         "name": "Yellow Loot Box (Jack of Hearts roof)",
         "type": "Yellow Loot Box",
-        "description": "In the phone box on the roof of the club. A member found the Bill Norton card here.",
+        "description": "In the phone box on the roof of the club. Can contain the Bill Norton card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-372.webp"
     },
     {
@@ -64223,7 +64180,7 @@
         "y": 498.21875,
         "name": "Yellow Loot Box (closed store)",
         "type": "Yellow Loot Box",
-        "description": "In an empty, closed store. A member found a wallet in it.",
+        "description": "In an empty, closed store. Can contain a wallet.",
         "screenshot": "screenshots/gta6-yellow-loot-box-373.webp"
     },
     {
@@ -64253,7 +64210,7 @@
         "y": 479.75,
         "name": "Yellow Loot Box (water tower)",
         "type": "Yellow Loot Box",
-        "description": "On top of the water tower. A member found the Chastity card here.",
+        "description": "On top of the water tower. Can contain the Chastity card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-375.webp"
     },
     {
@@ -64373,7 +64330,7 @@
         "y": 310.28125,
         "name": "Yellow Loot Box (weed shack)",
         "type": "Yellow Loot Box",
-        "description": "In the abandoned shack with the weed grow. A member found the Asher Rodriguez card here.",
+        "description": "In the abandoned shack with the weed grow. Can contain the Asher Rodriguez card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-379.webp"
     },
     {
@@ -64463,7 +64420,7 @@
         "y": 605.78125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Chico Bonez card (Backyard Wrestling) here.",
+        "description": "Can contain the Chico Bonez card (Backyard Wrestling).",
         "screenshot": "screenshots/gta6-yellow-loot-box-387.webp"
     },
     {
@@ -64533,7 +64490,7 @@
         "y": 550.875,
         "name": "SCOOP Crate (frag grenades)",
         "type": "Scoop Container",
-        "description": "Against the container across from the parking lot. A member found frag grenades inside.",
+        "description": "Against the container across from the parking lot. Can contain frag grenades.",
         "screenshot": "screenshots/gta6-scoop-container-095.webp"
     },
     {
@@ -64583,7 +64540,7 @@
         "y": 371.84375,
         "name": "Yellow Loot Box (garage roof)",
         "type": "Yellow Loot Box",
-        "description": "On the roof of the garage. A member found cash.",
+        "description": "On the roof of the garage. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-394.webp"
     },
     {
@@ -64613,7 +64570,7 @@
         "y": 316.40625,
         "name": "Yellow Loot Box (pier edge)",
         "type": "Yellow Loot Box",
-        "description": "On the edge of the pier. A member found the Garth Buxton card (Liberty City Swingers) here.",
+        "description": "On the edge of the pier. Can contain the Garth Buxton card (Liberty City Swingers).",
         "screenshot": "screenshots/gta6-yellow-loot-box-396.webp"
     },
     {
@@ -64657,16 +64614,6 @@
         "screenshot": "screenshots/gta6-yellow-loot-box-399.webp"
     },
     {
-        "id": "waink-landmark-032",
-        "kind": "waink",
-        "x": 373.34375,
-        "y": 726.53125,
-        "name": "Thicc Herbie",
-        "type": "WAiNK landmark",
-        "description": "",
-        "screenshot": null
-    },
-    {
         "id": "random-event-400",
         "kind": "event",
         "x": 559.9375,
@@ -64693,7 +64640,7 @@
         "y": 401.71875,
         "name": "SCOOP Container (lumber yard)",
         "type": "Scoop Container",
-        "description": "In the lumber yard. A member found sticky bombs inside.",
+        "description": "In the lumber yard. Can contain sticky bombs.",
         "screenshot": "screenshots/gta6-scoop-container-099.webp"
     },
     {
@@ -64733,7 +64680,7 @@
         "y": 492.34375,
         "name": "Yellow Loot Box (ladder)",
         "type": "Yellow Loot Box",
-        "description": "On a ladder. A member found a card in it.",
+        "description": "On a ladder. Can contain a card.",
         "screenshot": null
     },
     {
@@ -64893,7 +64840,7 @@
         "y": 282.875,
         "name": "SCOOP Crate (greenhouse)",
         "type": "Scoop Container",
-        "description": "In the greenhouse. A member found cash.",
+        "description": "In the greenhouse. Can contain cash.",
         "screenshot": null
     },
     {
@@ -64903,7 +64850,7 @@
         "y": 512.40625,
         "name": "SCOOP Crate (train wagon)",
         "type": "Scoop Container",
-        "description": "Inside the abandoned blue train wagon. A member found 3 Driip vapes.",
+        "description": "Inside the abandoned blue train wagon. Can contain 3 Driip vapes.",
         "screenshot": "screenshots/gta6-scoop-container-101.webp"
     },
     {
@@ -64942,7 +64889,7 @@
         "x": 482.59375,
         "y": 463.59375,
         "name": "Jeudy's Restaurant",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "Soul food takeout window.",
         "screenshot": null
     },
@@ -65363,7 +65310,7 @@
         "y": 390,
         "name": "Lockbox (batting cages)",
         "type": "Yellow Loot Box",
-        "description": "A yellow lockbox in the batting cages. A member found crystal in it.",
+        "description": "A yellow lockbox in the batting cages. Can contain crystal.",
         "screenshot": "screenshots/gta6-yellow-loot-box-381.webp"
     },
     {
@@ -65443,7 +65390,7 @@
         "y": 542.8125,
         "name": "Yellow Loot Box (table)",
         "type": "Yellow Loot Box",
-        "description": "On the table beside the wall. A member found weed.",
+        "description": "On the table beside the wall. Can contain weed.",
         "screenshot": null
     },
     {
@@ -65503,7 +65450,7 @@
         "y": 461.78125,
         "name": "Yellow Loot Box (La Perle)",
         "type": "Yellow Loot Box",
-        "description": "A member found cash in it.",
+        "description": "Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-374.webp"
     },
     {
@@ -65643,7 +65590,7 @@
         "y": 426.5,
         "name": "Yellow Loot Box (power control building)",
         "type": "Yellow Loot Box",
-        "description": "On the ground by the door inside the power control building. A member found a card.",
+        "description": "On the ground by the door inside the power control building. Can contain a card.",
         "screenshot": null
     },
     {
@@ -65853,7 +65800,7 @@
         "y": 491.53125,
         "name": "Yellow Loot Box (gun store roof)",
         "type": "Yellow Loot Box",
-        "description": "On the roof of the gun store, in the corner under the Globe Oil sign. A member found 3 wallets inside.",
+        "description": "On the roof of the gun store, in the corner under the Globe Oil sign. Can contain 3 wallets.",
         "screenshot": "screenshots/gta6-yellow-loot-box-409.webp"
     },
     {
@@ -65923,7 +65870,7 @@
         "y": 458.03125,
         "name": "Yellow Loot Box (sunken boat)",
         "type": "Yellow Loot Box",
-        "description": "Inside the sunken boat. A member found ecstasy in it.",
+        "description": "Inside the sunken boat. Can contain ecstasy.",
         "screenshot": "screenshots/gta6-yellow-loot-box-412.webp"
     },
     {
@@ -65953,7 +65900,7 @@
         "y": 501.3125,
         "name": "Lockbox (pool table)",
         "type": "Yellow Loot Box",
-        "description": "On a table near the pool, in a lockbox. A member found the Garth Buxton card here.",
+        "description": "On a table near the pool, in a lockbox. Can contain the Garth Buxton card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-415.webp"
     },
     {
@@ -66034,16 +65981,6 @@
         "name": "Meteorite Fragment (underwater cave)",
         "type": "Meteorite",
         "description": "In the underwater cave.",
-        "screenshot": null
-    },
-    {
-        "id": "ahol-street-art-079",
-        "kind": "streetart",
-        "x": 486.5625,
-        "y": 516.03125,
-        "name": "Ahol Street Art: Pallet 353",
-        "type": "Ahol Street Art",
-        "description": "",
         "screenshot": null
     },
     {
@@ -66163,7 +66100,7 @@
         "y": 627.78125,
         "name": "SCOOP Crate (weed, warehouse)",
         "type": "Scoop Container",
-        "description": "In a warehouse. A member found weed.",
+        "description": "In a warehouse. Can contain weed.",
         "screenshot": "screenshots/gta6-scoop-container-105.webp"
     },
     {
@@ -66302,7 +66239,7 @@
         "x": 298.78125,
         "y": 503.9375,
         "name": "Sweet Releaf",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "Tea and cakes.",
         "screenshot": "screenshots/gta6-cafe-takeout-109.webp"
     },
@@ -66312,7 +66249,7 @@
         "x": 298.53125,
         "y": 503.875,
         "name": "Janet's Bakery",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-110.webp"
     },
@@ -66623,7 +66560,7 @@
         "y": 475.40625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found money in it.",
+        "description": "Can contain money.",
         "screenshot": "screenshots/gta6-yellow-loot-box-426.webp"
     },
     {
@@ -67067,16 +67004,6 @@
         "screenshot": "screenshots/gta6-card-los-santos-panic-018.webp"
     },
     {
-        "id": "card-los-santos-panic-019",
-        "kind": "card",
-        "x": 475.08125,
-        "y": 289.14375,
-        "name": "Los Santos Panic card: Jakob Markic (Yellow)",
-        "type": "Los Santos Panic card",
-        "description": "",
-        "screenshot": "screenshots/gta6-card-los-santos-panic-019.webp"
-    },
-    {
         "id": "card-liberty-city-penetrators-022",
         "kind": "card",
         "x": 520.309375,
@@ -67415,16 +67342,6 @@
         "type": "Vice City Club De Futbol card",
         "description": "Inside the boathouse, upstairs in the office, on the noticeboard.",
         "screenshot": "screenshots/gta6-card-vice-city-club-de-futbol-020.webp"
-    },
-    {
-        "id": "card-vice-city-manatees-027",
-        "kind": "card",
-        "x": 540.003125,
-        "y": 471.75625,
-        "name": "Vice City Manatees card: John Morgan (Dusty Pink)",
-        "type": "Vice City Manatees card",
-        "description": "Inside the locked garage, behind the gold SUV, on the framed jersey.",
-        "screenshot": "screenshots/gta6-card-vice-city-manatees-027.webp"
     },
     {
         "id": "card-los-santos-pounders-022",
@@ -68203,7 +68120,7 @@
         "y": 562.3125,
         "name": "Yellow Loot Box (phone box, upstairs)",
         "type": "Yellow Loot Box",
-        "description": "Near the staircase upstairs. A member found a card inside.",
+        "description": "Near the staircase upstairs. Can contain a card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-417.webp"
     },
     {
@@ -68243,7 +68160,7 @@
         "y": 484.53125,
         "name": "Yellow Loot Box (roof)",
         "type": "Yellow Loot Box",
-        "description": "On the roof. A member found the Cleo card (Delights) inside.",
+        "description": "On the roof. Can contain the Cleo card (Delights).",
         "screenshot": "screenshots/gta6-yellow-loot-box-413.webp"
     },
     {
@@ -68263,7 +68180,7 @@
         "y": 460.5,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found money in it.",
+        "description": "Can contain money.",
         "screenshot": "screenshots/gta6-yellow-loot-box-411.webp"
     },
     {
@@ -68373,7 +68290,7 @@
         "y": 547.0625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found a wallet.",
+        "description": "Can contain a wallet.",
         "screenshot": "screenshots/gta6-yellow-loot-box-405.webp"
     },
     {
@@ -68393,7 +68310,7 @@
         "y": 435.09375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found cash.",
+        "description": "Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-404.webp"
     },
     {
@@ -68553,7 +68470,7 @@
         "y": 553.5,
         "name": "SCOOP Container (water treatment plant)",
         "type": "Scoop Container",
-        "description": "Use a forklift or an excavator to move the objects out of the way. A member found rifles and ammo inside.",
+        "description": "Use a forklift or an excavator to move the objects out of the way. Can contain rifles and ammo.",
         "screenshot": "screenshots/gta6-scoop-container-109.webp"
     },
     {
@@ -68853,7 +68770,7 @@
         "y": 419.5,
         "name": "SCOOP Container",
         "type": "Scoop Container",
-        "description": "A member found a Cypher with a flames livery here.",
+        "description": "Can contain a Cypher with a flames livery.",
         "screenshot": "screenshots/gta6-scoop-container-114.webp"
     },
     {
@@ -69068,7 +68985,7 @@
     },
     {
         "id": "atm-196",
-        "kind": "bank",
+        "kind": "shop",
         "x": 472.1875,
         "y": 314.21875,
         "name": "ATM: Xero Gas Station - Millport",
@@ -69293,7 +69210,7 @@
         "y": 419.46875,
         "name": "Yellow Loot Box (Paper Boys factory)",
         "type": "Yellow Loot Box",
-        "description": "Behind the Paper Boys factory. A member found the Vice City Flamingos card Sammy Woodsworth here.",
+        "description": "Behind the Paper Boys factory. Can contain the Vice City Flamingos card Sammy Woodsworth.",
         "screenshot": "screenshots/gta6-yellow-loot-box-442.webp"
     },
     {
@@ -69373,7 +69290,7 @@
         "y": 335.5,
         "name": "Yellow Loot Box (cave)",
         "type": "Yellow Loot Box",
-        "description": "In the cave. A member found the Si-Woo Choo card here.",
+        "description": "In the cave. Can contain the Si-Woo Choo card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-438.webp"
     },
     {
@@ -69383,7 +69300,7 @@
         "y": 387.84375,
         "name": "SCOOP Container (Smokescreen Carbon RS)",
         "type": "Scoop Container",
-        "description": "Use the bulldozer nearby to get to the container. A member found a Smokescreen Carbon RS inside.",
+        "description": "Use the bulldozer nearby to get to the container. Can contain a Smokescreen Carbon RS.",
         "screenshot": "screenshots/gta6-scoop-container-110.webp"
     },
     {
@@ -69493,7 +69410,7 @@
         "y": 457.875,
         "name": "Yellow Loot Box (phone box)",
         "type": "Yellow Loot Box",
-        "description": "Climb the ladder onto the roof: the yellow box is next to the door. A member found a Liberty City Swingers card.",
+        "description": "Climb the ladder onto the roof: the yellow box is next to the door. Can contain a Liberty City Swingers card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-433.webp"
     },
     {
@@ -70382,7 +70299,7 @@
         "x": 485.34375,
         "y": 509.53125,
         "name": "Coffee Break Cafe and Deli",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-111.webp"
     },
@@ -70402,7 +70319,7 @@
         "x": 484.59375,
         "y": 509.28125,
         "name": "The Good Dough Bagel Co",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "On first floor in the middle of the foyer",
         "screenshot": "screenshots/gta6-cafe-takeout-112.webp"
     },
@@ -70412,7 +70329,7 @@
         "x": 484.75,
         "y": 509.375,
         "name": "The Metro Snack Bar",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "On the first level in the middle do the foyer behind “The Good Dough Bagel Co”",
         "screenshot": "screenshots/gta6-cafe-takeout-113.webp"
     },
@@ -71898,7 +71815,7 @@
     },
     {
         "id": "atm-197",
-        "kind": "bank",
+        "kind": "shop",
         "x": 413.34375,
         "y": 293.96875,
         "name": "ATM: Lummox County",
@@ -71908,7 +71825,7 @@
     },
     {
         "id": "atm-198",
-        "kind": "bank",
+        "kind": "shop",
         "x": 371.6875,
         "y": 505,
         "name": "ATM: Vice-Dale County #8",
@@ -71918,7 +71835,7 @@
     },
     {
         "id": "atm-199",
-        "kind": "bank",
+        "kind": "shop",
         "x": 467.90625,
         "y": 433.1875,
         "name": "ATM: Belville #2",
@@ -71928,7 +71845,7 @@
     },
     {
         "id": "atm-200",
-        "kind": "bank",
+        "kind": "shop",
         "x": 467.46875,
         "y": 312.96875,
         "name": "ATM: Millport",
@@ -71938,7 +71855,7 @@
     },
     {
         "id": "atm-201",
-        "kind": "bank",
+        "kind": "shop",
         "x": 358.03125,
         "y": 619.09375,
         "name": "ATM: Watson Bay",
@@ -71948,7 +71865,7 @@
     },
     {
         "id": "atm-202",
-        "kind": "bank",
+        "kind": "shop",
         "x": 477.0625,
         "y": 309.40625,
         "name": "ATM: Millport #2",
@@ -71958,7 +71875,7 @@
     },
     {
         "id": "atm-203",
-        "kind": "bank",
+        "kind": "shop",
         "x": 298.0625,
         "y": 495.28125,
         "name": "ATM: Capri #3",
@@ -71968,7 +71885,7 @@
     },
     {
         "id": "atm-204",
-        "kind": "bank",
+        "kind": "shop",
         "x": 429.125,
         "y": 382.25,
         "name": "ATM: Ambrosia",
@@ -71978,7 +71895,7 @@
     },
     {
         "id": "atm-205",
-        "kind": "bank",
+        "kind": "shop",
         "x": 351.28125,
         "y": 611.8125,
         "name": "ATM: Watson Bay #2",
@@ -71988,7 +71905,7 @@
     },
     {
         "id": "atm-206",
-        "kind": "bank",
+        "kind": "shop",
         "x": 575.15625,
         "y": 474.9375,
         "name": "ATM: Ocean Beach #8",
@@ -71998,7 +71915,7 @@
     },
     {
         "id": "atm-207",
-        "kind": "bank",
+        "kind": "shop",
         "x": 385.5625,
         "y": 287.78125,
         "name": "ATM: Lummox County #2",
@@ -72008,7 +71925,7 @@
     },
     {
         "id": "atm-208",
-        "kind": "bank",
+        "kind": "shop",
         "x": 332.03125,
         "y": 305.25,
         "name": "ATM: Lummox County #3",
@@ -72018,7 +71935,7 @@
     },
     {
         "id": "atm-209",
-        "kind": "bank",
+        "kind": "shop",
         "x": 463.53125,
         "y": 422.90625,
         "name": "ATM: Belville #3",
@@ -72028,7 +71945,7 @@
     },
     {
         "id": "atm-210",
-        "kind": "bank",
+        "kind": "shop",
         "x": 354.15625,
         "y": 614.5,
         "name": "ATM: Watson Bay #3",
@@ -72038,7 +71955,7 @@
     },
     {
         "id": "atm-211",
-        "kind": "bank",
+        "kind": "shop",
         "x": 295.6875,
         "y": 510.8125,
         "name": "ATM: Capri #4",
@@ -72048,7 +71965,7 @@
     },
     {
         "id": "atm-212",
-        "kind": "bank",
+        "kind": "shop",
         "x": 501.28125,
         "y": 388.96875,
         "name": "ATM: Waning Sands #8",
@@ -72058,7 +71975,7 @@
     },
     {
         "id": "atm-213",
-        "kind": "bank",
+        "kind": "shop",
         "x": 575.375,
         "y": 475.8125,
         "name": "ATM: Ocean Beach #9",
@@ -72068,7 +71985,7 @@
     },
     {
         "id": "atm-214",
-        "kind": "bank",
+        "kind": "shop",
         "x": 574.25,
         "y": 475.5,
         "name": "ATM: Ocean Beach #10",
@@ -72078,7 +71995,7 @@
     },
     {
         "id": "atm-215",
-        "kind": "bank",
+        "kind": "shop",
         "x": 477.53125,
         "y": 309.1875,
         "name": "ATM: Millport #3",
@@ -72088,7 +72005,7 @@
     },
     {
         "id": "atm-216",
-        "kind": "bank",
+        "kind": "shop",
         "x": 425.5,
         "y": 376.5625,
         "name": "ATM: Ambrosia #2",
@@ -72098,7 +72015,7 @@
     },
     {
         "id": "atm-217",
-        "kind": "bank",
+        "kind": "shop",
         "x": 517.3125,
         "y": 385.8125,
         "name": "ATM: Waning Sands #9",
@@ -72108,7 +72025,7 @@
     },
     {
         "id": "atm-218",
-        "kind": "bank",
+        "kind": "shop",
         "x": 344.96875,
         "y": 402.34375,
         "name": "ATM: Kelly County #6",
@@ -72118,7 +72035,7 @@
     },
     {
         "id": "atm-219",
-        "kind": "bank",
+        "kind": "shop",
         "x": 425.6875,
         "y": 375.21875,
         "name": "ATM: Ambrosia #3",
@@ -72128,7 +72045,7 @@
     },
     {
         "id": "atm-220",
-        "kind": "bank",
+        "kind": "shop",
         "x": 360.5625,
         "y": 617.53125,
         "name": "ATM: Watson Bay #4",
@@ -72138,7 +72055,7 @@
     },
     {
         "id": "atm-221",
-        "kind": "bank",
+        "kind": "shop",
         "x": 468.5625,
         "y": 424.40625,
         "name": "ATM: Belville #4",
@@ -72148,7 +72065,7 @@
     },
     {
         "id": "atm-222",
-        "kind": "bank",
+        "kind": "shop",
         "x": 307.875,
         "y": 517.6875,
         "name": "ATM: Capri #5",
@@ -72158,7 +72075,7 @@
     },
     {
         "id": "atm-223",
-        "kind": "bank",
+        "kind": "shop",
         "x": 505.875,
         "y": 386.375,
         "name": "ATM: Waning Sands #10",
@@ -72168,7 +72085,7 @@
     },
     {
         "id": "atm-224",
-        "kind": "bank",
+        "kind": "shop",
         "x": 506.03125,
         "y": 387.8125,
         "name": "ATM: Waning Sands #11",
@@ -72605,16 +72522,6 @@
         "type": "Scoop Container",
         "description": "Contained a rare weapon.",
         "screenshot": "screenshots/gta6-scoop-container-135.webp"
-    },
-    {
-        "id": "vehicle-spawn-165",
-        "kind": "vehicle",
-        "x": 494.34375,
-        "y": 466.25,
-        "name": "Buckingham Jubilee (dealership)",
-        "type": "Standout vehicle",
-        "description": "Inside the dealership.",
-        "screenshot": "screenshots/gta6-vehicle-spawn-165.webp"
     },
     {
         "id": "scoop-container-136",
@@ -73092,7 +72999,7 @@
         "x": 498.1875,
         "y": 390.1875,
         "name": "Valentine Dr - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73102,7 +73009,7 @@
         "x": 467.78125,
         "y": 423.0625,
         "name": "Discovery St - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": "screenshots/gta6-bus-stop-278.webp"
     },
@@ -73112,7 +73019,7 @@
         "x": 498.1875,
         "y": 390.78125,
         "name": "Valentine Dr - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73122,7 +73029,7 @@
         "x": 352.0625,
         "y": 616.0625,
         "name": "Seabell Ave - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73132,7 +73039,7 @@
         "x": 381.125,
         "y": 286.78125,
         "name": "US-628 - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": "screenshots/gta6-bus-stop-281.webp"
     },
@@ -73142,7 +73049,7 @@
         "x": 308.875,
         "y": 495.90625,
         "name": "East Buckley Dr",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73152,7 +73059,7 @@
         "x": 498.21875,
         "y": 389.59375,
         "name": "Valentine Dr - C",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73162,7 +73069,7 @@
         "x": 425.1875,
         "y": 381.9375,
         "name": "US-35",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": "screenshots/gta6-bus-stop-284.webp"
     },
@@ -73172,7 +73079,7 @@
         "x": 466.3125,
         "y": 313.21875,
         "name": "US-628 - C",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": "screenshots/gta6-bus-stop-285.webp"
     },
@@ -73182,7 +73089,7 @@
         "x": 341.375,
         "y": 298.84375,
         "name": "SR-45",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73192,7 +73099,7 @@
         "x": 381.9375,
         "y": 288.71875,
         "name": "US-628 - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": "screenshots/gta6-bus-stop-287.webp"
     },
@@ -74118,7 +74025,7 @@
     },
     {
         "id": "atm-225",
-        "kind": "bank",
+        "kind": "shop",
         "x": 502.3125,
         "y": 570.1875,
         "name": "ATM: Catalan Key #3",
@@ -74128,7 +74035,7 @@
     },
     {
         "id": "atm-226",
-        "kind": "bank",
+        "kind": "shop",
         "x": 464.5625,
         "y": 505,
         "name": "ATM: Little Cuba #10",
@@ -75448,7 +75355,7 @@
     },
     {
         "id": "atm-227",
-        "kind": "bank",
+        "kind": "shop",
         "x": 460.25,
         "y": 576.15625,
         "name": "ATM: Southside #6",
@@ -75702,7 +75609,7 @@
         "x": 464.75,
         "y": 530.71875,
         "name": "Dave’s Pit Stop: Cafe and Restaurant",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-114.webp"
     },
@@ -78357,16 +78264,6 @@
         "screenshot": "screenshots/gta6-yellow-loot-box-546.webp"
     },
     {
-        "id": "hidden-package-247",
-        "kind": "package",
-        "x": 307.21875,
-        "y": 411.28125,
-        "name": "Crystal (inside the car)",
-        "type": "Hidden package",
-        "description": "Inside the car",
-        "screenshot": "screenshots/gta6-hidden-package-247.webp"
-    },
-    {
         "id": "hidden-package-248",
         "kind": "package",
         "x": 301.03125,
@@ -78981,7 +78878,7 @@
         "kind": "package",
         "x": 307.1875,
         "y": 411.28125,
-        "name": "Drug Stash (car next to a gnome)",
+        "name": "Crystal (car next to a gnome)",
         "type": "Hidden package",
         "description": "Inside the car next to the gnome.",
         "screenshot": "screenshots/gta6-hidden-package-254.webp"
@@ -80733,7 +80630,7 @@
         "y": 678.15625,
         "name": "Mailbox",
         "type": "Yellow Loot Box",
-        "description": "Kick it open. A member found cash inside.",
+        "description": "Kick it open. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-596.webp"
     },
     {
@@ -80813,7 +80710,7 @@
         "y": 679.90625,
         "name": "Mailbox",
         "type": "Yellow Loot Box",
-        "description": "Kick it open. A member found a Liberty City Wrath card (Dartanyon Pearson) inside.",
+        "description": "Kick it open. Can contain a Liberty City Wrath card (Dartanyon Pearson).",
         "screenshot": "screenshots/gta6-yellow-loot-box-598.webp"
     },
     {
@@ -80823,7 +80720,7 @@
         "y": 678.96875,
         "name": "Mailbox",
         "type": "Yellow Loot Box",
-        "description": "Kick it open. A member found cash inside.",
+        "description": "Kick it open. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-599.webp"
     },
     {
@@ -80963,7 +80860,7 @@
         "y": 396.46875,
         "name": "Yellow Loot Box (shed)",
         "type": "Yellow Loot Box",
-        "description": "On the shelves in the shed. A member found sticky bombs in it.",
+        "description": "On the shelves in the shed. Can contain sticky bombs.",
         "screenshot": "screenshots/gta6-yellow-loot-box-604.webp"
     },
     {
@@ -80983,7 +80880,7 @@
         "y": 512.53125,
         "name": "Yellow Loot Box (top of the cell tower)",
         "type": "Yellow Loot Box",
-        "description": "In the phone box on top of the cell tower. A member found a Vice City Flamingos card in it.",
+        "description": "In the phone box on top of the cell tower. Can contain a Vice City Flamingos card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-606.webp"
     },
     {
@@ -81033,7 +80930,7 @@
         "y": 426.21875,
         "name": "Mailbox",
         "type": "Yellow Loot Box",
-        "description": "Kick it open. A member found a Backyard Wrestling card (The Shovel) in it.",
+        "description": "Kick it open. Can contain a Backyard Wrestling card (The Shovel).",
         "screenshot": "screenshots/gta6-yellow-loot-box-607.webp"
     },
     {
@@ -81123,7 +81020,7 @@
         "y": 490.96875,
         "name": "Yellow Loot Box (motel, second floor)",
         "type": "Yellow Loot Box",
-        "description": "On the second floor. A member found adrenaline in it.",
+        "description": "On the second floor. Can contain adrenaline.",
         "screenshot": "screenshots/gta6-yellow-loot-box-608.webp"
     },
     {
@@ -81143,7 +81040,7 @@
         "y": 490.75,
         "name": "Yellow Loot Box (alley)",
         "type": "Yellow Loot Box",
-        "description": "A member found cigarettes in it.",
+        "description": "Can contain cigarettes.",
         "screenshot": "screenshots/gta6-yellow-loot-box-609.webp"
     },
     {
@@ -81233,7 +81130,7 @@
         "y": 458.375,
         "name": "Yellow Loot Box (courtyard)",
         "type": "Yellow Loot Box",
-        "description": "A member found a Zombix drink in it.",
+        "description": "Can contain a Zombix drink.",
         "screenshot": "screenshots/gta6-yellow-loot-box-611.webp"
     },
     {
@@ -81243,7 +81140,7 @@
         "y": 474.375,
         "name": "Yellow Loot Box (portable toilet)",
         "type": "Yellow Loot Box",
-        "description": "Inside the open portable toilet. A member found a collectible card in it.",
+        "description": "Inside the open portable toilet. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-612.webp"
     },
     {
@@ -81313,7 +81210,7 @@
         "y": 584.8125,
         "name": "Yellow Loot Box (antenna mast, phone box)",
         "type": "Yellow Loot Box",
-        "description": "Climb the antenna mast: a yellow phone box on one of the levels. A member found a Los Santos Panic card in it.",
+        "description": "Climb the antenna mast: a yellow phone box on one of the levels. Can contain a Los Santos Panic card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-614.webp"
     },
     {
@@ -81352,7 +81249,7 @@
         "x": 484.15625,
         "y": 509.09375,
         "name": "Torreri Bread - Downtown",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-115.webp"
     },
@@ -81393,7 +81290,7 @@
         "y": 317.40625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found cigarettes in it.",
+        "description": "Can contain cigarettes.",
         "screenshot": "screenshots/gta6-yellow-loot-box-616.webp"
     },
     {
@@ -81473,7 +81370,7 @@
         "y": 568.75,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found a wallet in it.",
+        "description": "Can contain a wallet.",
         "screenshot": "screenshots/gta6-yellow-loot-box-618.webp"
     },
     {
@@ -81513,7 +81410,7 @@
         "y": 285.78125,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found a collectible card in it.",
+        "description": "Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-620.webp"
     },
     {
@@ -81573,7 +81470,7 @@
         "y": 705.75,
         "name": "SCOOP Container (medkits)",
         "type": "Scoop Container",
-        "description": "A member found health items inside.",
+        "description": "Can contain health items.",
         "screenshot": "screenshots/gta6-scoop-container-193.webp"
     },
     {
@@ -81873,7 +81770,7 @@
         "y": 356.3125,
         "name": "Yellow Loot Box (back of the house, by the bar)",
         "type": "Yellow Loot Box",
-        "description": "At the back of the house, by the bar. A member found a Backyard Wrestling card (Katie K) in it.",
+        "description": "At the back of the house, by the bar. Can contain a Backyard Wrestling card (Katie K).",
         "screenshot": "screenshots/gta6-yellow-loot-box-627.webp"
     },
     {
@@ -81933,7 +81830,7 @@
         "y": 468.21875,
         "name": "Yellow Loot Box (roof)",
         "type": "Yellow Loot Box",
-        "description": "On the roof. A member found a Jack of Hearts card in it.",
+        "description": "On the roof. Can contain a Jack of Hearts card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-632.webp"
     },
     {
@@ -81993,7 +81890,7 @@
         "y": 617.96875,
         "name": "Yellow Loot Box (behind the shutters)",
         "type": "Yellow Loot Box",
-        "description": "Open the shutters: the box is inside. A member found the Julian Hall card in it.",
+        "description": "Open the shutters: the box is inside. Can contain the Julian Hall card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-634.webp"
     },
     {
@@ -82293,7 +82190,7 @@
         "y": 257.84375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found sunglasses and jewelry in it.",
+        "description": "Can contain sunglasses and jewelry.",
         "screenshot": "screenshots/gta6-yellow-loot-box-639.webp"
     },
     {
@@ -82373,7 +82270,7 @@
         "y": 603.78125,
         "name": "SCOOP Box (Marshland sign)",
         "type": "Scoop Container",
-        "description": "By the Marshland sign. A member found a protein bar inside.",
+        "description": "By the Marshland sign. Can contain a protein bar.",
         "screenshot": "screenshots/gta6-scoop-container-202.webp"
     },
     {
@@ -82543,7 +82440,7 @@
         "y": 465.5,
         "name": "Yellow Loot Box (top of the tallest building)",
         "type": "Yellow Loot Box",
-        "description": "On the top of the tallest building. A member found cash in it.",
+        "description": "On the top of the tallest building. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-645.webp"
     },
     {
@@ -82673,7 +82570,7 @@
         "y": 377.15625,
         "name": "SCOOP Container (wallet)",
         "type": "Scoop Container",
-        "description": "A member found a wallet inside.",
+        "description": "Can contain a wallet.",
         "screenshot": "screenshots/gta6-scoop-container-204.webp"
     },
     {
@@ -82693,7 +82590,7 @@
         "y": 368.625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found $30 of jewelry and red sunglasses in it.",
+        "description": "Can contain $30 of jewelry and red sunglasses.",
         "screenshot": "screenshots/gta6-yellow-loot-box-649.webp"
     },
     {
@@ -82773,7 +82670,7 @@
         "y": 426.3125,
         "name": "Yellow Loot Box (phone box)",
         "type": "Yellow Loot Box",
-        "description": "A member found a Backyard Wrestling card in it.",
+        "description": "Can contain a Backyard Wrestling card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-651.webp"
     },
     {
@@ -82793,7 +82690,7 @@
         "y": 552.375,
         "name": "Yellow Loot Box (high up in the garage)",
         "type": "Yellow Loot Box",
-        "description": "The box sits high up in the garage: shoot it so it falls to the ground. A member found the Santiago Lopez card in it.",
+        "description": "The box sits high up in the garage: shoot it so it falls to the ground. Can contain the Santiago Lopez card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-652.webp"
     },
     {
@@ -82823,7 +82720,7 @@
         "y": 549.03125,
         "name": "Yellow Loot Box (roof)",
         "type": "Yellow Loot Box",
-        "description": "On the roof of the building. A member found cash in it.",
+        "description": "On the roof of the building. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-654.webp"
     },
     {
@@ -82943,7 +82840,7 @@
         "y": 477.375,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found a Liberty City Penetrators card (Asher Rodriguez) in it.",
+        "description": "Can contain a Liberty City Penetrators card (Asher Rodriguez).",
         "screenshot": "screenshots/gta6-yellow-loot-box-658.webp"
     },
     {
@@ -82993,7 +82890,7 @@
         "y": 465.0625,
         "name": "Yellow Loot Box (billboard)",
         "type": "Yellow Loot Box",
-        "description": "At the top of the billboard. A member found money in it.",
+        "description": "At the top of the billboard. Can contain money.",
         "screenshot": "screenshots/gta6-yellow-loot-box-659.webp"
     },
     {
@@ -83173,7 +83070,7 @@
         "y": 227.59375,
         "name": "SCOOP Container (island)",
         "type": "Scoop Container",
-        "description": "Near the spot where you get shot by the blow dart. A member found cigarettes inside.",
+        "description": "Near the spot where you get shot by the blow dart. Can contain cigarettes.",
         "screenshot": "screenshots/gta6-scoop-container-206.webp"
     },
     {
@@ -83213,7 +83110,7 @@
         "y": 384.4375,
         "name": "Yellow Loot Box (roof)",
         "type": "Yellow Loot Box",
-        "description": "On the roof. A member found cash in it.",
+        "description": "On the roof. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-671.webp"
     },
     {
@@ -83753,7 +83650,7 @@
         "y": 524.34375,
         "name": "SCOOP Crate (Molotovs)",
         "type": "Scoop Container",
-        "description": "A member found Molotov cocktails inside.",
+        "description": "Can contain Molotov cocktails.",
         "screenshot": "screenshots/gta6-scoop-container-212.webp"
     },
     {
@@ -83813,7 +83710,7 @@
         "y": 567.03125,
         "name": "Yellow Loot Box (garage)",
         "type": "Yellow Loot Box",
-        "description": "Inside the garage. A member found cash in it.",
+        "description": "Inside the garage. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-694.webp"
     },
     {
@@ -84013,7 +83910,7 @@
         "y": 230.25,
         "name": "SCOOP Container",
         "type": "Scoop Container",
-        "description": "A member found sticky bombs inside.",
+        "description": "Can contain sticky bombs.",
         "screenshot": "screenshots/gta6-scoop-container-211.webp"
     },
     {
@@ -84123,7 +84020,7 @@
         "y": 495.625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found $80 in it.",
+        "description": "Can contain $80.",
         "screenshot": "screenshots/gta6-yellow-loot-box-689.webp"
     },
     {
@@ -84633,7 +84530,7 @@
         "y": 273.5625,
         "name": "Yellow Loot Box (old mill tower)",
         "type": "Yellow Loot Box",
-        "description": "At the top of the old mill tower. Contents are random (a member found a flare gun).",
+        "description": "At the top of the old mill tower. Contents are random (for example a flare gun).",
         "screenshot": "screenshots/gta6-yellow-loot-box-698.webp"
     },
     {
@@ -84663,7 +84560,7 @@
         "y": 466.78125,
         "name": "Yellow Loot Box (on the barrels)",
         "type": "Yellow Loot Box",
-        "description": "On top of the barrels. Contents are random (a member found a collectible card).",
+        "description": "On top of the barrels. Contents are random (for example a collectible card).",
         "screenshot": "screenshots/gta6-yellow-loot-box-700.webp"
     },
     {
@@ -84743,7 +84640,7 @@
         "y": 337.125,
         "name": "Yellow Loot Box (blue barrels)",
         "type": "Yellow Loot Box",
-        "description": "On the blue barrels under the shelter. A member found $400 in it.",
+        "description": "On the blue barrels under the shelter. Can contain $400.",
         "screenshot": "screenshots/gta6-yellow-loot-box-702.webp"
     },
     {
@@ -84783,7 +84680,7 @@
         "y": 703.40625,
         "name": "Dolphin Mailbox",
         "type": "Yellow Loot Box",
-        "description": "A pink dolphin mailbox in front of the house. Contents are random (a member found the Nicole card from the Delights set).",
+        "description": "A pink dolphin mailbox in front of the house. Contents are random (for example the Nicole card from the Delights set).",
         "screenshot": "screenshots/gta6-yellow-loot-box-703.webp"
     },
     {
@@ -84823,7 +84720,7 @@
         "y": 561.65625,
         "name": "Yellow Loot Box (large pier)",
         "type": "Yellow Loot Box",
-        "description": "On the large pier. Contents are random (a member found the Katie K. card).",
+        "description": "On the large pier. Contents are random (for example the Katie K. card).",
         "screenshot": "screenshots/gta6-yellow-loot-box-705.webp"
     },
     {
@@ -84873,7 +84770,7 @@
         "y": 707.75,
         "name": "Walrus Mailbox",
         "type": "Yellow Loot Box",
-        "description": "Punch the purple walrus mailbox to open it. Contents are random (a member found the Garth Baxton card).",
+        "description": "Punch the purple walrus mailbox to open it. Contents are random (for example the Garth Baxton card).",
         "screenshot": "screenshots/gta6-yellow-loot-box-706.webp"
     },
     {
@@ -84893,7 +84790,7 @@
         "y": 355.90625,
         "name": "Yellow Loot Box (porch phone box)",
         "type": "Yellow Loot Box",
-        "description": "A yellow phone box on the porch. A member found cash in it.",
+        "description": "A yellow phone box on the porch. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-707.webp"
     },
     {
@@ -84973,7 +84870,7 @@
         "y": 493.28125,
         "name": "Yellow Loot Box (top of the ladder)",
         "type": "Yellow Loot Box",
-        "description": "Climb the ladder: the box is at the top. A member found cash in it.",
+        "description": "Climb the ladder: the box is at the top. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-710.webp"
     },
     {
@@ -85193,7 +85090,7 @@
         "y": 621.875,
         "name": "Yellow Loot Box (phone box)",
         "type": "Yellow Loot Box",
-        "description": "In the phone box. Contents are random (a member found the Robbie Stine (Bronze) card).",
+        "description": "In the phone box. Contents are random (for example the Robbie Stine (Bronze) card).",
         "screenshot": "screenshots/gta6-yellow-loot-box-712.webp"
     },
     {
@@ -85288,7 +85185,7 @@
     },
     {
         "id": "vehicle-request-020",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 491.9375,
         "y": 497.3125,
         "name": "Grotti Itali RSX (Randy's request)",
@@ -85298,7 +85195,7 @@
     },
     {
         "id": "vehicle-request-021",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 460.371875,
         "y": 566.740625,
         "name": "Pfister Growler (Randy's request)",
@@ -89458,7 +89355,7 @@
     },
     {
         "id": "vehicle-request-022",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 563.09375,
         "y": 558.9375,
         "name": "Truffade Thrax (Randy's request)",
@@ -89973,7 +89870,7 @@
         "y": 492.4375,
         "name": "Yellow Loot Box (open container)",
         "type": "Yellow Loot Box",
-        "description": "Inside an open container next to a garden shop. A member found a Driip Vape in it.",
+        "description": "Inside an open container next to a garden shop. Can contain a Driip Vape.",
         "screenshot": "screenshots/gta6-yellow-loot-box-746.webp"
     },
     {
@@ -89988,7 +89885,7 @@
     },
     {
         "id": "vehicle-request-023",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 528.28125,
         "y": 441.25,
         "name": "Declasse Mamba GT (Randy's request)",
@@ -90013,7 +89910,7 @@
         "y": 556.875,
         "name": "SCOOP Container (6th floor)",
         "type": "Scoop Container",
-        "description": "On the 6th floor. A member found Macizo Cigars inside.",
+        "description": "On the 6th floor. Can contain Macizo Cigars.",
         "screenshot": "screenshots/gta6-scoop-container-347.webp"
     },
     {
@@ -90083,7 +89980,7 @@
         "y": 502.9375,
         "name": "Yellow Loot Box (storage building shelf)",
         "type": "Yellow Loot Box",
-        "description": "Inside the building, on a shelf: shoot it down. A member found a collectible card inside.",
+        "description": "Inside the building, on a shelf: shoot it down. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-748.webp"
     },
     {
@@ -90153,7 +90050,7 @@
         "y": 575.375,
         "name": "Yellow Loot Box (open container behind the shop)",
         "type": "Yellow Loot Box",
-        "description": "Behind the shop, inside an open shipping container. A member found the Juan Carlos Garcia card (Liberty City Swingers) in it.",
+        "description": "Behind the shop, inside an open shipping container. Can contain the Juan Carlos Garcia card (Liberty City Swingers).",
         "screenshot": "screenshots/gta6-yellow-loot-box-752.webp"
     },
     {
@@ -90293,7 +90190,7 @@
         "y": 403.21875,
         "name": "Yellow Loot Box (tower by the train car)",
         "type": "Yellow Loot Box",
-        "description": "At the top of the tower next to the train car. A member found jewelry in it.",
+        "description": "At the top of the tower next to the train car. Can contain jewelry.",
         "screenshot": "screenshots/gta6-yellow-loot-box-756.webp"
     },
     {
@@ -90383,7 +90280,7 @@
         "y": 486.21875,
         "name": "Yellow Loot Box (power station)",
         "type": "Yellow Loot Box",
-        "description": "A member found cigarettes in it.",
+        "description": "Can contain cigarettes.",
         "screenshot": "screenshots/gta6-yellow-loot-box-738.webp"
     },
     {
@@ -90593,7 +90490,7 @@
         "y": 502.9375,
         "name": "Yellow Loot Box (Capri rooftop)",
         "type": "Yellow Loot Box",
-        "description": "On the rooftop. A member found a collectible card in it.",
+        "description": "On the rooftop. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-750.webp"
     },
     {
@@ -90763,7 +90660,7 @@
         "y": 455.40625,
         "name": "Yellow Loot Box (by the yellow container)",
         "type": "Yellow Loot Box",
-        "description": "By the yellow shipping container. A member found the Jackson Belton card (Los Santos Panic) in it.",
+        "description": "By the yellow shipping container. Can contain the Jackson Belton card (Los Santos Panic).",
         "screenshot": "screenshots/gta6-yellow-loot-box-758.webp"
     },
     {
@@ -90833,7 +90730,7 @@
         "y": 492.84375,
         "name": "Yellow Loot Box (top of the arch)",
         "type": "Yellow Loot Box",
-        "description": "On top of the arch. A member found cash in it.",
+        "description": "On top of the arch. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-761.webp"
     },
     {
@@ -90953,7 +90850,7 @@
         "y": 501.125,
         "name": "Yellow Loot Box (phone box, loading bay)",
         "type": "Yellow Loot Box",
-        "description": "Yellow phone box by the loading bay under the overpass. A member found $190 in it.",
+        "description": "Yellow phone box by the loading bay under the overpass. Can contain $190.",
         "screenshot": "screenshots/gta6-yellow-loot-box-763.webp"
     },
     {
@@ -91023,7 +90920,7 @@
         "y": 437.9375,
         "name": "Yellow Loot Box (corner by the water)",
         "type": "Yellow Loot Box",
-        "description": "On the corner by the water. A member found an adrenaline shot in it.",
+        "description": "On the corner by the water. Can contain an adrenaline shot.",
         "screenshot": "screenshots/gta6-yellow-loot-box-765.webp"
     },
     {
@@ -91073,7 +90970,7 @@
         "y": 455,
         "name": "Yellow Loot Box (by the tires)",
         "type": "Yellow Loot Box",
-        "description": "A member found an LC Penetrators card in it.",
+        "description": "Can contain an LC Penetrators card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-769.webp"
     },
     {
@@ -91183,7 +91080,7 @@
         "y": 376.1875,
         "name": "Yellow Loot Box (dock corner)",
         "type": "Yellow Loot Box",
-        "description": "In the corner of the dock. A member found an adrenaline shot in it.",
+        "description": "In the corner of the dock. Can contain an adrenaline shot.",
         "screenshot": "screenshots/gta6-yellow-loot-box-757.webp"
     },
     {
@@ -91533,7 +91430,7 @@
         "y": 409.0625,
         "name": "Yellow Loot Box (house corner)",
         "type": "Yellow Loot Box",
-        "description": "In the corner of the house, above the wall. A member found pills in it.",
+        "description": "In the corner of the house, above the wall. Can contain pills.",
         "screenshot": "screenshots/gta6-yellow-loot-box-770.webp"
     },
     {
@@ -91623,7 +91520,7 @@
         "y": 438.46875,
         "name": "Yellow Loot Box (barn loft)",
         "type": "Yellow Loot Box",
-        "description": "In the barn, up the ladders on the south side. A member found $100 in it.",
+        "description": "In the barn, up the ladders on the south side. Can contain $100.",
         "screenshot": "screenshots/gta6-yellow-loot-box-774.webp"
     },
     {
@@ -91733,7 +91630,7 @@
         "y": 308.5,
         "name": "Yellow Loot Box (Millport, top of the stairs)",
         "type": "Yellow Loot Box",
-        "description": "Go up the stairs by the marker: the box is in the middle. A member found 3 wallets in it.",
+        "description": "Go up the stairs by the marker: the box is in the middle. Can contain 3 wallets.",
         "screenshot": "screenshots/gta6-yellow-loot-box-773.webp"
     },
     {
@@ -91743,7 +91640,7 @@
         "y": 604.6875,
         "name": "Yellow Loot Box (phone box)",
         "type": "Yellow Loot Box",
-        "description": "A yellow phone box. A member found the Bill Norton card (Vice City Flamingos) in it.",
+        "description": "A yellow phone box. Can contain the Bill Norton card (Vice City Flamingos).",
         "screenshot": "screenshots/gta6-yellow-loot-box-775.webp"
     },
     {
@@ -91923,7 +91820,7 @@
         "y": 432.8125,
         "name": "Yellow Loot Box (balcony)",
         "type": "Yellow Loot Box",
-        "description": "On the balcony, reached through the garden. A member found a collectible card in it.",
+        "description": "On the balcony, reached through the garden. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-778.webp"
     },
     {
@@ -92043,7 +91940,7 @@
         "y": 444.75,
         "name": "Yellow Loot Box (balcony)",
         "type": "Yellow Loot Box",
-        "description": "On a balcony. A member found the Si-Woo Choo card (Los Santos Corkers) in it.",
+        "description": "On a balcony. Can contain the Si-Woo Choo card (Los Santos Corkers).",
         "screenshot": "screenshots/gta6-yellow-loot-box-783.webp"
     },
     {
@@ -92133,7 +92030,7 @@
         "y": 352.5625,
         "name": "Yellow Loot Box",
         "type": "Yellow Loot Box",
-        "description": "A member found the Jesus de Fuente card (Los Santos Corkers) in it.",
+        "description": "Can contain the Jesus de Fuente card (Los Santos Corkers).",
         "screenshot": "screenshots/gta6-yellow-loot-box-784.webp"
     },
     {
@@ -92463,7 +92360,7 @@
         "y": 401.1875,
         "name": "Yellow Loot Box (on an AC unit)",
         "type": "Yellow Loot Box",
-        "description": "On top of an AC unit. A member found the Kandi card (Delights) in it.",
+        "description": "On top of an AC unit. Can contain the Kandi card (Delights).",
         "screenshot": "screenshots/gta6-yellow-loot-box-789.webp"
     },
     {
@@ -92983,7 +92880,7 @@
         "y": 470.5625,
         "name": "Yellow Loot Box (rooftop phone box)",
         "type": "Yellow Loot Box",
-        "description": "In the phone box on the roof. A member found the Gerry Northgate card (Vice City Club De Fútbol) in it.",
+        "description": "In the phone box on the roof. Can contain the Gerry Northgate card (Vice City Club De Fútbol).",
         "screenshot": "screenshots/gta6-yellow-loot-box-791.webp"
     },
     {
@@ -93303,7 +93200,7 @@
         "y": 400.4375,
         "name": "Yellow Loot Box (pool area table)",
         "type": "Yellow Loot Box",
-        "description": "On a table in the outdoor area in front of the pool. A member found a collectible card inside; the content may vary.",
+        "description": "On a table in the outdoor area in front of the pool. Can contain a collectible card; the content may vary.",
         "screenshot": "screenshots/gta6-yellow-loot-box-795.webp"
     },
     {
@@ -93533,7 +93430,7 @@
         "y": 626.625,
         "name": "Yellow Loot Box (wall)",
         "type": "Yellow Loot Box",
-        "description": "A yellow loot box on the wall. A member found a collectible card inside (Bill Norton).",
+        "description": "A yellow loot box on the wall. Can contain a collectible card (Bill Norton).",
         "screenshot": "screenshots/gta6-yellow-loot-box-798.webp"
     },
     {
@@ -93613,7 +93510,7 @@
         "y": 439.375,
         "name": "Yellow Loot Box (roof, up the stairs)",
         "type": "Yellow Loot Box",
-        "description": "On the roof of the building: take the stairs up. A member found a card inside.",
+        "description": "On the roof of the building: take the stairs up. Can contain a card.",
         "screenshot": null
     },
     {
@@ -93843,7 +93740,7 @@
         "y": 366.375,
         "name": "Yellow Loot Box (fallen log)",
         "type": "Yellow Loot Box",
-        "description": "By a fallen tree trunk near the bridge. A member found a collectible card inside.",
+        "description": "By a fallen tree trunk near the bridge. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-802.webp"
     },
     {
@@ -93873,7 +93770,7 @@
         "y": 579.90625,
         "name": "Yellow Loot Box (garage shelf)",
         "type": "Yellow Loot Box",
-        "description": "On the shelf in the garage, next to the wrench. A member found a collectible card inside.",
+        "description": "On the shelf in the garage, next to the wrench. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-803.webp"
     },
     {
@@ -93903,7 +93800,7 @@
         "y": 455.15625,
         "name": "Yellow Loot Box (rooftop first aid box)",
         "type": "Yellow Loot Box",
-        "description": "In the first aid box on the rooftop. A member found a collectible card inside.",
+        "description": "In the first aid box on the rooftop. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-804.webp"
     },
     {
@@ -94153,7 +94050,7 @@
         "y": 481.0625,
         "name": "Yellow Loot Box (behind the blue doors)",
         "type": "Yellow Loot Box",
-        "description": "Go through the double blue doors in the alley. A member found a collectible card inside.",
+        "description": "Go through the double blue doors in the alley. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-810.webp"
     },
     {
@@ -94243,7 +94140,7 @@
         "y": 503.375,
         "name": "Yellow Loot Box (roof hole)",
         "type": "Yellow Loot Box",
-        "description": "A yellow lockbox on the roof, next to the hole. A member found a collectible card inside.",
+        "description": "A yellow lockbox on the roof, next to the hole. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-812.webp"
     },
     {
@@ -94303,7 +94200,7 @@
         "y": 549.28125,
         "name": "Yellow Loot Box (roof phone box by the helipad)",
         "type": "Yellow Loot Box",
-        "description": "In a phone box on the roof, next to the helipad. A member found a collectible card inside.",
+        "description": "In a phone box on the roof, next to the helipad. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-816.webp"
     },
     {
@@ -94313,7 +94210,7 @@
         "y": 575.0625,
         "name": "Yellow Loot Box (restaurant, second floor)",
         "type": "Yellow Loot Box",
-        "description": "On the second floor of the restaurant. A member found money inside.",
+        "description": "On the second floor of the restaurant. Can contain money.",
         "screenshot": "screenshots/gta6-yellow-loot-box-817.webp"
     },
     {
@@ -94393,7 +94290,7 @@
         "y": 298.875,
         "name": "Yellow Loot Box (rocks)",
         "type": "Yellow Loot Box",
-        "description": "On the rocks near the group of people. A member found weed inside.",
+        "description": "On the rocks near the group of people. Can contain weed.",
         "screenshot": "screenshots/gta6-yellow-loot-box-819.webp"
     },
     {
@@ -94533,7 +94430,7 @@
         "y": 429.0625,
         "name": "Yellow Loot Box (behind the pool)",
         "type": "Yellow Loot Box",
-        "description": "At the back of the pool. A member found sunglasses and jewelry inside.",
+        "description": "At the back of the pool. Can contain sunglasses and jewelry.",
         "screenshot": null
     },
     {
@@ -94653,7 +94550,7 @@
         "y": 589.15625,
         "name": "Yellow Loot Box (outdoors)",
         "type": "Yellow Loot Box",
-        "description": "On the ground. A member found weed inside.",
+        "description": "On the ground. Can contain weed.",
         "screenshot": "screenshots/gta6-yellow-loot-box-823.webp"
     },
     {
@@ -94703,7 +94600,7 @@
         "y": 427.46875,
         "name": "Yellow Loot Box (phone box, top of the ladder)",
         "type": "Yellow Loot Box",
-        "description": "Climb the ladder to the top: the phone box is on the wall. A member found a collectible card inside.",
+        "description": "Climb the ladder to the top: the phone box is on the wall. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-824.webp"
     },
     {
@@ -94753,7 +94650,7 @@
         "y": 517.65625,
         "name": "Yellow Loot Box (scaffolding)",
         "type": "Yellow Loot Box",
-        "description": "On the scaffolding at the front corner of the building. A member found cash inside.",
+        "description": "On the scaffolding at the front corner of the building. Can contain cash.",
         "screenshot": null
     },
     {
@@ -95652,7 +95549,7 @@
         "x": 334.21875,
         "y": 380.59375,
         "name": "UFO Abduction (abandoned car)",
-        "type": "Side Mission",
+        "type": "Random event",
         "description": "A car running with the door open: follow the clothes on the ground until the UFO appears.; Unlocked: Chapter 2",
         "screenshot": "screenshots/gta6-random-event-815.webp"
     },
@@ -95802,7 +95699,7 @@
         "x": 469.5,
         "y": 385.75,
         "name": "UFO Abduction (abandoned car)",
-        "type": "Side Mission",
+        "type": "Random event",
         "description": "Another spot for the encounter if it does not trigger in the Gellhorn area.; Unlocked: Chapter 2",
         "screenshot": "screenshots/gta6-random-event-819.webp"
     },
@@ -96503,7 +96400,7 @@
         "y": 539.625,
         "name": "Yellow Loot Box (phone box by the ladder)",
         "type": "Yellow Loot Box",
-        "description": "In the yellow phone box by the ladder, at the storage units. A member found the Granian Beach Star Rookie card inside.",
+        "description": "In the yellow phone box by the ladder, at the storage units. Can contain the Granian Beach Star Rookie card.",
         "screenshot": null
     },
     {
@@ -97293,7 +97190,7 @@
         "y": 282.3125,
         "name": "Yellow Loot Box (wooden post)",
         "type": "Yellow Loot Box",
-        "description": "On a wooden post. A member found the Chip (Delights) card inside.",
+        "description": "On a wooden post. Can contain the Chip (Delights) card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-872.webp"
     },
     {
@@ -97353,7 +97250,7 @@
         "y": 538.125,
         "name": "Yellow Loot Box (top of the stairs)",
         "type": "Yellow Loot Box",
-        "description": "In the phone box at the top of the stairs. A member found the Thelma (Delights) card inside.",
+        "description": "In the phone box at the top of the stairs. Can contain the Thelma (Delights) card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-875.webp"
     },
     {
@@ -98063,7 +97960,7 @@
         "y": 473.96875,
         "name": "Yellow Loot Box (top of the parking garage)",
         "type": "Yellow Loot Box",
-        "description": "On the table to your right, just before the ramp on the top level of the parking garage. A member found a collectible card inside.",
+        "description": "On the table to your right, just before the ramp on the top level of the parking garage. Can contain a collectible card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-884.webp"
     },
     {
@@ -98133,7 +98030,7 @@
         "y": 249.878125,
         "name": "Yellow Loot Box (on the ground)",
         "type": "Yellow Loot Box",
-        "description": "On the ground. A member found the Judas Sterling (Backyard Wrestling) card inside.",
+        "description": "On the ground. Can contain the Judas Sterling (Backyard Wrestling) card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-888.webp"
     },
     {
@@ -98213,7 +98110,7 @@
         "y": 471.21875,
         "name": "Yellow Loot Box (Chomp Stop shoreline)",
         "type": "Yellow Loot Box",
-        "description": "On the shoreline near The Chomp Stop. A member found $1,338 inside.",
+        "description": "On the shoreline near The Chomp Stop. Can contain $1,338.",
         "screenshot": "screenshots/gta6-yellow-loot-box-889.webp"
     },
     {
@@ -98612,7 +98509,7 @@
         "x": 440.28125,
         "y": 535.8125,
         "name": "VCIA Circular",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98622,7 +98519,7 @@
         "x": 296.84375,
         "y": 509.9375,
         "name": "South Cunningham Dr - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98632,7 +98529,7 @@
         "x": 290.5625,
         "y": 505.5,
         "name": "Vela Rota Dr - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98642,7 +98539,7 @@
         "x": 290.8125,
         "y": 494.125,
         "name": "Vela Rota Dr - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98652,7 +98549,7 @@
         "x": 297.9375,
         "y": 499.40625,
         "name": "Fortuna St",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98662,7 +98559,7 @@
         "x": 311.21875,
         "y": 497.78125,
         "name": "Sweetbay Rd - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98672,7 +98569,7 @@
         "x": 310,
         "y": 506.75,
         "name": "Sweetbay Rd - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98682,7 +98579,7 @@
         "x": 301.9375,
         "y": 515.9375,
         "name": "South Cunningham Dr - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98692,7 +98589,7 @@
         "x": 299.78125,
         "y": 515.96875,
         "name": "South Cunningham Dr - C",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98702,7 +98599,7 @@
         "x": 296,
         "y": 498.65625,
         "name": "North Cunningham Dr",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98712,7 +98609,7 @@
         "x": 431.84375,
         "y": 616.5,
         "name": "Cicada Ave - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98722,7 +98619,7 @@
         "x": 424.15625,
         "y": 614.5625,
         "name": "Galerina St - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98732,7 +98629,7 @@
         "x": 431.53125,
         "y": 603.125,
         "name": "Cicada Ave - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98742,7 +98639,7 @@
         "x": 431.71875,
         "y": 610.96875,
         "name": "Cicada Ave - C",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98752,7 +98649,7 @@
         "x": 440.53125,
         "y": 614.875,
         "name": "Palmetto Ave - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98762,7 +98659,7 @@
         "x": 430.6875,
         "y": 624.46875,
         "name": "Grisette Ave",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98772,7 +98669,7 @@
         "x": 432.46875,
         "y": 624.28125,
         "name": "Penny Bun St",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98782,7 +98679,7 @@
         "x": 440.6875,
         "y": 617.78125,
         "name": "Palmetto Ave - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98792,7 +98689,7 @@
         "x": 432.90625,
         "y": 612.125,
         "name": "Formosa Ave",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98802,7 +98699,7 @@
         "x": 426.15625,
         "y": 615.09375,
         "name": "Galerina St - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -99403,7 +99300,7 @@
         "y": 494.65625,
         "name": "Yellow Loot Box (phone box on the wall)",
         "type": "Yellow Loot Box",
-        "description": "In the phone box on the building wall, at the top of the stairs. A member found cash inside.",
+        "description": "In the phone box on the building wall, at the top of the stairs. Can contain cash.",
         "screenshot": "screenshots/gta6-yellow-loot-box-904.webp"
     },
     {
@@ -99413,7 +99310,7 @@
         "y": 618.875,
         "name": "SCOOP Container (sticky bombs)",
         "type": "Scoop Container",
-        "description": "A member found sticky bombs inside.",
+        "description": "Can contain sticky bombs.",
         "screenshot": "screenshots/gta6-scoop-container-378.webp"
     },
     {
@@ -99493,7 +99390,7 @@
         "y": 275.625,
         "name": "Yellow Loot Box (Vice City Flamingos card)",
         "type": "Yellow Loot Box",
-        "description": "A member found a Vice City Flamingos card inside.",
+        "description": "Can contain a Vice City Flamingos card.",
         "screenshot": "screenshots/gta6-yellow-loot-box-905.webp"
     },
     {
@@ -99523,12 +99420,12 @@
         "y": 590.125,
         "name": "Yellow Loot Box (water tower)",
         "type": "Yellow Loot Box",
-        "description": "On top of the water tower: shoot the board holding it so it falls down, or reach it by air. A member found jewelry inside.",
+        "description": "On top of the water tower: shoot the board holding it so it falls down, or reach it by air. Can contain jewelry.",
         "screenshot": "screenshots/gta6-yellow-loot-box-906.webp"
     },
     {
         "id": "vehicle-request-024",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 495.09375,
         "y": 466.34375,
         "name": "Buckingham Windsor Drop (Randy's request)",
@@ -99538,17 +99435,17 @@
     },
     {
         "id": "vehicle-request-025",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 494.34375,
         "y": 466.25,
         "name": "Buckingham Jubilee (Randy's request)",
         "type": "Vehicle request",
         "description": "At Status Auto Imports in Bayside, west of Dynamix Fitness: behind the front desk.; Unlocked: Chapter 3 (Clonin' Keys, Makin' Gs)",
-        "screenshot": null
+        "screenshot": "screenshots/gta6-vehicle-request-025.webp"
     },
     {
         "id": "vehicle-request-026",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 460.75,
         "y": 568.09375,
         "name": "Pegassi Toros (Randy's request)",
@@ -99558,22 +99455,132 @@
     },
     {
         "id": "vehicle-request-027",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 468.25,
         "y": 416.71875,
         "name": "Ocelot Jugular (Randy's request)",
         "type": "Vehicle request",
         "description": "In a locked garage beside a house in Belville, north of Peewee's.; Unlocked: Chapter 3 (Clonin' Keys, Makin' Gs)",
-        "screenshot": null
+        "screenshot": "screenshots/gta6-vehicle-request-027.webp"
     },
     {
         "id": "vehicle-request-028",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 530.59375,
         "y": 499.6875,
         "name": "Gallivanter Baller ST-D (Randy's request)",
         "type": "Vehicle request",
         "description": "In the second garage on the right at the mansion on Starfish Island. Also reported in a driveway on Casanova Island, two houses north of the central road.; Unlocked: Chapter 3 (Clonin' Keys, Makin' Gs)",
-        "screenshot": null
+        "screenshot": "screenshots/gta6-vehicle-request-028.webp"
+    },
+    {
+        "id": "yellow-loot-box-907",
+        "kind": "loot",
+        "x": 297.78125,
+        "y": 475.75,
+        "name": "Yellow Loot Box (next to two chairs)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Chrissy DeAngelo card.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-907.webp"
+    },
+    {
+        "id": "hidden-package-388",
+        "kind": "package",
+        "x": 376.40625,
+        "y": 336.90625,
+        "name": "Lockbox (by the basketball hoop)",
+        "type": "Hidden package",
+        "description": "A small lockbox. Random contents: a member found the Lupin Juarez card here.",
+        "screenshot": "screenshots/gta6-hidden-package-388.webp"
+    },
+    {
+        "id": "hidden-package-389",
+        "kind": "package",
+        "x": 500.071875,
+        "y": 441.875,
+        "name": "Lockbox (office)",
+        "type": "Hidden package",
+        "description": "A black lockbox in the office, in the same room as the card pinned to the wall. Random contents: a member found the J.D. Wild card here.",
+        "screenshot": "screenshots/gta6-hidden-package-389.webp"
+    },
+    {
+        "id": "yellow-loot-box-908",
+        "kind": "loot",
+        "x": 432.28125,
+        "y": 698.8125,
+        "name": "Yellow Loot Box (phone box)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Lionel Taber card. Inside a phone box.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-908.webp"
+    },
+    {
+        "id": "yellow-loot-box-909",
+        "kind": "loot",
+        "x": 347.40625,
+        "y": 257.9375,
+        "name": "Yellow Loot Box (blue shipping container)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). Inside the blue container, next to the tattoo magazine. Can contain the Kalvyn card.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-909.webp"
+    },
+    {
+        "id": "yellow-loot-box-910",
+        "kind": "loot",
+        "x": 512.84375,
+        "y": 474.46875,
+        "name": "Yellow Loot Box (roof)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). On the middle of the roof, near a vent: easiest by helicopter. Can contain the Armando Ibarra Jr. card.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-910.webp"
+    },
+    {
+        "id": "yellow-loot-box-911",
+        "kind": "loot",
+        "x": 299.625,
+        "y": 458.28125,
+        "name": "Yellow Loot Box",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). Can contain the Reggie Pierce card.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-911.webp"
+    },
+    {
+        "id": "hidden-package-390",
+        "kind": "package",
+        "x": 311.28125,
+        "y": 426.6875,
+        "name": "Mailbox",
+        "type": "Hidden package",
+        "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. A member found the Bingo Johnson card here.",
+        "screenshot": "screenshots/gta6-hidden-package-390.webp"
+    },
+    {
+        "id": "hidden-package-391",
+        "kind": "package",
+        "x": 427.21875,
+        "y": 623.28125,
+        "name": "Mailbox",
+        "type": "Hidden package",
+        "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. A member found the Katie K card here.",
+        "screenshot": "screenshots/gta6-hidden-package-391.webp"
+    },
+    {
+        "id": "hidden-package-392",
+        "kind": "package",
+        "x": 304.25,
+        "y": 509.5,
+        "name": "Mailbox",
+        "type": "Hidden package",
+        "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. In front of the house with the luxury watch. A member found the Ricardo Zamudio card here.",
+        "screenshot": "screenshots/gta6-hidden-package-392.webp"
+    },
+    {
+        "id": "scoop-container-379",
+        "kind": "scoop",
+        "x": 295.84375,
+        "y": 692.375,
+        "name": "SCOOP Container (military base)",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool. Guarded by soldiers: sneak in on foot or land nearby by helicopter. Can contain a Vice City Flamingos card.",
+        "screenshot": "screenshots/gta6-scoop-container-379.webp"
     }
 ]

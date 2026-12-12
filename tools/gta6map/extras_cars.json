@@ -1726,9 +1726,9 @@
   "force_new": 1
  },
  {
-  "merge_any": "o-vehicle-spawn-165",
+  "merge_any": "o-vehicle-request-025",
   "n": "Buckingham Jubilee",
-  "c": "veh_standout",
+  "c": "veh_randy",
   "u": [
    [
     "playstationtrophies.org",
@@ -2465,32 +2465,6 @@
   "f": []
  },
  {
-  "merge_any": "o-vehicle-request-025",
-  "n": "Buckingham Jubilee",
-  "c": "veh_randy",
-  "u": [
-   [
-    "gameshorizon.com",
-    "https://gameshorizon.com/guides/gta-6-all-randys-wishlist-cars-locations/"
-   ],
-   [
-    "playstationtrophies.org",
-    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
-   ],
-   [
-    "pushsquare.com",
-    "https://www.pushsquare.com/guides/gta-6-randys-wish-list-vehicle-locations"
-   ],
-   [
-    "consolepcgaming.com",
-    "https://consolepcgaming.com/gta-6-randys-wish-list-cars-locations-map/"
-   ]
-  ],
-  "v": 2,
-  "fld": {},
-  "f": []
- },
- {
   "id": "xcr38-b222a",
   "n": "Lure Predator L35P",
   "c": "veh_standout",
@@ -2541,7 +2515,7 @@
   "r": 3,
   "sub": "Редкая машина (по гайдам)",
   "x": 1743,
-  "y": 770,
+  "y": 762,
   "t": "На вертолётной площадке на крыше прибрежного отеля в Оушен-Бич стоит вертолёт — по одному источнику тёмный Buckingham SuperVolito, запертый. Спавн не гарантирован: площадка может быть пустой.",
   "u": [
    [
@@ -5626,9 +5600,9 @@
   "f": []
  },
  {
-  "merge_any": "o-vehicle-spawn-017",
+  "merge_any": "i1091167",
   "n": "Bravado Banshee",
-  "c": "veh_standout",
+  "c": "veh_randy",
   "u": [
    [
     "meowdb.com",

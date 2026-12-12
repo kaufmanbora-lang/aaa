@@ -339,5 +339,15 @@
   "to": "o-random-event-815",
   "keep_text": 1,
   "note": "UFO abduction start: exact abandoned-car pin added upstream"
+ },
+ {
+  "redirect": "xs15",
+  "to": "o-hidden-package-076",
+  "keep_text": 1,
+  "set": {
+   "n": "Буквальная пасхалка: гнездо с крашеными яйцами на радиомачте",
+   "r": 4
+  },
+  "note": "Egg nest on the Bluegrass radio mast: exact pin exists upstream, two pins 14 m apart showed the same thing"
  }
 ]
