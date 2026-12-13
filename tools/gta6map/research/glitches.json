@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-12",
+  "last_checked": "2026-12-13",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -95,6 +95,11 @@
     "date": "2026-12-12",
     "searches": 8,
     "result": "Covers 11 and 12 December (the 11 December run was delayed). No update after 01.003.001 (8 December) and no hotfix reported. New: god-mode trick at the Top Fun Drones van in Vice Beach (Beebom, PlayDay, Rosenberry Rooms) - added as 'unclear' because reports after the 8 December patch conflict. Hand Over Bag trick: no newer report than 9 December, still listed as working. One outlet says the 8 December update fixed a Lucia clothing glitch - wardrobe glitch moved to 'unclear'. No post-patch report on the Advanced Tracker bypass or Donnie's payment. No new location-based secrets this week; the ones in the news (Undead Nightmare painting, Vice City portal, egg on the radio mast) are already on the map."
+   },
+   {
+    "date": "2026-12-13",
+    "searches": 7,
+    "result": "No update after 01.003.001 (8 December). God-mode trick at the Vice Beach drone van moved to 'working' (several guides confirm it after the 8 December patch; GamePro and Power Up Gaming add that NPCs do not report robberies while it is active). Hand Over Bag trick: reported working on 9-10 December, nothing newer. No post-patch report on the Advanced Tracker bypass or Donnie's payment. New mystery in the news: a hidden message in Michael Bibi's 'Rhythm of the Night' on CircoLoco Records Radio - no destination found by anyone, so it is listed without a map pin."
    }
   ]
  },
@@ -452,21 +457,23 @@
    "landmark": "Top Fun Drones - Vice Beach: the drone-race van in Washington Beach (the hub for the St. Vitus Medical Center, Leaf Links and Vice Regal Hotel races)",
    "spot": "At the drone-race van. Guides name this van as the easiest one; the same trick is described for drone-race vans in general.",
    "steps": "Start the drone race at the van and interrupt the start animation, timed so that a passing NPC pushes the character. Afterwards the character takes no damage. To switch it off, use the repair option at a gas station: the game puts you back in the drone race, then back out of it.",
-   "gives": "Invincibility without cheats. Limits reported by guides: the weapon wheel cannot be opened (only the weapon in hand is usable) and goods robbed while it is active cannot be sold. Outlets describe using it to rob businesses without taking damage.",
-   "status": "unclear",
-   "status_basis": "mixed_reports",
-   "last_confirmed": "2026-12-09",
+   "gives": "Invincibility without cheats. Limits reported by guides: the weapon wheel cannot be opened (only the weapon in hand is usable) and goods robbed while it is active cannot be sold. Outlets describe using it to rob businesses without taking damage. Per GamePro and Power Up Gaming, NPCs do not report robberies while it is active, so the police are not alerted - guides use it to rob bank vaults in Vice City.",
+   "status": "working",
+   "status_basis": "post_patch_reports",
+   "last_confirmed": "2026-12-10",
    "version": "01.003.001",
    "patched_in": null,
    "sources": [
     "https://beebom.com/gta-6-god-mode-invincibility/",
+    "https://powerupgaming.co.uk/2026/12/10/gta-6-how-to-use-the-god-mode-glitch/",
+    "https://www.gamepro.de/artikel/neuer-money-glitch-in-gta-6-wir-zeigen-wie-es-geht,3464854.html",
     "https://playday.one/2026/12/09/gta-6-god-mode-invincibility-glitch/",
     "https://www.rosenberryrooms.com/how-to-unlock-god-mode-in-gta-6-without-cheats/",
     "https://playday.one/2026/12/09/gta-6-new-infinite-money-glitch-december-9/"
    ],
    "verified": true,
-   "desc_ru": "Неуязвимость без чит-кодов. У фургона гонок дронов Top Fun Drones в Vice Beach (район Washington Beach) начните гонку и прервите анимацию старта так, чтобы в этот момент героя толкнул прохожий, — после этого персонаж не получает урона. Ограничения: колесо оружия не открывается (остаётся только оружие в руках), а награбленное в этом режиме нельзя продать. Чтобы выключить, закажите ремонт на заправке — игра вернёт к гонке дронов, выйдите из неё. Гайды советуют именно этот фургон и используют трюк для ограблений без урона. После патча 01.003.001 (8 декабря) сведения расходятся: один гайд пишет, что способ перепроверен и работает, другое издание — что у части игроков он уже не получается. Перед попыткой сохранитесь вручную. Метка стоит у точки гонок дронов Vice Beach.",
-   "notes": "Added 2026-12-12 from search-result summaries (Beebom, PlayDay, Rosenberry Rooms; a Portuguese guide at criticalhits.com.br repeats it); no page was opened. Beebom's own test predates 01.003.001. Rosenberry Rooms says it was re-confirmed after 8 December; PlayDay (9 December) reports conflicting results after that update - hence 'unclear'. The pin is anchored to the map's Vice Beach drone-race point (the open map files that hub under the district Vice Beach; GTADB places the neighbouring Vice Regal Hotel in Washington Beach); the van itself may stand some tens of metres away."
+   "desc_ru": "Неуязвимость без чит-кодов. У фургона гонок дронов Top Fun Drones в Vice Beach (район Washington Beach) начните гонку и прервите анимацию старта так, чтобы в этот момент героя толкнул прохожий, — после этого персонаж не получает урона. Ограничения: колесо оружия не открывается (остаётся только оружие в руках), а награбленное в этом режиме нельзя продать. Чтобы выключить, закажите ремонт на заправке — игра вернёт к гонке дронов, выйдите из неё. Гайды советуют именно этот фургон. По сообщениям GamePro и Power Up Gaming, в этом режиме прохожие не сообщают об ограблении и полиция не приезжает — так грабят даже банковские хранилища в Vice City. После патча 01.003.001 (8 декабря) несколько гайдов пишут, что способ перепроверен и работает; одно издание 9 декабря сообщало, что у части игроков он не получается. Перед попыткой сохранитесь вручную. Метка стоит у точки гонок дронов Vice Beach.",
+   "notes": "Added 2026-12-12 from search-result summaries (Beebom, PlayDay, Rosenberry Rooms; a Portuguese guide at criticalhits.com.br repeats it); no page was opened. Beebom's own test predates 01.003.001. Rosenberry Rooms says it was re-confirmed after 8 December; PlayDay (9 December) reports conflicting results after that update - hence 'unclear'. The pin is anchored to the map's Vice Beach drone-race point (the open map files that hub under the district Vice Beach; GTADB places the neighbouring Vice Regal Hotel in Washington Beach); the van itself may stand some tens of metres away. 2026-12-13: status moved from 'unclear' to 'working' - GTABase and Rosenberry Rooms both state it was confirmed after the 8 December patch, Power Up Gaming published a how-to on 10 December and GamePro describes it as a money method 'after the current patch'; PlayDay's 9 December caveat (conflicting reports) is kept in the description. Still search-result summaries only."
   }
  ],
  "unplaced": [

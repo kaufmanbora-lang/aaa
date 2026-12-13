@@ -90,5 +90,11 @@
   {"id":"waink-landmark-032","reason":"Duplicate of waink-landmark-031, the same Thicc Herbie landmark"},
   {"id":"vehicle-spawn-082","reason":"Duplicate of vehicle-request-027, the same Ocelot Jugular at the same spot"},
   {"id":"vehicle-spawn-091","reason":"Duplicate of vehicle-request-028, the same Gallivanter Baller ST-D at the same spot"},
-  {"id":"vehicle-spawn-165","reason":"Duplicate of vehicle-request-025, the same Buckingham Jubilee at the same spot"}
+  {"id":"vehicle-spawn-165","reason":"Duplicate of vehicle-request-025, the same Buckingham Jubilee at the same spot"},
+  {"id":"hidden-package-021","reason":"Not in the game where shown, reported in #207"},
+  {"id":"hidden-package-024","reason":"Not in the game where shown, reported in #206"},
+  {"id":"luxury-watch-018","reason":"Duplicate of luxury-watch-020 (Luxury Watch: Novak), 0.5 map units away, reported in #200"},
+  {"id":"ahol-street-art-073","reason":"Duplicate of ahol-street-art-027 (Wheel 498), which moved to this spot in #199"},
+  {"id":"magazine-031","reason":"Not in the game where shown, reported in #197"},
+  {"id":"hidden-package-016","reason":"Duplicate of magazine-050 (Tattoo Magazine: The Freedom Raft), 0.62 map units away, reported in #208"}
 ]
