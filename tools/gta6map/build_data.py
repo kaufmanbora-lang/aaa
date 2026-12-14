@@ -120,20 +120,42 @@ markers = []
 lm_xy, lm_area, lm_name, lm_id, lm_tags, lm_photo, lm_pw = [], [], [], [], [], [], []
 
 
+# GTADB writes the same kind with and without '#' ('#marina' / 'marina') and renames kinds over time, so tags are compared bare
+LM_SIGHT = {'landmark', 'landmarks', 'leisure', 'public', 'government', 'point-of-interest', 'ferriswheel', 'racetrack', 'police',
+            'hospital', 'jail', 'prison', 'safehouse', 'airport', 'airbase', 'marina', 'blimp', 'sculpture', 'sports', 'golf',
+            'tennis', 'volleyball', 'recreation', 'church'}
+LM_TRANSIT = {'bus', 'train', 'metro', 'metromover'}
+LM_SHOP = {'retail', 'restaurant', 'supermarket', 'bank', 'bar', 'bargain', 'beer', 'bikeshop', 'carwash', 'casual', 'clothes',
+           'clothing', 'convenience', 'curiosities', 'curiosity', 'deli', 'diamonds', 'drinks', 'drivethru', 'electronics', 'fastfood',
+           'fence', 'food', 'formal', 'garage', 'gas', 'guns', 'gym', 'hair', 'ice', 'jewelry', 'jewels', 'juice', 'liquor', 'loans',
+           'modshop', 'nightclub', 'pawn', "pay'n'spray", 'paynspray', 'pharmacy', 'service', 'shoes', 'souvenirs', 'sportswear',
+           'streetfood', 'stripclub', 'tattoos', 'thrift', 'vendor'}
+LM_REST = {'enterable', 'events', 'hotel', 'transportation', 'natural', 'industrial', 'utilities', 'construction', 'agriculture',
+           'office', 'residential', 'closed', 'demolished', 'reused', 'mirrored', 'unconfirmed', 'uncomfirmed', 'gtav', 'fictional',
+           'dexter', 'scarface', 'badboys'}
+lm_unknown = collections.Counter()
+
+
+def bare(tags):
+    return {x.lstrip('#') for x in tags}
+
+
 def lm_category(tags):
-    t = set(tags)
+    t = bare(tags)
+    for x in tags:      # a kind no rule knows yet: reported after the loop so the lists above can be extended
+        if x.lstrip('#') not in LM_SIGHT | LM_TRANSIT | LM_SHOP | LM_REST and not x.startswith(('//', '/', '@')) and not LEAK.match(x):
+            lm_unknown[x] += 1
     if 'enterable' in t:
         return 'lm_interior'
     if any(LEAK.match(x) for x in t) or 'events' in t:
         return 'lm_leak'
-    if t & {'landmark', 'leisure', 'public', 'government', 'point-of-interest', '#ferriswheel', '#racetrack',
-            '#police', '#hospital', '#jail', '#safehouse', '#airport', '#airbase', '#marina', '#blimp'}:
+    if t & LM_SIGHT:
         return 'lm_sight'
     if 'hotel' in t:
         return 'lm_hotel'
-    if t & {'retail', 'restaurant', 'supermarket'} or any(x.startswith('#') for x in t - {'#bus', '#train', '#metro', '#metromover'}):
+    if t & LM_SHOP or any(x.startswith('#') and x[1:] not in LM_TRANSIT for x in tags):
         return 'lm_shop'
-    if t & {'transportation', '#bus', '#train', '#metro', '#metromover'}:
+    if t & ({'transportation'} | LM_TRANSIT):
         return 'lm_transport'
     if 'natural' in t:
         return 'lm_nature'
@@ -156,11 +178,11 @@ for key, it in G.items():
     has_photo = (not any(LEAK.match(t) for t in tags)) and os.path.exists(os.path.join(photo_dir, f'{key}.jpg'))
     rl_name = rl_addr.split(',')[0].strip() if rl_addr and rl_addr != '?' else None
     lm_xy.append((xy[0], xy[1])); lm_area.append(area); lm_name.append(name); lm_id.append(key)
-    lm_tags.append(set(tags)); lm_photo.append(has_photo)
+    lm_tags.append(bare(tags)); lm_photo.append(has_photo)
     lm_pw.append(_igp[0] if isinstance(_igp, list) and _igp else 0)
     title = name or (f'Прототип: {rl_name}' if rl_name else f'Объект {key}')
     facts = []
-    kinds = [TAG_RU[t] for t in tags if t in TAG_RU]
+    kinds = [TAG_RU[t.lstrip('#')] for t in tags if t.lstrip('#') in TAG_RU]
     if kinds:
         facts.append(['Тип', ', '.join(dict.fromkeys(kinds))])
     if rl_addr and rl_addr != '?':
@@ -205,6 +227,9 @@ for nm, pts in _members.items():
     labels.append({'n': nm, 'x': int(np.median(arr[:, 0])), 'y': int(np.median(arr[:, 1])), 'k': 1 if big else 2, 'w': len(pts)})
 labels.sort(key=lambda q: (q['k'], -q['w']))
 print('GTADB landmarks placed:', len(markers), '| area labels:', len(labels))
+if lm_unknown:
+    print('WARNING: GTADB tags no category rule knows (add them to LM_SIGHT / LM_SHOP / LM_REST in build_data.py and to TAG_RU):',
+          ', '.join(f'{k} x{v}' for k, v in lm_unknown.most_common()))
 
 
 def nearest_lm(x, y, k=6):
@@ -544,13 +569,15 @@ print(f'Open GTA 6 Map: {len(OM)} rows -> merged into IGN points {n_merge} (medi
       f'{int((dd < 3).sum())} closer than 3 m), exact duplicates dropped {n_dup}, new markers {len(om_markers)}')
 
 # ----------------------------------------------------------------------------- cross-verification (GTADB tags / names, PowerPyx)
-GTADB_TAG = {
-    'ammu': {'#guns'}, 'gas': {'#gas'}, 'spray': {"#pay'n'spray"}, 'mod': {'#modshop'}, 'bus': {'#bus'},
-    'train': {'#train', '#metro', '#metromover'}, 'tattoo': {'#tattoos'}, 'hair': {'#hair'},
-    'clothes': {'#clothes', '#shoes'}, 'bar': {'#bar', '#drinks'}, 'fastfood': {'#fastfood'},
-    'club': {'#nightclub', '#stripclub'}, 'electronics': {'#electronics'}, 'wash': {'#carwash'},
-    'contact': {'#fence'}, 'streetfood': {'#vendor', '#food'}, 'store': {'#supermarket'}, 'police': {'#police'},
-    'hospital': {'#hospital'}, 'marina': {'#marina'}, 'airport': {'#airport', '#airbase'}, 'safehouse': {'#safehouse'},
+GTADB_TAG = {       # bare tag names (see LM_SIGHT); old and new GTADB spellings side by side
+    'ammu': {'guns'}, 'gas': {'gas'}, 'spray': {"pay'n'spray", 'paynspray'}, 'mod': {'modshop'}, 'bus': {'bus'},
+    'train': {'train', 'metro', 'metromover'}, 'tattoo': {'tattoos'}, 'hair': {'hair'},
+    'clothes': {'clothes', 'clothing', 'shoes', 'casual', 'formal', 'sportswear'}, 'bar': {'bar', 'drinks'}, 'fastfood': {'fastfood'},
+    'club': {'nightclub', 'stripclub'}, 'electronics': {'electronics'}, 'wash': {'carwash'},
+    'contact': {'fence'}, 'streetfood': {'vendor', 'food', 'streetfood'}, 'store': {'supermarket', 'convenience'}, 'police': {'police'},
+    'hospital': {'hospital'}, 'marina': {'marina'}, 'airport': {'airport', 'airbase'}, 'safehouse': {'safehouse'},
+    'bank': {'bank'}, 'bigbank': {'bank'}, 'payday': {'loans'}, 'pawn': {'pawn'}, 'liquor': {'liquor'}, 'gym': {'gym'},
+    'jewelry': {'jewels', 'jewelry', 'diamonds'},
 }
 PPX_CAT = {'bank': {'Small banks', 'Bank vaults'}, 'bigbank': {'Bank vaults', 'Small banks'}, 'payday': {'Payday loans'},
            'electronics': {'Electronics shops'}, 'pool': {'Pool'}, 'gym': {'Fitness'}, 'golf': {'Golf'}}

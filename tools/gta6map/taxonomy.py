@@ -228,21 +228,29 @@ SOURCES = {
     'ppx': {'n': 'PowerPyx (гайды и прохождения)', 'u': 'https://www.powerpyx.com/'},
     'web': {'n': 'Гайды и публикации игроков', 'u': ''},
 }
-TAG_RU = {
+TAG_RU = {      # GTADB tag (without the leading '#') -> label
     'hotel': 'отель', 'residential': 'жилое здание', 'retail': 'торговля', 'transportation': 'транспорт',
     'natural': 'природный объект', 'industrial': 'промышленный объект', 'leisure': 'досуг',
     'government': 'госучреждение', 'utilities': 'коммунальный объект', 'landmark': 'достопримечательность',
+    'landmarks': 'достопримечательность',
     'public': 'общественное место', 'restaurant': 'ресторан', 'construction': 'стройка', 'office': 'офис',
     'agriculture': 'сельское хозяйство', 'supermarket': 'супермаркет', 'enterable': 'есть интерьер',
     'events': 'из списка событий (слив 2022)', 'point-of-interest': 'интересное место',
-    '#bus': 'автобус', '#gas': 'заправка', '#supermarket': 'супермаркет', '#train': 'поезд', '#marina': 'марина',
-    '#airport': 'аэропорт', '#hair': 'парикмахерская', '#clothes': 'одежда', '#metromover': 'метромувер',
-    '#fence': 'скупщик', '#guns': 'оружейный', '#food': 'еда', '#vendor': 'торговец', '#tennis': 'теннис',
-    '#metro': 'метро', '#safehouse': 'убежище', '#racetrack': 'гоночная трасса', '#modshop': 'тюнинг',
-    '#police': 'полиция', '#hospital': 'больница', '#bar': 'бар', '#electronics': 'электроника',
-    '#shoes': 'обувь', '#stripclub': 'стрип-клуб', '#nightclub': 'ночной клуб', "#pay'n'spray": "Pay 'n' Spray",
-    '#jail': 'тюрьма', '#fastfood': 'фастфуд', '#tattoos': 'тату', '#drinks': 'напитки', '#blimp': 'дирижабль',
-    '#carwash': 'автомойка', '#airbase': 'авиабаза', '#ferriswheel': 'колесо обозрения',
+    'bus': 'автобус', 'gas': 'заправка', 'train': 'поезд', 'marina': 'марина',
+    'airport': 'аэропорт', 'hair': 'парикмахерская', 'clothes': 'одежда', 'clothing': 'одежда', 'metromover': 'метромувер',
+    'fence': 'скупщик', 'guns': 'оружейный', 'food': 'еда', 'vendor': 'торговец', 'tennis': 'теннис',
+    'metro': 'метро', 'safehouse': 'убежище', 'racetrack': 'гоночная трасса', 'modshop': 'тюнинг',
+    'police': 'полиция', 'hospital': 'больница', 'bar': 'бар', 'electronics': 'электроника',
+    'shoes': 'обувь', 'stripclub': 'стрип-клуб', 'nightclub': 'ночной клуб', "pay'n'spray": "Pay 'n' Spray",
+    'paynspray': "Pay 'n' Spray",
+    'jail': 'тюрьма', 'prison': 'тюрьма', 'fastfood': 'фастфуд', 'tattoos': 'тату', 'drinks': 'напитки', 'blimp': 'дирижабль',
+    'carwash': 'автомойка', 'airbase': 'авиабаза', 'ferriswheel': 'колесо обозрения',
+    'convenience': 'магазин у дома', 'bank': 'банк', 'liquor': 'алкомаркет', 'pawn': 'ломбард', 'loans': 'займы до зарплаты',
+    'gym': 'спортзал', 'deli': 'кулинария', 'souvenirs': 'сувениры', 'thrift': 'секонд-хенд', 'drivethru': 'драйв-тру',
+    'beer': 'пиво', 'juice': 'соки', 'bargain': 'дискаунтер', 'streetfood': 'уличная еда', 'jewels': 'ювелирный',
+    'jewelry': 'ювелирный', 'diamonds': 'бриллианты', 'casual': 'повседневная одежда', 'formal': 'деловая одежда',
+    'sportswear': 'спортивная одежда', 'sculpture': 'скульптура', 'garage': 'гараж', 'golf': 'гольф', 'volleyball': 'волейбол',
+    'pharmacy': 'аптека', 'sports': 'спорт', 'church': 'церковь', 'bikeshop': 'веломагазин',
 }
 
 # ---- what the player needs (game mechanics as described by launch-week guides; see research/mechanics.json)
