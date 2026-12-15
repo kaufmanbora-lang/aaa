@@ -349,5 +349,31 @@
    "r": 4
   },
   "note": "Egg nest on the Bluegrass radio mast: exact pin exists upstream, two pins 14 m apart showed the same thing"
+ },
+ {
+  "merge_any": "o-easter-egg-046",
+  "n": "Dante's Basement (glitch)",
+  "c": "secret",
+  "keep_v": 1,
+  "set": {
+   "t": "Припаркуйте машину параллельно входной двери как можно ближе, залезьте на неё и спрыгните в щель между машиной и дверью; присядьте и достаньте телефон, чтобы пройти сквозь стену в дом. Поднимитесь на лифте в подвал. Внимание: по сообщениям изданий, патч 01.003.001 от 8 декабря закрыл проход сквозь стены с помощью телефона, так что этот способ, скорее всего, больше не работает."
+  },
+  "f": [
+   [
+    "Статус способа",
+    "вероятно, закрыт патчем 01.003.001 от 8 декабря 2026"
+   ]
+  ],
+  "u": [
+   [
+    "insider-gaming.com",
+    "https://insider-gaming.com/gta-6-update-fixes-notorious-wall-clipping-glitch"
+   ],
+   [
+    "powerupgaming.co.uk",
+    "https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/"
+   ]
+  ],
+  "note": "Community pin that relies on the phone wall-clip; the 8 December update lists map clipping with the phone as fixed and outlets report the clip routes closed. keep_v: the links are a caveat about the method, not a second confirmation of the place. The text is pinned here, so re-check it if the upstream description changes."
  }
 ]

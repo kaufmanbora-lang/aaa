@@ -678,7 +678,7 @@ for e in extras:
             tgt.setdefault('u', []).append(u)
         if 'web' not in tgt['s']:
             tgt['s'].append('web')
-        if e.get('v', 0) >= 3 or ('om' in tgt['s'] and 'merge' not in e):
+        if not e.get('keep_v') and (e.get('v', 0) >= 3 or ('om' in tgt['s'] and 'merge' not in e)):     # keep_v: a caveat, not a confirmation
             tgt['v'] = 3
         for f in e.get('f', []):
             if f[0] not in [q[0] for q in tgt.get('f', [])] and f[0] != 'Привязка на карте':
