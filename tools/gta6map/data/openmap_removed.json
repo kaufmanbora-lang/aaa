@@ -101,5 +101,8 @@
   {"id":"scoop-container-191","reason":"Duplicate of scoop-container-176, the same SCOOP Container above the bunker, reported in #212"},
   {"id":"safe-058","reason":"Not in the game where shown, reported in #214"},
   {"id":"card-americas-next-top-hooker-011","reason":"Duplicate of card-americas-next-top-hooker-036 (Chastity), 0.16 map units away, reported in #217"},
-  {"id":"standout-vehicle-238","reason":"Not in the game where shown, reported in #219"}
+  {"id":"standout-vehicle-238","reason":"Not in the game where shown, reported in #219"},
+  {"id":"weapon-spawn-081","reason":"Duplicate of unique-weapon-002 (Gutterball Moreland 850), the Kingpin Bowling shotgun at the same spot"},
+  {"id":"L2212","reason":"Duplicate of L2220 (Vice City Oceanarium), 0.64 map units away"},
+  {"id":"L2213","reason":"Duplicate of L2220 (Vice City Oceanarium), 1.22 map units away"}
 ]

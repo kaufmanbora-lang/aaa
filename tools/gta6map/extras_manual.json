@@ -375,5 +375,58 @@
    ]
   ],
   "note": "Community pin that relies on the phone wall-clip; the 8 December update lists map clipping with the phone as fixed and outlets report the clip routes closed. keep_v: the links are a caveat about the method, not a second confirmation of the place. The text is pinned here, so re-check it if the upstream description changes."
+ },
+ {
+  "redirect": "xs21",
+  "to": "o-easter-egg-044",
+  "keep_text": 1,
+  "set": {
+   "n": "Блок Марио и Луиджи («Super Mario Bong»)",
+   "r": 4
+  },
+  "note": "Super Mario block at the Lawton Co. Paper Mill ruins: exact pin exists upstream, two pins 12 m apart showed the same thing"
+ },
+ {
+  "redirect": "xs18",
+  "to": "o-easter-egg-030",
+  "keep_text": 1,
+  "set": {
+   "n": "Яхта Майкла из GTA V",
+   "r": 4,
+   "sub": "Отсылка"
+  },
+  "note": "Michael's boat at Jason's house: exact pin exists upstream, two pins 9 m apart showed the same thing"
+ },
+ {
+  "redirect": "xs8",
+  "to": "o-easter-egg-073",
+  "keep_text": 1,
+  "set": {
+   "n": "Маяк St. Lucia: призраки смотрителей, корабль-призрак и Проклятый нож",
+   "r": 4,
+   "sub": "Загадка"
+  },
+  "note": "St. Lucia Lighthouse ghosts: exact pin exists upstream, two pins 23 m apart showed the same thing"
+ },
+ {
+  "redirect": "xm-tmnt",
+  "to": "o-easter-egg-095",
+  "keep_text": 1,
+  "set": {
+   "n": "Убежище «Черепашек-ниндзя» в ливневом стоке",
+   "r": 4
+  },
+  "note": "Ninja Turtles storm drain: upstream now has the exact pin 8 m from the approximate one added by hand on an earlier check"
+ },
+ {
+  "redirect": "xs5",
+  "to": "o-easter-egg-036",
+  "keep_text": 1,
+  "set": {
+   "n": "Гигантский краб-мутант и заброшенная крабовая станция",
+   "r": 4,
+   "sub": "Код / головоломка"
+  },
+  "note": "Crab research lab puzzle in Pelican Valley: exact pin exists upstream 30 m from the guessed one; the two other community pins at the lab (giant crab, safe) stay as they are"
  }
 ]
