@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Refresh the open data sources and rebuild docs/data/markers.json. Safe to run repeatedly.
 #   Open GTA 6 Map (CC BY 4.0)  -> data/openmap_locations.json, data/openmap_removed.json
-#   gtadb.org (CC BY 4.0)       -> data/gtadb_landmarks.json (+ new landmark photos)
+#   gtadb.org (CC BY 4.0)       -> data/gtadb_landmarks.json (+ landmark photos: new, replaced and withdrawn ones)
 #   community mirror of the IGN map (dablon/gta-vi-strategic-map) -> new rows in data/ign_snapshot.json
 set -uo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"; DATA="$HERE/data"; TMP="$(mktemp -d)"

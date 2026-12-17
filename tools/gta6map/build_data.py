@@ -124,13 +124,13 @@ lm_xy, lm_area, lm_name, lm_id, lm_tags, lm_photo, lm_pw = [], [], [], [], [], [
 LM_SIGHT = {'landmark', 'landmarks', 'leisure', 'public', 'government', 'point-of-interest', 'ferriswheel', 'racetrack', 'police',
             'hospital', 'jail', 'prison', 'safehouse', 'airport', 'airbase', 'marina', 'blimp', 'sculpture', 'sports', 'golf',
             'tennis', 'volleyball', 'recreation', 'church'}
-LM_TRANSIT = {'bus', 'train', 'metro', 'metromover'}
+LM_TRANSIT = {'bus', 'train', 'metro', 'metromover', 'ferry'}
 LM_SHOP = {'retail', 'restaurant', 'supermarket', 'bank', 'bar', 'bargain', 'beer', 'bikeshop', 'carwash', 'casual', 'clothes',
            'clothing', 'convenience', 'curiosities', 'curiosity', 'deli', 'diamonds', 'drinks', 'drivethru', 'electronics', 'fastfood',
            'fence', 'food', 'formal', 'garage', 'gas', 'guns', 'gym', 'hair', 'ice', 'jewelry', 'jewels', 'juice', 'liquor', 'loans',
            'modshop', 'nightclub', 'pawn', "pay'n'spray", 'paynspray', 'pharmacy', 'service', 'shoes', 'souvenirs', 'sportswear',
-           'streetfood', 'stripclub', 'tattoos', 'thrift', 'vendor'}
-LM_REST = {'enterable', 'events', 'hotel', 'transportation', 'natural', 'industrial', 'utilities', 'construction', 'agriculture',
+           'streetfood', 'streetwear', 'stripclub', 'tattoos', 'thrift', 'vendor'}
+LM_REST = {'enterable', 'events', 'hotel', 'transportation', 'natural', 'industrial', 'utilities', 'utility', 'storage', 'construction', 'agriculture',
            'office', 'residential', 'closed', 'demolished', 'reused', 'mirrored', 'unconfirmed', 'uncomfirmed', 'gtav', 'fictional',
            'dexter', 'scarface', 'badboys'}
 lm_unknown = collections.Counter()
@@ -159,7 +159,7 @@ def lm_category(tags):
         return 'lm_transport'
     if 'natural' in t:
         return 'lm_nature'
-    if t & {'industrial', 'utilities', 'construction', 'agriculture', 'office'}:
+    if t & {'industrial', 'utilities', 'utility', 'storage', 'construction', 'agriculture', 'office'}:
         return 'lm_industry'
     if 'residential' in t:
         return 'lm_res'
@@ -572,10 +572,10 @@ print(f'Open GTA 6 Map: {len(OM)} rows -> merged into IGN points {n_merge} (medi
 GTADB_TAG = {       # bare tag names (see LM_SIGHT); old and new GTADB spellings side by side
     'ammu': {'guns'}, 'gas': {'gas'}, 'spray': {"pay'n'spray", 'paynspray'}, 'mod': {'modshop'}, 'bus': {'bus'},
     'train': {'train', 'metro', 'metromover'}, 'tattoo': {'tattoos'}, 'hair': {'hair'},
-    'clothes': {'clothes', 'clothing', 'shoes', 'casual', 'formal', 'sportswear'}, 'bar': {'bar', 'drinks'}, 'fastfood': {'fastfood'},
+    'clothes': {'clothes', 'clothing', 'shoes', 'casual', 'formal', 'sportswear', 'streetwear'}, 'bar': {'bar', 'drinks'}, 'fastfood': {'fastfood'},
     'club': {'nightclub', 'stripclub'}, 'electronics': {'electronics'}, 'wash': {'carwash'},
-    'contact': {'fence'}, 'streetfood': {'vendor', 'food', 'streetfood'}, 'store': {'supermarket', 'convenience'}, 'police': {'police'},
-    'hospital': {'hospital'}, 'marina': {'marina'}, 'airport': {'airport', 'airbase'}, 'safehouse': {'safehouse'},
+    'contact': {'fence', 'pawn'}, 'streetfood': {'vendor', 'food', 'streetfood'}, 'store': {'supermarket', 'convenience'}, 'police': {'police'},
+    'hospital': {'hospital'}, 'marina': {'marina'}, 'ferry': {'ferry'}, 'airport': {'airport', 'airbase'}, 'safehouse': {'safehouse'},
     'bank': {'bank'}, 'bigbank': {'bank'}, 'payday': {'loans'}, 'pawn': {'pawn'}, 'liquor': {'liquor'}, 'gym': {'gym'},
     'jewelry': {'jewels', 'jewelry', 'diamonds'},
 }

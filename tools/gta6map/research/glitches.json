@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-16",
+  "last_checked": "2026-12-17",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -115,6 +115,11 @@
     "date": "2026-12-16",
     "searches": 5,
     "result": "No update after 01.003.001 (8 December). God-mode trick at the Vice Beach drone van is still listed as working; nothing newer than 9-10 December on the Hand Over Bag trick; no post-patch report on the Advanced Tracker bypass or Donnie's payment. No new location-based bugs or secrets dated 15-16 December. The Super Mario block at the Lawton Co. Paper Mill ruins is widely covered and was already on the map - twice; five research pins that duplicated exact community pins (Mario block, Michael's boat, St. Lucia lighthouse ghosts, Ninja Turtles drain, crab lab puzzle) were folded into them."
+   },
+   {
+    "date": "2026-12-17",
+    "searches": 6,
+    "result": "No update after 01.003.001 (8 December); outlets note there is no date for the next one. God-mode trick at the Vice Beach drone van: guides still describe it as working after that patch, nothing newer than about 10 December. Hand Over Bag trick: reported working on 9-10 December, no later report and no fix reported. No post-patch report on the Advanced Tracker bypass or Donnie's payment. The 'warehouse near Hamlet' money glitch that still shows up in searches is the Apollo Aggregates loop, already marked patched. No new location-based bugs or secrets with two sources. Map data: GTADB reused the ids of deleted bus-stop landmarks and replaced many photos - the photo sync now follows replaced and withdrawn photos."
    }
   ]
  },
