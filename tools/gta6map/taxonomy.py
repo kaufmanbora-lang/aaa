@@ -252,6 +252,7 @@ TAG_RU = {      # GTADB tag (without the leading '#') -> label
     'sportswear': 'спортивная одежда', 'sculpture': 'скульптура', 'garage': 'гараж', 'golf': 'гольф', 'volleyball': 'волейбол',
     'pharmacy': 'аптека', 'sports': 'спорт', 'church': 'церковь', 'bikeshop': 'веломагазин',
     'ferry': 'паром', 'utility': 'коммунальный объект', 'storage': 'склад хранения', 'streetwear': 'уличная одежда',
+    'racing': 'гонки',
 }
 
 # ---- what the player needs (game mechanics as described by launch-week guides; see research/mechanics.json)

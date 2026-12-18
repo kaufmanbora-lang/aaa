@@ -150,6 +150,8 @@ MAN = {
     ('r6', 22): A('Ambrosia Medical Center Helipad', ap=1, where='вертолётная площадка на севере Ambrosia'),
     ('r6', 34): A('Mile Zero Air Station', dx=-30, dy=-45, where='южная часть базы Mile Zero Air Station'),
     ('c', 8): at(-1406, 2925, 'особняк в Belville', 1),
+    # matched by district only: the district label is the centre of GTADB's landmarks there and drifts as landmarks are added
+    ('r3', 5): {'merge': 'o-vehicle-spawn-292', 'x': 55, 'y': 3375, 'where': 'Waning Sands', 'ap': 0},
 }
 R_LIST = {'randy': ('veh_randy', 'Заказ Рэнди'), 'moses': ('veh_moses', 'Заказ Мозеса'), 'wyman': ('veh_randy', 'Заказ Уаймана (остов для восстановления)'),
           'reward': ('veh_standout', 'Бесплатная / наградная машина'), 'container': ('veh_standout', 'Машина в контейнере'),

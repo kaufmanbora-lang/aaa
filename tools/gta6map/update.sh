@@ -39,6 +39,12 @@ for i, e in new.items():
 for i, e in old.items():
     if i not in new:
         print('REVIEW car pin gone :', i, e['n'], '@', where(e), '(merged into a map pin, or lost its place)')
+# guide entries attached to an existing map pin carry no id: report the ones that came loose or attached anew
+mo, mn = ({(e['n'], e.get('merge_any') or e.get('merge')) for e in json.load(open(p, encoding='utf8')) if not e.get('id')} for p in sys.argv[1:3])
+for nm, tgt in sorted(mo - mn):
+    print('REVIEW car merge gone:', nm, '->', tgt, '(the guide entry no longer matches this map pin; see extras_cars_skipped.json)')
+for nm, tgt in sorted(mn - mo):
+    print('REVIEW new car merge :', nm, '->', tgt)
 PY
 else
   [ -f "$TMP/cars_prev.json" ] && cp "$TMP/cars_prev.json" "$HERE/extras_cars.json"

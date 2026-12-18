@@ -123,7 +123,7 @@ lm_xy, lm_area, lm_name, lm_id, lm_tags, lm_photo, lm_pw = [], [], [], [], [], [
 # GTADB writes the same kind with and without '#' ('#marina' / 'marina') and renames kinds over time, so tags are compared bare
 LM_SIGHT = {'landmark', 'landmarks', 'leisure', 'public', 'government', 'point-of-interest', 'ferriswheel', 'racetrack', 'police',
             'hospital', 'jail', 'prison', 'safehouse', 'airport', 'airbase', 'marina', 'blimp', 'sculpture', 'sports', 'golf',
-            'tennis', 'volleyball', 'recreation', 'church'}
+            'tennis', 'volleyball', 'recreation', 'church', 'racing'}
 LM_TRANSIT = {'bus', 'train', 'metro', 'metromover', 'ferry'}
 LM_SHOP = {'retail', 'restaurant', 'supermarket', 'bank', 'bar', 'bargain', 'beer', 'bikeshop', 'carwash', 'casual', 'clothes',
            'clothing', 'convenience', 'curiosities', 'curiosity', 'deli', 'diamonds', 'drinks', 'drivethru', 'electronics', 'fastfood',
