@@ -428,5 +428,46 @@
    "sub": "Код / головоломка"
   },
   "note": "Crab research lab puzzle in Pelican Valley: exact pin exists upstream 30 m from the guessed one; the two other community pins at the lab (giant crab, safe) stay as they are"
+ },
+ {
+  "redirect": "xm-rdr-painting",
+  "to": "o-easter-egg-275",
+  "set": {
+   "n": "Картина из Undead Nightmare (отсылка к Red Dead Redemption)",
+   "t": "В гараже самого северного здания на Rialto Islands устроена художественная студия: на картинах — Ayauhtéotl, богиня с нефритовой маской из Red Dead Redemption: Undead Nightmare. Ту же картину можно было встретить в GTA Online. Находку показал игрок Synth Potato; место отмечено по точной метке карты сообщества.",
+   "f": [
+    [
+     "Проверка",
+     "находка игрока, которую пересказали два издания, и точная метка на карте сообщества"
+    ]
+   ]
+  },
+  "note": "Undead Nightmare painting: upstream added the exact pin on 2026-12-19, 20 m from the approximate one added by hand. No keep_text: the old text says the building is marked approximately, so the text is set here instead."
+ },
+ {
+  "merge_any": "o-safe-336",
+  "n": "Safe (Burg Facility 1)",
+  "c": "safe",
+  "f": [
+   [
+    "Код в гайдах",
+    "80085 — тот же, что на карте сообщества"
+   ],
+   [
+    "Где",
+    "подводная станция BURG под большим жёлтым буем, к западу от Mile Zero Air Station (Mariana County)"
+   ]
+  ],
+  "u": [
+   [
+    "keengamer.com",
+    "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/"
+   ],
+   [
+    "xboxplay.games",
+    "https://xboxplay.games/gta-6/gta-6-underwater-meteorite-burg-facility-locations-77660"
+   ]
+  ],
+  "note": "Community pin added upstream on 2026-12-19; several safe-code guides give the same code and place, so it counts as confirmed by a second source."
  }
 ]

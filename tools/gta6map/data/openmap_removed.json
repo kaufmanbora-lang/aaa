@@ -104,5 +104,21 @@
   {"id":"standout-vehicle-238","reason":"Not in the game where shown, reported in #219"},
   {"id":"weapon-spawn-081","reason":"Duplicate of unique-weapon-002 (Gutterball Moreland 850), the Kingpin Bowling shotgun at the same spot"},
   {"id":"L2212","reason":"Duplicate of L2220 (Vice City Oceanarium), 0.64 map units away"},
-  {"id":"L2213","reason":"Duplicate of L2220 (Vice City Oceanarium), 1.22 map units away"}
+  {"id":"L2213","reason":"Duplicate of L2220 (Vice City Oceanarium), 1.22 map units away"},
+  {"id":"yellow-loot-box-146","reason":"Duplicate of yellow-loot-box-153, the same phone box on the factory wall, 0.2 map units away"},
+  {"id":"yellow-loot-box-140","reason":"Duplicate of yellow-loot-box-144, the same box by the trash and the microwave, 0.75 map units away"},
+  {"id":"standout-vehicle-142","reason":"Duplicate of standout-vehicle-316, the same Grady's Store Slamvan, 0.4 map units away (#256)"},
+  {"id":"weapon-spawn-074","reason":"Duplicate of unique-weapon-058, the Backdoor Hobo shotgun sold at Zenon's Pawn Shop (#254)"},
+  {"id":"weapon-spawn-130","reason":"Duplicate of unique-weapon-034, the San4San KZ-59 from Janjak's Garage (#253)"},
+  {"id":"gang-compound-001","reason":"Duplicate of gang-operation-039, the PTT Youngin$ Illegal Goods Store, 0.5 map units away (#252)"},
+  {"id":"gang-compound-003","reason":"Duplicate of gang-operation-042, the La Polilla Negra Watson Bay Safehouse, 0.17 map units away"},
+  {"id":"magazine-062","reason":"Duplicate of magazine-078, the same Tattoo Magazine by the tents under the bridge (#251)"},
+  {"id":"easter-egg-238","reason":"Duplicate of random-event-916, the same submerged missing person car (#248)"},
+  {"id":"random-event-043","reason":"Duplicate of random-event-916, the same submerged missing person car (#249)"},
+  {"id":"card-nine1nine-001","reason":"Duplicate of collectible-card-026, the same Julia card, 0.19 map units away (#246)"},
+  {"id":"vehicle-spawn-234","reason":"Duplicate of standout-vehicle-042, the same police recruitment drive (#245)"},
+  {"id":"collectible-card-123","reason":"Duplicate of card-vice-city-flamingos-030, the same card in the water tower nest (#240)"},
+  {"id":"vehicle-spawn-003","reason":"Duplicate of vehicle-spawn-428, the same Pfister Growler in the Watson Bay barn (#238)"},
+  {"id":"standout-vehicle-103","reason":"Duplicate of standout-vehicle-284, the same DriveShaft Banshee in the Hamlet junkyard (#236)"},
+  {"id":"random-event-315","reason":"Duplicate of random-event-632, the same Scarlet Sun stand (#233)"}
 ]
