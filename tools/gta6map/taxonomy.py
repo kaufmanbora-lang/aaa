@@ -151,7 +151,7 @@ OM_CAT = {
     'Electronics': 'electronics', 'ATM': 'atm', 'Gym': 'gym', 'Nightclub': 'club', 'Hospital': 'hospital',
     'Fire station': 'hospital', 'Café and takeout': 'cafe', 'Cafe Takeout': 'cafe', 'Food and drink': 'cafe',
     'Bar': 'bar', 'Street food': 'streetfood', 'Basketball hoop': 'hoop', 'Golf': 'golf', 'Mini golf': 'golf',
-    'Pool': 'pool', 'Shooting range': 'range', 'Arcade': 'arcade', 'Fishing spot': 'fishing', 'Hunting': 'hunting', 'Animal Spawn': 'hunting',
+    'Pool': 'pool', 'Shooting range': 'range', 'Arcade': 'arcade', 'Fishing spot': 'fishing', 'Hunting': 'hunting', 'Animal Spawn': 'hunting', 'Target deck': 'hunting',
     'Meditation spot': 'meditation', 'Race': 'race', 'Car Meet': 'race', 'Drone race': 'drone',
     'Landmark': 'lm_sight', 'Cinema': 'lm_sight', 'City / Town': None,
 }
@@ -185,7 +185,7 @@ OM_SUB = {
     'Vice City Portal': 'Портал в Vice City 1986 — шаг цепочки', 'Shipwreck': 'Затонувший корабль', 'Doubloon': 'Золотой дублон',
     'Parking Garage': 'Парковка', 'Clothing Pickups': 'Одежда и снаряжение — подобрать', 'Armor Spawn': 'Бронежилет',
     'Car Dealership': 'Автосалон', 'Side Mission': 'Побочное задание — где начать',
-    'Animal Spawn': 'Место появления животного',
+    'Animal Spawn': 'Место появления животного', 'Target deck': 'Набор целей от Bret (охота)',
 }
 LABEL = {
     'Access': 'Двери', 'Security': 'Охрана', 'Tracker': 'Трекер', 'Sell Value': 'Цена продажи',
@@ -252,6 +252,7 @@ TAG_RU = {      # GTADB tag (without the leading '#') -> label
     'jewelry': 'ювелирный', 'diamonds': 'бриллианты', 'casual': 'повседневная одежда', 'formal': 'деловая одежда',
     'sportswear': 'спортивная одежда', 'sculpture': 'скульптура', 'garage': 'гараж', 'golf': 'гольф', 'volleyball': 'волейбол',
     'pharmacy': 'аптека', 'sports': 'спорт', 'church': 'церковь', 'bikeshop': 'веломагазин',
+    'gunrange': 'тир',
     'ferry': 'паром', 'utility': 'коммунальный объект', 'storage': 'склад хранения', 'streetwear': 'уличная одежда',
     'racing': 'гонки',
 }

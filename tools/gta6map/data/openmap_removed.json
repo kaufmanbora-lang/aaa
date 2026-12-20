@@ -120,5 +120,13 @@
   {"id":"collectible-card-123","reason":"Duplicate of card-vice-city-flamingos-030, the same card in the water tower nest (#240)"},
   {"id":"vehicle-spawn-003","reason":"Duplicate of vehicle-spawn-428, the same Pfister Growler in the Watson Bay barn (#238)"},
   {"id":"standout-vehicle-103","reason":"Duplicate of standout-vehicle-284, the same DriveShaft Banshee in the Hamlet junkyard (#236)"},
-  {"id":"random-event-315","reason":"Duplicate of random-event-632, the same Scarlet Sun stand (#233)"}
+  {"id":"random-event-315","reason":"Duplicate of random-event-632, the same Scarlet Sun stand (#233)"},
+  {"id":"treasure-003","reason":"Site marker for Urca de Santa Sierra, on top of its six treasures (0.4 to 1.1 map units)"},
+  {"id":"treasure-004","reason":"Site marker for Urca de Cinco Torres, on top of its six treasures (0.5 to 1.3 map units)"},
+  {"id":"treasure-005","reason":"Site marker for Nuestra Señora Lujuriosa, on top of its six treasures (1.0 to 1.5 map units)"},
+  {"id":"doubloon-037","reason":"Duplicate of treasure-006 (Gold Doubloon below the three huts), 0.4 map units away"},
+  {"id":"treasure-061","reason":"Duplicate of doubloon-083 (Gold Doubloon west of the sunken fishing vessel), 0.8 map units away"},
+  {"id":"luxury-watch-015","reason":"Duplicate of luxury-watch-036 (B&G Ark Royal Ashore in the sunken yacht safe), 1.3 map units away, reported in #242"},
+  {"id":"cocaine-flamingo-015","reason":"Not in the game where shown, reported in #250; hidden-package-034 is 3.2 map units away"},
+  {"id":"standout-vehicle-254","reason":"Not in the game where shown, reported in #232; standout-vehicle-058 is the same Speedy Boomazoom in Little Cuba"}
 ]

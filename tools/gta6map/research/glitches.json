@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-19",
+  "last_checked": "2026-12-20",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -130,6 +130,11 @@
     "date": "2026-12-19",
     "searches": 5,
     "result": "No update after 01.003.001 (8 December). Nothing new on the tracked glitches: no report of a fix for the god-mode trick at the Vice Beach drone van or the Hand Over Bag trick, no newer confirmation either; nothing on the Advanced Tracker bypass or Donnie's payment. No new location-based bugs with two sources. Secrets: the 'most elaborate Easter egg solved' story is the Vice City portal chain, already on the map. The community map added the exact pin for the Undead Nightmare paintings (the approximate hand-made pin was folded into it) and the Burg Facility 1 safe, whose code 80085 several safe-code guides confirm."
+   },
+   {
+    "date": "2026-12-20",
+    "searches": 5,
+    "result": "No update after 01.003.001 (8 December). Nothing new on the tracked glitches: no report of a fix for the god-mode trick at the Vice Beach drone van or the Hand Over Bag trick, and nothing newer than about 10 December on either. Advanced Tracker bypass: the only guide still dates from November and the patch coverage does not mention it (stays 'not re-checked after the latest patch'); nothing on Donnie's payment. The 'warehouse' money method that still shows up in search results is the Apollo Aggregates loop, already marked patched. No new location-based bugs or secrets with two sources. Map data: the community map rewrote many English descriptions (crate contents now read 'Can contain ...' and some facts were corrected), so the build now remembers which English text each Russian hint was written from and sends a hint back for rewriting when that text changes; 270 hints were rewritten. New community type 'Target deck' (Bret's hunting sets, several rough search circles each) is shown as one approximate pin per circle. 'Unlocked: Chapter N' in a description is no longer read as 'doors unlocked'."
    }
   ]
  },

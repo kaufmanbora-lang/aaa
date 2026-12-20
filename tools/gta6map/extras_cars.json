@@ -4136,6 +4136,22 @@
   "f": []
  },
  {
+  "merge_any": "i1091150",
+  "n": "Del Perro Scorcher",
+  "c": "veh_standout",
+  "u": [
+   [
+    "metaforge.app",
+    "https://metaforge.app/gta-6/gta-6-standout-vehicles-locations"
+   ]
+  ],
+  "v": 2,
+  "fld": {
+   "Access": "Unlocked"
+  },
+  "f": []
+ },
+ {
   "merge_any": "o-standout-vehicle-156",
   "n": "Bravado DriveShaft Gauntlet ('69 Gauntlet Custom, \"Dom's Charger\")",
   "c": "veh_standout",
@@ -5913,7 +5929,7 @@
   "f": []
  },
  {
-  "merge_any": "o-standout-vehicle-254",
+  "merge_any": "i1091120",
   "n": "Maibatsu Speedy Boomazoom",
   "c": "veh_standout",
   "u": [

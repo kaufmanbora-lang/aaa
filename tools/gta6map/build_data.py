@@ -11,7 +11,7 @@
 
 All positions are stored in in-game metres. Texts shown on the site are written for this project.
 """
-import argparse, collections, json, math, os, re, sys, time
+import argparse, collections, hashlib, json, math, os, re, sys, time
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -26,6 +26,8 @@ ap.add_argument('--unplaced', default=os.path.join(HERE, 'extras_skipped.json'))
 ap.add_argument('--no-extras', action='store_true')
 ap.add_argument('--no-cars', action='store_true', help='skip extras_cars.json (used while make_cars.py rebuilds it)')
 ap.add_argument('--docs', default=os.path.join(HERE, '..', '..', 'docs'))
+ap.add_argument('--accept-hints', action='store_true',
+                help='the Russian hints listed as stale in untranslated.json were checked and still fit the edited English text')
 args = ap.parse_args()
 OM_BASE = 'https://fbritoferreira.github.io/gta6/'
 
@@ -123,7 +125,7 @@ lm_xy, lm_area, lm_name, lm_id, lm_tags, lm_photo, lm_pw = [], [], [], [], [], [
 # GTADB writes the same kind with and without '#' ('#marina' / 'marina') and renames kinds over time, so tags are compared bare
 LM_SIGHT = {'landmark', 'landmarks', 'leisure', 'public', 'government', 'point-of-interest', 'ferriswheel', 'racetrack', 'police',
             'hospital', 'jail', 'prison', 'safehouse', 'airport', 'airbase', 'marina', 'blimp', 'sculpture', 'sports', 'golf',
-            'tennis', 'volleyball', 'recreation', 'church', 'racing'}
+            'tennis', 'volleyball', 'recreation', 'church', 'racing', 'gunrange'}
 LM_TRANSIT = {'bus', 'train', 'metro', 'metromover', 'ferry'}
 LM_SHOP = {'retail', 'restaurant', 'supermarket', 'bank', 'bar', 'bargain', 'beer', 'bikeshop', 'carwash', 'casual', 'clothes',
            'clothing', 'convenience', 'curiosities', 'curiosity', 'deli', 'diamonds', 'drinks', 'drivethru', 'electronics', 'fastfood',
@@ -283,6 +285,30 @@ if os.path.isdir(args.hints):
         if fn.endswith('.json'):
             TR.update(json.load(open(os.path.join(args.hints, fn), encoding='utf8')))
 print('RU hints:', len(TR))
+# data/hint_src.json remembers what each community-map hint was written from: [hash of the hint, hash of the English text].
+# When upstream edits a description the hint is stale: the pin shows the new English text and is listed in untranslated.json
+# (with the old hint as 'was') until the hint is rewritten - a new hint text resets the pair - or accepted with --accept-hints.
+SRC_PATH = os.path.join(args.data, 'hint_src.json')
+SRC = json.load(open(SRC_PATH, encoding='utf8')) if os.path.exists(SRC_PATH) else {}
+stale_hints = {}
+
+
+def h8(s):
+    return hashlib.sha1((s or '').strip().encode('utf8')).hexdigest()[:10]
+
+
+def hint(oid, text):
+    ru = TR.get(oid)
+    if not ru:
+        return None
+    pair = SRC.get(oid)
+    if pair is None or pair[0] != h8(ru) or args.accept_hints:
+        SRC[oid] = [h8(ru), h8(text)]       # new or rewritten hint: written from the text as it is now
+    elif pair[1] != h8(text):
+        stale_hints[oid] = ru
+        return None
+    return ru
+
 
 # ----------------------------------------------------------------------------- IGN / MapGenie snapshot
 CARD_R = {'Gold': 5, 'Purple': 4, 'Silver': 3, 'Pink': 3, 'Teal': 3, 'Bronze': 2, 'Deep Red': 2, 'Standard': 1}
@@ -408,12 +434,12 @@ NAMED = set(VEHS) | {'weapon', 'valuable'}
 om_markers, om_ids, om_types = [], [], {}
 def lock_from_text(text):
     """Lock, alarm and tracker facts a community hint states in plain words. Only unambiguous wording counts:
-    a "locked gate" or an "alarmed shutter" says nothing about the car itself."""
+    a "locked gate" or an "alarmed shutter" says nothing about the car itself, and "Unlocked: <reward>" is how the car is earned."""
     t = ' ' + (text or '').lower().replace('allarm', 'alarm') + ' '
     out = {}
     if re.search(r'key cloner', t):
         out['Access'] = 'Key Cloner'
-    elif re.search(r'(?<!can be )(?<!be )\bunlocked\b(?! (here|after|by|when|in|once|at|during|via|through|for|if)\b)', t) \
+    elif re.search(r'(?<!can be )(?<!be )\bunlocked\b(?!:)(?! (here|after|by|when|in|once|at|during|via|through|for|if)\b)', t) \
             and not re.search(r'unlocked (door|gate|garage|side|shutter)', t):
         out['Access'] = 'Unlocked'
     elif re.search(r'(^|[.;:!]\s*|\s)locked[,.;]', t) and not re.search(r'locked (gate|garage|door|shutter|room)', t):
@@ -513,8 +539,9 @@ for l in OM:
         if img and not mk.get('img'):
             mk['img'] = img
         if text and not mk.get('t'):
-            mk['t'] = TR.get(oid) or text
-            if not TR.get(oid):
+            ru = hint(oid, text)
+            mk['t'] = ru or text
+            if not ru:
                 mk['_en'] = 1
         have = {f[0] for f in mk.get('f', [])}
         for k, v in raw_facts:
@@ -556,14 +583,26 @@ for l in OM:
     if facts:
         mk['f'] = facts
     if text:
-        mk['t'] = TR.get(oid) or text
-        if not TR.get(oid):
+        ru = hint(oid, text)
+        mk['t'] = ru or text
+        if not ru:
             mk['_en'] = 1
     if img:
         mk['img'] = img
     if l.get('area'):
         mk['a'] = l['area']
     om_markers.append(mk)
+    areas = [q for q in (l.get('areas') or []) if isinstance(q, list) and len(q) >= 2]
+    if len(areas) > 1:      # several rough search circles (x, y, radius in map units): the site shows pins, so one pin per circle
+        rad = max((q[2] for q in areas if len(q) > 2), default=0) * 32
+        copies = [mk] + [json.loads(json.dumps(mk)) for _ in areas[1:]]
+        for k, (q, e) in enumerate(zip(areas, copies)):
+            if k:
+                e.update(id=f'o-{oid}-a{k + 1}', x=round(32.0 * q[0] - 16384.0), y=round(16384.0 - 32.0 * q[1]))
+                om_markers.append(e)
+            e['n'] = f'{name} — район поиска {k + 1} из {len(areas)}'
+            e['ap'] = 1
+            e.setdefault('f', []).append(['Район поиска', f'примерно, в радиусе около {int(round(rad, -1))} м от метки' if rad else 'примерно'])
 dd = np.array(dists) if dists else np.array([0.0])
 print(f'Open GTA 6 Map: {len(OM)} rows -> merged into IGN points {n_merge} (median offset {np.median(dd):.1f} m, '
       f'{int((dd < 3).sum())} closer than 3 m), exact duplicates dropped {n_dup}, new markers {len(om_markers)}')
@@ -1050,7 +1089,10 @@ for mk in allm:
             if ic != 'gun':
                 mk['ic'] = ic
         if mk.get('_en') and mk.get('t'):
-            en_left.append({'id': mk.get('_om') or mk['id'], 'type': mk['c'], 'name': mk['n'], 'text': mk['t']})
+            if (mk.get('_om') or mk['id']) not in {e['id'] for e in en_left}:      # one row per source id (a pin can have copies)
+                en_left.append({'id': mk.get('_om') or mk['id'], 'type': mk['c'], 'name': mk['n'], 'text': mk['t']})
+                if mk.get('_om') in stale_hints:
+                    en_left[-1]['was'] = stale_hints[mk['_om']]      # the hint written for the earlier English text
             mk['en'] = 1
     for k in [k for k in mk if k.startswith('_')]:
         del mk[k]
@@ -1079,6 +1121,9 @@ os.makedirs(os.path.join(args.docs, 'data'), exist_ok=True)
 dst = os.path.join(args.docs, 'data', 'markers.json')
 json.dump(data, open(dst, 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
 json.dump(en_left, open(os.path.join(HERE, 'untranslated.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=0)
+json.dump({k: SRC[k] for k in sorted(SRC) if k in TR}, open(SRC_PATH, 'w', encoding='utf8'), separators=(',', ':'))
+if stale_hints:
+    print('hints whose English text changed upstream (rewrite them, or pass --accept-hints if they still fit):', len(stale_hints))
 print('markers:', len(out), 'size: %.2f MB' % (os.path.getsize(dst) / 1e6), '| English-only hints left:', len(en_left))
 print('verification:', sorted(collections.Counter(m['v'] for m in out).items()))
 print('own photo:', sum(1 for m in out if m.get('p')), 'screenshot:', sum(1 for m in out if m.get('img')), 'same-model photo:', sum(1 for m in out if m.get('mp')), 'nearby photo:', sum(1 for m in out if m.get('np')))
