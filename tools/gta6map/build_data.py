@@ -128,7 +128,7 @@ LM_SIGHT = {'landmark', 'landmarks', 'leisure', 'public', 'government', 'point-o
             'tennis', 'volleyball', 'recreation', 'church', 'racing', 'gunrange'}
 LM_TRANSIT = {'bus', 'train', 'metro', 'metromover', 'ferry'}
 LM_SHOP = {'retail', 'restaurant', 'supermarket', 'bank', 'bar', 'bargain', 'beer', 'bikeshop', 'carwash', 'casual', 'clothes',
-           'clothing', 'convenience', 'curiosities', 'curiosity', 'deli', 'diamonds', 'drinks', 'drivethru', 'electronics', 'fastfood',
+           'clothing', 'convenience', 'curiosities', 'curiosity', 'deli', 'delit', 'diamonds', 'drinks', 'drivethru', 'electronics', 'fastfood',
            'fence', 'food', 'formal', 'garage', 'gas', 'guns', 'gym', 'hair', 'ice', 'jewelry', 'jewels', 'juice', 'liquor', 'loans',
            'modshop', 'nightclub', 'pawn', "pay'n'spray", 'paynspray', 'pharmacy', 'service', 'shoes', 'souvenirs', 'sportswear',
            'streetfood', 'streetwear', 'stripclub', 'tattoos', 'thrift', 'vendor'}
@@ -174,7 +174,9 @@ for key, it in G.items():
         continue
     tags = list(tags or [])
     parts = [p.strip() for p in (addr or '').split(',')]
-    name = parts[0] if parts and parts[0] and parts[0] != '?' else None
+    # "_ Mamey Cir": GTADB's way of writing a building on that street whose number or name nobody has read yet
+    street = parts[0][1:].strip() if parts and parts[0].startswith('_') else None
+    name = parts[0] if parts and parts[0] and parts[0] != '?' and street is None else None
     area = ', '.join(p for p in parts[1:] if p and p != '?')
     is_leak = any(LEAK.match(t) for t in tags) or 'events' in tags
     has_photo = (not any(LEAK.match(t) for t in tags)) and os.path.exists(os.path.join(photo_dir, f'{key}.jpg'))
@@ -182,7 +184,7 @@ for key, it in G.items():
     lm_xy.append((xy[0], xy[1])); lm_area.append(area); lm_name.append(name); lm_id.append(key)
     lm_tags.append(bare(tags)); lm_photo.append(has_photo)
     lm_pw.append(_igp[0] if isinstance(_igp, list) and _igp else 0)
-    title = name or (f'Прототип: {rl_name}' if rl_name else f'Объект {key}')
+    title = name or (f'Объект на {street}' if street else f'Прототип: {rl_name}' if rl_name else f'Объект {key}')
     facts = []
     kinds = [TAG_RU[t.lstrip('#')] for t in tags if t.lstrip('#') in TAG_RU]
     if kinds:
@@ -882,7 +884,11 @@ def requirements(mk):
         else:
             q.append(['safe', 'y', 'Нужен код или взрывчатка', M['safe']])
     elif c == 'scoop':
-        q.append(['saw', 'y', 'Нужен Cut-Off Tool', M['scoop']])
+        if re.search(r'no cut-off tool needed|break (it|them) open|pry it open|cut-off tool не (нуж|понадоб)|разбейте (его|их)|вскройте (его |их )?ломом',
+                     str(mk.get('t') or ''), re.I):
+            q.append(['hand', 'g', 'Cut-Off Tool не нужен', M['scoop_crate']])      # a wooden crate, not a steel container
+        else:
+            q.append(['saw', 'y', 'Нужен Cut-Off Tool', M['scoop']])
     elif c == 'loot':
         q.append(['hand', 'g', 'Открыть ящик', M['loot']])
     elif c == 'atmtow':

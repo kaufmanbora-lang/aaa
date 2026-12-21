@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-20",
+  "last_checked": "2026-12-21",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -135,6 +135,11 @@
     "date": "2026-12-20",
     "searches": 5,
     "result": "No update after 01.003.001 (8 December). Nothing new on the tracked glitches: no report of a fix for the god-mode trick at the Vice Beach drone van or the Hand Over Bag trick, and nothing newer than about 10 December on either. Advanced Tracker bypass: the only guide still dates from November and the patch coverage does not mention it (stays 'not re-checked after the latest patch'); nothing on Donnie's payment. The 'warehouse' money method that still shows up in search results is the Apollo Aggregates loop, already marked patched. No new location-based bugs or secrets with two sources. Map data: the community map rewrote many English descriptions (crate contents now read 'Can contain ...' and some facts were corrected), so the build now remembers which English text each Russian hint was written from and sends a hint back for rewriting when that text changes; 270 hints were rewritten. New community type 'Target deck' (Bret's hunting sets, several rough search circles each) is shown as one approximate pin per circle. 'Unlocked: Chapter N' in a description is no longer read as 'doors unlocked'."
+   },
+   {
+    "date": "2026-12-21",
+    "searches": 5,
+    "result": "No update after 01.003.001 (8 December). God-mode trick at the Vice Beach drone van: guides and a status table still list it as working after the 8 December patch, nothing newer; the 'rob banks without a police alarm' articles describe this same trick, not a new one. Hand Over Bag trick: post-patch guides only, no fix reported and no newer confirmation. Nothing on the Advanced Tracker bypass or Donnie's payment. No new location-based bugs or secrets with two sources. Map data: GTADB made 'Wild Hog Point' a district name, which left the guide's planes at the airstrip without an exact place - they are now tied by hand to Wild Hog Airfield; GTADB's '_ <street>' entries (a building on that street, name unknown) are shown as 'Объект на <street>'; misspelt tag 'delit' is read as 'deli'."
    }
   ]
  },

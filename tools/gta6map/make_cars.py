@@ -152,6 +152,9 @@ MAN = {
     ('c', 8): at(-1406, 2925, 'особняк в Belville', 1),
     # matched by district only: the district label is the centre of GTADB's landmarks there and drifts as landmarks are added
     ('r3', 5): {'merge': 'o-vehicle-spawn-292', 'x': 55, 'y': 3375, 'where': 'Waning Sands', 'ap': 0},
+    ('s', 20): {'merge': 'i1091117', 'x': 876, 'y': 2394, 'where': 'Leaf Links', 'ap': 0},
+    # "airstrip at Wild Hog Point": the cape became a district label, and a district alone is too vague for a pin
+    ('r5', 2): at(-7335, 3252, 'Wild Hog Airfield', 1),
 }
 R_LIST = {'randy': ('veh_randy', 'Заказ Рэнди'), 'moses': ('veh_moses', 'Заказ Мозеса'), 'wyman': ('veh_randy', 'Заказ Уаймана (остов для восстановления)'),
           'reward': ('veh_standout', 'Бесплатная / наградная машина'), 'container': ('veh_standout', 'Машина в контейнере'),
