@@ -153,6 +153,8 @@ MAN = {
     # matched by district only: the district label is the centre of GTADB's landmarks there and drifts as landmarks are added
     ('r3', 5): {'merge': 'o-vehicle-spawn-292', 'x': 55, 'y': 3375, 'where': 'Waning Sands', 'ap': 0},
     ('s', 20): {'merge': 'i1091117', 'x': 876, 'y': 2394, 'where': 'Leaf Links', 'ap': 0},
+    # the Watson Bay garage car is the named one-off; a plain spawn pin of the model appeared 65 m away
+    ('r4', 20): {'merge': 'i1091154', 'x': -4712, 'y': -3000, 'where': 'Watson Bay', 'ap': 0},
     # "airstrip at Wild Hog Point": the cape became a district label, and a district alone is too vague for a pin
     ('r5', 2): at(-7335, 3252, 'Wild Hog Airfield', 1),
 }

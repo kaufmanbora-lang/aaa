@@ -48,9 +48,9 @@
   "f": []
  },
  {
-  "merge_any": "xv15",
+  "merge_any": "o-vehicle-spawn-538",
   "n": "Pegassi Toros",
-  "c": "veh_randy",
+  "c": "veh_standout",
   "u": [
    [
     "insider-gaming.com",
@@ -2365,9 +2365,9 @@
   "f": []
  },
  {
-  "merge_any": "xv15",
+  "merge_any": "o-vehicle-spawn-538",
   "n": "Pegassi Toros",
-  "c": "veh_randy",
+  "c": "veh_standout",
   "u": [
    [
     "gtabay.com",
@@ -2423,6 +2423,28 @@
   "v": 3,
   "fld": {},
   "force_new": 1
+ },
+ {
+  "merge_any": "o-vehicle-spawn-618",
+  "n": "Bravado Gauntlet Hellfire",
+  "c": "veh_standout",
+  "u": [
+   [
+    "playstationtrophies.org",
+    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ],
+   [
+    "xboxachievements.com",
+    "https://www.xboxachievements.com/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
+   ],
+   [
+    "gameshorizon.com",
+    "https://gameshorizon.com/guides/gta-6-all-randys-wishlist-cars-locations/"
+   ]
+  ],
+  "v": 2,
+  "fld": {},
+  "f": []
  },
  {
   "merge_any": "o-standout-vehicle-089",
@@ -2540,7 +2562,7 @@
   "c": "veh_standout",
   "r": 3,
   "sub": "Редкая машина (по гайдам)",
-  "x": 1748,
+  "x": 1747,
   "y": 749,
   "t": "На вертолётной площадке на крыше прибрежного отеля в Оушен-Бич стоит вертолёт — по одному источнику тёмный Buckingham SuperVolito, запертый. Спавн не гарантирован: площадка может быть пустой.",
   "u": [
@@ -4713,9 +4735,9 @@
   "f": []
  },
  {
-  "merge_any": "xv15",
+  "merge_any": "o-vehicle-spawn-538",
   "n": "Pegassi Toros (purple, Pegassi branding on the side)",
-  "c": "veh_randy",
+  "c": "veh_standout",
   "u": [
    [
     "insider-gaming.com",
@@ -4739,14 +4761,9 @@
   "f": []
  },
  {
-  "id": "xcs22-bc00d",
+  "merge_any": "o-vehicle-spawn-539",
   "n": "Pegassi Tempesta",
   "c": "veh_standout",
-  "r": 4,
-  "sub": "Редкая машина (по гайдам)",
-  "x": -7,
-  "y": -929,
-  "t": "У входа в Pegassi Residences (East Tower, Bayside Dr) в Tequesta Retreat под навесом стоит фиолетовый Pegassi Toros с фирменной надписью - одна из самых лёгких машин списка Рэнди. Рядом сообщают и о брендированном Pegassi Tempesta.",
   "u": [
    [
     "insider-gaming.com",
@@ -4765,22 +4782,9 @@
     "https://www.xboxachievements.com/game/grand-theft-auto-6/guide/gta-6-all-randys-wish-list-car-locations"
    ]
   ],
-  "f": [
-   [
-    "Привязка на карте",
-    "Pool - Pegassi Residences"
-   ],
-   [
-    "Расхождение в гайдах",
-    "встречаются и другие места появления — см. источники"
-   ]
-  ],
-  "s": [
-   "web"
-  ],
   "v": 3,
   "fld": {},
-  "force_new": 1
+  "f": []
  },
  {
   "id": "xl23",
@@ -5362,7 +5366,7 @@
   "f": []
  },
  {
-  "merge_any": "o-vehicle-spawn-072",
+  "merge_any": "o-vehicle-spawn-027",
   "n": "Pegassi Toros",
   "c": "veh_standout",
   "u": [
@@ -5387,9 +5391,9 @@
   "f": []
  },
  {
-  "merge_any": "xv15",
+  "merge_any": "o-vehicle-spawn-538",
   "n": "Pegassi Toros",
-  "c": "veh_randy",
+  "c": "veh_standout",
   "u": [
    [
     "meowdb.com",

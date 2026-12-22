@@ -128,5 +128,9 @@
   {"id":"treasure-061","reason":"Duplicate of doubloon-083 (Gold Doubloon west of the sunken fishing vessel), 0.8 map units away"},
   {"id":"luxury-watch-015","reason":"Duplicate of luxury-watch-036 (B&G Ark Royal Ashore in the sunken yacht safe), 1.3 map units away, reported in #242"},
   {"id":"cocaine-flamingo-015","reason":"Not in the game where shown, reported in #250; hidden-package-034 is 3.2 map units away"},
-  {"id":"standout-vehicle-254","reason":"Not in the game where shown, reported in #232; standout-vehicle-058 is the same Speedy Boomazoom in Little Cuba"}
+  {"id":"standout-vehicle-254","reason":"Not in the game where shown, reported in #232; standout-vehicle-058 is the same Speedy Boomazoom in Little Cuba"},
+  {"id":"weapon-spawn-096","reason":"Duplicate of unique-weapon-013 (Twin's Laird 350 below the tree stand), 0.23 map units away, reported in #285"},
+  {"id":"treasure-062","reason":"Duplicate of treasure-009 (treasure on the seabed under the Burg sea base), 2.8 map units away, reported in #282"},
+  {"id":"meteorite-311","reason":"Duplicate of meteorite-116 (on the kitchen table inside the underwater facility), 2.5 map units away, reported in #281"},
+  {"id":"gang-compound-002","reason":"Not in the game where shown and no source (Drumboyz), reported in #280"}
 ]

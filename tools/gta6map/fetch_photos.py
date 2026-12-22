@@ -5,7 +5,9 @@
   - GTADB replaced the photo (its timestamp differs from the one in data/photo_state.json): download it again -
     GTADB also reuses the ids of deleted landmarks, so an old file can show a different object;
   - the landmark is gone, has no in-game photo any more, or is tagged L1..L8 (screenshots from leaked material,
-    never published here): delete the file.
+    never published here): delete the file;
+  - GTADB took the leak tag off a landmark but its photo is older than the game (data/leak_seen.json remembers every
+    landmark that ever carried the tag): still leaked material, not published until GTADB replaces the photo.
 """
 import io, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from PIL import Image
@@ -16,6 +18,11 @@ state_path = os.path.join(HERE, 'data', 'photo_state.json')
 G = json.load(open(os.path.join(HERE, 'data', 'gtadb_landmarks.json'), encoding='utf8'))
 state = json.load(open(state_path, encoding='utf8')) if os.path.exists(state_path) else {}     # landmark id -> photo timestamp
 leak = re.compile(r'^l\d+$')
+RELEASE = 1795046400        # 2026-11-19 UTC, the day the game came out: an older photo cannot be an in-game screenshot
+seen_path = os.path.join(HERE, 'data', 'leak_seen.json')
+leak_seen = set(json.load(open(seen_path, encoding='utf8'))) if os.path.exists(seen_path) else set()
+leak_seen |= {k for k, it in G.items() if any(leak.match(t) for t in (it[6] or []))}
+json.dump(sorted(leak_seen, key=lambda k: int(k[1:])), open(seen_path, 'w', encoding='utf8'), separators=(',', ':'))
 BASE = 'https://raw.githubusercontent.com/rolux/gtadb.org/HEAD/map/photos/6/'
 limit = int(sys.argv[1]) if len(sys.argv) > 1 else 400
 
@@ -24,19 +31,20 @@ def stamp(it):      # when GTADB last changed the in-game photo (0: none)
     return it[8][1] if len(it) > 8 and isinstance(it[8], list) and len(it[8]) > 1 else 0
 
 
-def wanted(it):
-    return bool(isinstance(it[2], list) and it[2]) and not any(leak.match(t) for t in (it[6] or []))
+def wanted(key, it):
+    return bool(isinstance(it[2], list) and it[2]) and not any(leak.match(t) for t in (it[6] or [])) \
+        and not (key in leak_seen and stamp(it) < RELEASE)
 
 
 removed = 0
 for fn in sorted(os.listdir(out)):
     key = fn[:-4]
-    if fn.endswith('.jpg') and re.fullmatch(r'L\d+', key) and not (key in G and wanted(G[key])):
+    if fn.endswith('.jpg') and re.fullmatch(r'L\d+', key) and not (key in G and wanted(key, G[key])):
         os.remove(os.path.join(out, fn)); state.pop(key, None); removed += 1
 
 n = refreshed = fail = left = 0
 for key, it in G.items():
-    if not wanted(it):
+    if not wanted(key, it):
         continue
     dst = os.path.join(out, f'{key}.jpg')
     have = os.path.exists(dst)

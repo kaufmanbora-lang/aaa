@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-21",
+  "last_checked": "2026-12-22",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -140,6 +140,11 @@
     "date": "2026-12-21",
     "searches": 5,
     "result": "No update after 01.003.001 (8 December). God-mode trick at the Vice Beach drone van: guides and a status table still list it as working after the 8 December patch, nothing newer; the 'rob banks without a police alarm' articles describe this same trick, not a new one. Hand Over Bag trick: post-patch guides only, no fix reported and no newer confirmation. Nothing on the Advanced Tracker bypass or Donnie's payment. No new location-based bugs or secrets with two sources. Map data: GTADB made 'Wild Hog Point' a district name, which left the guide's planes at the airstrip without an exact place - they are now tied by hand to Wild Hog Airfield; GTADB's '_ <street>' entries (a building on that street, name unknown) are shown as 'Объект на <street>'; misspelt tag 'delit' is read as 'deli'."
+   },
+   {
+    "date": "2026-12-22",
+    "searches": 6,
+    "result": "No update after 01.003.001 (8 December). God-mode trick at the Vice Beach drone van: guides still list it as working after that patch, no hotfix reported. Hand Over Bag trick: summaries conflict, no fix reported. New: a solo 'ladder' variant of the stash-bag doubling (footage from 17 December; PlayDay 19 December, Beebom hands-on, games.gg) - works on any ladder, so it went to the unpinned list and the Hand Over Bag pin now mentions it. RockstarINTEL headline about an 'infinite plane glitch' (9 December): single source, no details in the summaries, not added. Nothing on the Advanced Tracker bypass or Donnie's payment. Map data: the community map added 129 vehicle spawns; the lock parser now reads 'normal lock' and 'no security or tracker'; the Watson Bay Sungrazer guide entry is tied by hand to its named pin."
    }
   ]
  },
@@ -486,8 +491,8 @@
     "https://vgtimes.com/gaming-news/177369-gta-6s-easy-money-exploit-is-gone-after-19-days.html"
    ],
    "verified": true,
-   "desc_ru": "Новый денежный трюк, найденный через несколько часов после патча 01.003.001 (тот закрыл прежний дюп сумки). Когда Jason и Lucia вместе, встаньте в укрытие с заполненной сумкой (Stash Bag) и дважды подряд выберите «Hand Over Bag» — по сообщениям, стоимость сумки удваивается. Нужны оба героя, полная сумка и любое укрытие; важно попасть в тайминг. Трюк не привязан к месту: метка стоит у скупщика Tyrone, которому сдают сумки. Его описывают несколько изданий, но Rockstar может закрыть его любым патчем.",
-   "notes": "Added 2026-12-10 from search-result summaries (VICE, games.gg, VGTimes); no page was opened. Power Up Gaming describes a different variant (bags in a vehicle trunk plus save reloads) - single source and at odds with post-patch retests of the warehouse loop, not added."
+   "desc_ru": "Новый денежный трюк, найденный через несколько часов после патча 01.003.001 (тот закрыл прежний дюп сумки). Когда Jason и Lucia вместе, встаньте в укрытие с заполненной сумкой (Stash Bag) и дважды подряд выберите «Hand Over Bag» — по сообщениям, стоимость сумки удваивается. Нужны оба героя, полная сумка и любое укрытие; важно попасть в тайминг. Трюк не привязан к месту: метка стоит у скупщика Tyrone, которому сдают сумки. Его описывают несколько изданий, но Rockstar может закрыть его любым патчем. С 17 декабря описан и вариант для одного героя — с лестницей: бросьте сумку у любой лестницы, поднимите её и сразу начните подниматься.",
+   "notes": "Added 2026-12-10 from search-result summaries (VICE, games.gg, VGTimes); no page was opened. Power Up Gaming describes a different variant (bags in a vehicle trunk plus save reloads) - single source and at odds with post-patch retests of the warehouse loop, not added. 2026-12-22: pointer to the solo ladder variant added (see the unpinned list)."
   },
   {
    "name": "God mode (invincibility) at the Top Fun Drones van - Vice Beach",
@@ -715,6 +720,29 @@
    "verified": true,
    "desc_ru": "Новый способ включить вид от первого лица, найденный через сутки после патча 01.003.000 (старый способ через телефон закрыли): нужны две зарегистрированные личные машины, одна из них стоит в гараже. К месту на карте не привязан.",
    "notes": "Added 2026-12-03 from search-result summaries. Not tied to a location, so it stays in the unpinned list."
+  },
+  {
+   "name": "Stash bag value doubling - ladder climb right after picking the bag up (solo)",
+   "kind": "duplication",
+   "region": null,
+   "area": null,
+   "landmark": null,
+   "spot": "Any ladder; guides say to try another ladder if one does not work.",
+   "steps": "Drop a filled stash bag beside a ladder, pick it up and start climbing the moment the bag lands on the character's shoulder; the interrupted pickup is reported to double the bag's value. Works with Jason or Lucia alone. May take a few attempts.",
+   "gives": "The value is reported to double on every clean climb (one guide: about 6K to 384K after six climbs); amounts unverified.",
+   "status": "working",
+   "status_basis": "post_patch_reports",
+   "last_confirmed": "2026-12-19",
+   "version": "01.003.001",
+   "patched_in": null,
+   "sources": [
+    "https://playday.one/2026/12/19/gta-6-new-unlimited-money-glitch-ladder/",
+    "https://beebom.com/how-to-do-gta-6-ladder-money-glitch/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-ladder-money-glitch-double-stash-bags-solo/"
+   ],
+   "verified": true,
+   "desc_ru": "Денежный трюк для одного героя, появился 17 декабря, уже после патча 01.003.001: бросьте заполненную сумку (Stash Bag) у любой лестницы, поднимите её и начните подниматься по лестнице в тот момент, когда сумка ложится на плечо. По сообщениям, стоимость сумки удваивается при каждом удачном подъёме; получается не с первого раза. Работает и за Jason, и за Lucia, к месту на карте не привязан — подойдёт любая лестница. Описан несколькими изданиями, но Rockstar может закрыть его любым патчем.",
+   "notes": "Added 2026-12-22 from search-result summaries (PlayDay 19 Dec, Beebom hands-on, games.gg); no page was opened. No fixed place, so it stays in the unpinned list; the Hand Over Bag pin mentions it."
   }
  ]
 }

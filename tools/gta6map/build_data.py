@@ -444,13 +444,14 @@ def lock_from_text(text):
     elif re.search(r'(?<!can be )(?<!be )\bunlocked\b(?!:)(?! (here|after|by|when|in|once|at|during|via|through|for|if)\b)', t) \
             and not re.search(r'unlocked (door|gate|garage|side|shutter)', t):
         out['Access'] = 'Unlocked'
-    elif re.search(r'(^|[.;:!]\s*|\s)locked[,.;]', t) and not re.search(r'locked (gate|garage|door|shutter|room)', t):
+    elif (re.search(r'(^|[.;:!]\s*|\s)locked[,.;]', t) and not re.search(r'locked (gate|garage|door|shutter|room)', t)) \
+            or re.search(r'\bnormal lock\b', t):
         out['Access'] = 'Locked'
-    if re.search(r'no alarm|no security', t):
+    if re.search(r'no alarm|no security|no tracker (or|and|nor) (security|alarm)', t):
         out['Security'] = 'None'
     elif re.search(r'\balarmed\b(?! (shutter|door|gate|garage|hangar|building|warehouse|house|shed))', t) or re.search(r'[,;]\s*alarm[,.;]', t):
         out['Security'] = 'Alarmed'
-    if re.search(r'no tracker|without a tracker|not tracked', t):
+    if re.search(r'no tracker|without a tracker|not tracked|no (security|alarm) (or|and|nor) tracker', t):
         out['Tracker'] = 'None'
     elif re.search(r'advanced tracker', t):
         out['Tracker'] = 'Advanced'
