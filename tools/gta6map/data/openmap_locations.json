@@ -111429,5 +111429,1345 @@
         "type": "Standout vehicle",
         "description": "In the car wash, next to the open garage door.",
         "screenshot": "screenshots/gta6-vehicle-spawn-656.webp"
+    },
+    {
+        "id": "easter-egg-318",
+        "kind": "easteregg",
+        "x": 344.959375,
+        "y": 303.21875,
+        "name": "Burning House",
+        "type": "Easter Egg",
+        "description": "The house can be found on fire at random.",
+        "screenshot": "screenshots/gta6-easter-egg-318.webp"
+    },
+    {
+        "id": "random-event-1134",
+        "kind": "event",
+        "x": 477.6875,
+        "y": 571.40625,
+        "name": "Dumpster Lawyer",
+        "type": "Random event",
+        "description": "In the parking lot. If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot. Accept and he gives you the Dumpster K17 MCD.",
+        "screenshot": "screenshots/gta6-random-event-1134.webp"
+    },
+    {
+        "id": "unique-weapon-101",
+        "kind": "weapon",
+        "x": 483.875,
+        "y": 482.96875,
+        "name": "Bae-Luxe's W-10",
+        "type": "Unique Weapon",
+        "description": "Unique Micro SMG, reward for the main mission Photo/Shoot (Chapter 4). You get it automatically at the end of the mission.",
+        "screenshot": "screenshots/gta6-unique-weapon-101.webp"
+    },
+    {
+        "id": "unique-weapon-102",
+        "kind": "weapon",
+        "x": 483.96875,
+        "y": 483.0625,
+        "name": "Roxy's W-10",
+        "type": "Unique Weapon",
+        "description": "Unique Micro SMG, reward for the main mission Photo/Shoot (Chapter 4). You get it automatically at the end of the mission.",
+        "screenshot": "screenshots/gta6-unique-weapon-102.webp"
+    },
+    {
+        "id": "random-event-1154",
+        "kind": "event",
+        "x": 471.71875,
+        "y": 472,
+        "name": "Mugging Attempt",
+        "type": "Random event",
+        "description": "If you carry a bag, gang members stop you and try to take it.",
+        "screenshot": "screenshots/gta6-random-event-1154.webp"
+    },
+    {
+        "id": "gym-016",
+        "kind": "leisure",
+        "x": 263.4375,
+        "y": 528.8125,
+        "name": "Beach Gym (Belpoint)",
+        "type": "Gym",
+        "description": "Outdoor workout equipment on the sand: a squat rack and pull-up bars.",
+        "screenshot": "screenshots/gta6-gym-016.webp"
+    },
+    {
+        "id": "random-event-1153",
+        "kind": "event",
+        "x": 469.71875,
+        "y": 530.90625,
+        "name": "Mugging Attempt",
+        "type": "Random event",
+        "description": "If you carry a bag, gang members stop you and try to take it.",
+        "screenshot": "screenshots/gta6-random-event-1153.webp"
+    },
+    {
+        "id": "random-event-1140",
+        "kind": "event",
+        "x": 478.84375,
+        "y": 469.125,
+        "name": "Dumpster Lawyer",
+        "type": "Random event",
+        "description": "If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot.",
+        "screenshot": null
+    },
+    {
+        "id": "random-event-1187",
+        "kind": "event",
+        "x": 468.0625,
+        "y": 506.3125,
+        "name": "Guardia Brothers Execution",
+        "type": "Random event",
+        "description": "The first time you come here, the Guardia Brothers lead a man inside as he begs for his life. A gunshot follows.",
+        "screenshot": "screenshots/gta6-random-event-1187.webp"
+    },
+    {
+        "id": "random-event-1176",
+        "kind": "event",
+        "x": 491.375,
+        "y": 506.90625,
+        "name": "Street Robbery",
+        "type": "Random event",
+        "description": "A man stops you on the street and demands your cash. You can hand it over or refuse.",
+        "screenshot": "screenshots/gta6-random-event-1176.webp"
+    },
+    {
+        "id": "random-event-1151",
+        "kind": "event",
+        "x": 433.0625,
+        "y": 620.5625,
+        "name": "Drug Deal Gone Wrong",
+        "type": "Random event",
+        "description": "A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+        "screenshot": "screenshots/gta6-random-event-1151.webp"
+    },
+    {
+        "id": "random-event-1200",
+        "kind": "event",
+        "x": 435.3125,
+        "y": 318.53125,
+        "name": "Paleo Bro",
+        "type": "Random event",
+        "description": "A man taunts a panther in a tree and stops it with his urine, then challenges you to a race.",
+        "screenshot": "screenshots/gta6-random-event-1200.webp"
+    },
+    {
+        "id": "random-event-1158",
+        "kind": "event",
+        "x": 501.21875,
+        "y": 465.90625,
+        "name": "Criminal Carjacker (Harborside Park)",
+        "type": "Random event",
+        "description": "A criminal gets into your car and asks you to drive him to Harborside Park.",
+        "screenshot": "screenshots/gta6-random-event-1158.webp"
+    },
+    {
+        "id": "random-event-1177",
+        "kind": "event",
+        "x": 566.25,
+        "y": 509.90625,
+        "name": "Street Robbery",
+        "type": "Random event",
+        "description": "A man stops you on the street and demands your cash. You can hand it over or refuse.",
+        "screenshot": "screenshots/gta6-random-event-1177.webp"
+    },
+    {
+        "id": "random-event-1152",
+        "kind": "event",
+        "x": 313.65625,
+        "y": 396.21875,
+        "name": "Mugging Attempt",
+        "type": "Random event",
+        "description": "If you carry a bag, gang members stop you and try to take it.",
+        "screenshot": "screenshots/gta6-random-event-1152.webp"
+    },
+    {
+        "id": "side-mission-049",
+        "kind": "other",
+        "x": 476.65625,
+        "y": 467.28125,
+        "name": "Manhunt (woman with a couch)",
+        "type": "Side Mission",
+        "description": "A woman asks for help loading a couch into a truck.; Unlocked: Chapter 2",
+        "screenshot": null
+    },
+    {
+        "id": "random-event-1185",
+        "kind": "event",
+        "x": 410.90625,
+        "y": 658.375,
+        "name": "Skunk Ape Effigy 11",
+        "type": "Random event",
+        "description": "A wooden figure on a tree. Stay close for too long and you pass out, see a creature and wake up nearby.",
+        "screenshot": "screenshots/gta6-random-event-1185.webp"
+    },
+    {
+        "id": "unique-weapon-100",
+        "kind": "weapon",
+        "x": 490.53125,
+        "y": 480,
+        "name": "Bae-Luxe's Bat",
+        "type": "Unique Weapon",
+        "description": "Unique baseball bat, reward for the main mission Cooties (Chapter 3). You get it automatically at the end of the mission.",
+        "screenshot": "screenshots/gta6-unique-weapon-100.webp"
+    },
+    {
+        "id": "random-event-1150",
+        "kind": "event",
+        "x": 573.21875,
+        "y": 483.6875,
+        "name": "Drug Deal Gone Wrong",
+        "type": "Random event",
+        "description": "A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+        "screenshot": "screenshots/gta6-random-event-1150.webp"
+    },
+    {
+        "id": "random-event-1184",
+        "kind": "event",
+        "x": 449.9375,
+        "y": 579.0625,
+        "name": "Police Raid a Car Party",
+        "type": "Random event",
+        "description": "A group plays music by their car until the police arrive. There is ecstasy in the trunk. Follow the runaways to find their hideout. Seen after midnight.",
+        "screenshot": "screenshots/gta6-random-event-1184.webp"
+    },
+    {
+        "id": "random-event-1155",
+        "kind": "event",
+        "x": 321,
+        "y": 374.990625,
+        "name": "Trunk Thief",
+        "type": "Random event",
+        "description": "Leave your car parked here with a stash bag in the trunk: a man may try to steal it.",
+        "screenshot": "screenshots/gta6-random-event-1155.webp"
+    },
+    {
+        "id": "random-event-1192",
+        "kind": "event",
+        "x": 575.4375,
+        "y": 493.71875,
+        "name": "Man Tries to Impress Lucia",
+        "type": "Random event",
+        "description": "Playing as Lucia, a man walks up and shows off his muscles.",
+        "screenshot": "screenshots/gta6-random-event-1192.webp"
+    },
+    {
+        "id": "safe-341",
+        "kind": "safe",
+        "x": 490.78125,
+        "y": 475.0625,
+        "name": "Safe (Pawn Shop Back Office)",
+        "type": "Safe",
+        "description": "On top of the filing cabinet in the back office of the pawn shop, on the first floor.",
+        "screenshot": "screenshots/gta6-safe-341.webp"
+    },
+    {
+        "id": "random-event-1186",
+        "kind": "event",
+        "x": 366.46875,
+        "y": 623.71875,
+        "name": "Skunk Ape Effigy 12",
+        "type": "Random event",
+        "description": "A wooden figure on a tree, surrounded by glowing flowers.",
+        "screenshot": "screenshots/gta6-random-event-1186.webp"
+    },
+    {
+        "id": "random-event-1159",
+        "kind": "event",
+        "x": 385.9375,
+        "y": 287.875,
+        "name": "Staged Robbery Cashier",
+        "type": "Random event",
+        "description": "The cashier recognizes Jason and Lucia and offers a staged robbery.",
+        "screenshot": "screenshots/gta6-random-event-1159.webp"
+    },
+    {
+        "id": "random-event-1148",
+        "kind": "event",
+        "x": 306.59375,
+        "y": 391.0625,
+        "name": "Drug Deal Gone Wrong",
+        "type": "Random event",
+        "description": "A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+        "screenshot": "screenshots/gta6-random-event-1148.webp"
+    },
+    {
+        "id": "random-event-1161",
+        "kind": "event",
+        "x": 482.9375,
+        "y": 512.46875,
+        "name": "Paranoid Beggar",
+        "type": "Random event",
+        "description": "A beggar asks for money and says he is being followed. He leaves behind a ticket with a diagram on the back.",
+        "screenshot": "screenshots/gta6-random-event-1161.webp"
+    },
+    {
+        "id": "random-event-1181",
+        "kind": "event",
+        "x": 472.96875,
+        "y": 532.59375,
+        "name": "Mugged by Two Women",
+        "type": "Random event",
+        "description": "Two women pull in front of your car, force you to stop and get out with weapons drawn.",
+        "screenshot": "screenshots/gta6-random-event-1181.webp"
+    },
+    {
+        "id": "random-event-1174",
+        "kind": "event",
+        "x": 484.765625,
+        "y": 484.28125,
+        "name": "Store Hold-up",
+        "type": "Random event",
+        "description": "A woman holds up the store. Stop her without killing her and the clerk leaves, so the shop is unguarded.",
+        "screenshot": "screenshots/gta6-random-event-1174.webp"
+    },
+    {
+        "id": "random-event-1183",
+        "kind": "event",
+        "x": 460.25,
+        "y": 586,
+        "name": "Police Raid a Car Party",
+        "type": "Random event",
+        "description": "PTT Youngin$ members play music by their car until the police arrive and chase them. Check the trunk for drugs.",
+        "screenshot": "screenshots/gta6-random-event-1183.webp"
+    },
+    {
+        "id": "random-event-1196",
+        "kind": "event",
+        "x": 497.21875,
+        "y": 473.625,
+        "name": "Lucia's Pole Dance",
+        "type": "Random event",
+        "description": "Playing as Jason, find Lucia by the pole in the living room and pick the heart option. Requires relationship level 3. Seen in the first half of Chapter 3.",
+        "screenshot": "screenshots/gta6-random-event-1196.webp"
+    },
+    {
+        "id": "random-event-1166",
+        "kind": "event",
+        "x": 285.3125,
+        "y": 506.78125,
+        "name": "Man Pays You to Leave Town",
+        "type": "Random event",
+        "description": "On the back patio, a man offers you $100 to leave town.",
+        "screenshot": "screenshots/gta6-random-event-1166.webp"
+    },
+    {
+        "id": "hidden-package-516",
+        "kind": "package",
+        "x": 460.96875,
+        "y": 467.90625,
+        "name": "Black Lockbox (Warehouse Office)",
+        "type": "Hidden package",
+        "description": "On the blue shelves in the office. A member found $1,750 here.",
+        "screenshot": "screenshots/gta6-hidden-package-516.webp"
+    },
+    {
+        "id": "easter-egg-319",
+        "kind": "easteregg",
+        "x": 512.59375,
+        "y": 508.09375,
+        "name": "Ferris Wheel Date",
+        "type": "Easter Egg",
+        "description": "Ride with Jason and Lucia, sit down together and wait a few seconds without pressing the prompt to hear a unique conversation.",
+        "screenshot": "screenshots/gta6-easter-egg-319.webp"
+    },
+    {
+        "id": "random-event-1180",
+        "kind": "event",
+        "x": 431.3125,
+        "y": 617.34375,
+        "name": "Gang Robbery",
+        "type": "Random event",
+        "description": "A group of men demands all the cash you are carrying. You can hand it over or refuse.",
+        "screenshot": "screenshots/gta6-random-event-1180.webp"
+    },
+    {
+        "id": "gym-019",
+        "kind": "leisure",
+        "x": 475.25,
+        "y": 468.96875,
+        "name": "Weight Bench (La Perle Backyard)",
+        "type": "Gym",
+        "description": "A weight bench you can use, in the backyard of a house.",
+        "screenshot": "screenshots/gta6-gym-019.webp"
+    },
+    {
+        "id": "random-event-1199",
+        "kind": "event",
+        "x": 339.34375,
+        "y": 295.25,
+        "name": "Scarlet's Ghost Car",
+        "type": "Random event",
+        "description": "Around 3 a.m., a parked SUV drives off by itself and slowly comes to a stop. There is nobody inside, only tarot cards, crystals and scrolls in the trunk.",
+        "screenshot": "screenshots/gta6-random-event-1199.webp"
+    },
+    {
+        "id": "gym-018",
+        "kind": "leisure",
+        "x": 375.5375,
+        "y": 607.959375,
+        "name": "Patio Gym (Watson Bay)",
+        "type": "Gym",
+        "description": "Behind the house, under the porch: a bench press and a punching bag.",
+        "screenshot": "screenshots/gta6-gym-018.webp"
+    },
+    {
+        "id": "random-event-1198",
+        "kind": "event",
+        "x": 497.875,
+        "y": 539.8125,
+        "name": "Hot Tub Party",
+        "type": "Random event",
+        "description": "A party in the hot tub on the hotel roof, with people filming and taking photos.",
+        "screenshot": "screenshots/gta6-random-event-1198.webp"
+    },
+    {
+        "id": "random-event-1149",
+        "kind": "event",
+        "x": 316.0625,
+        "y": 379.65625,
+        "name": "Drug Deal Gone Wrong",
+        "type": "Random event",
+        "description": "A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+        "screenshot": "screenshots/gta6-random-event-1149.webp"
+    },
+    {
+        "id": "hunting-107",
+        "kind": "hunting",
+        "x": 315.65625,
+        "y": 573.46875,
+        "name": "Leonida Black Bobcat",
+        "type": "Hunting",
+        "description": "Seen drinking at the pond that floods the road.",
+        "screenshot": "screenshots/gta6-hunting-107.webp"
+    },
+    {
+        "id": "animal-spawn-002",
+        "kind": "other",
+        "x": 474.671875,
+        "y": 288.34375,
+        "name": "Bengal",
+        "type": "Animal Spawn",
+        "description": "On the front porch of the house.",
+        "screenshot": "screenshots/gta6-animal-spawn-002.webp"
+    },
+    {
+        "id": "random-event-1179",
+        "kind": "event",
+        "x": 473.33125,
+        "y": 499.521875,
+        "name": "Street Robbery",
+        "type": "Random event",
+        "description": "A man at the bus stop shouts at you, then pulls a gun and demands all your money.",
+        "screenshot": null
+    },
+    {
+        "id": "animal-spawn-003",
+        "kind": "other",
+        "x": 514.09375,
+        "y": 396.84375,
+        "name": "Bullworth Longhair",
+        "type": "Animal Spawn",
+        "description": "On the brick paving next to the flower bed.",
+        "screenshot": "screenshots/gta6-animal-spawn-003.webp"
+    },
+    {
+        "id": "random-event-1147",
+        "kind": "event",
+        "x": 487.21875,
+        "y": 467.8125,
+        "name": "Drug Deal Gone Wrong",
+        "type": "Random event",
+        "description": "A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+        "screenshot": "screenshots/gta6-random-event-1147.webp"
+    },
+    {
+        "id": "random-event-1136",
+        "kind": "event",
+        "x": 344.89375,
+        "y": 403.81875,
+        "name": "Vicki Confronts Zach",
+        "type": "Random event",
+        "description": "Vicki gets mad at Zach for looking through her window. Seen around 2 p.m. game time.",
+        "screenshot": "screenshots/gta6-random-event-1136.webp"
+    },
+    {
+        "id": "random-event-1188",
+        "kind": "event",
+        "x": 571.84375,
+        "y": 461.78125,
+        "name": "Celine's Workout",
+        "type": "Random event",
+        "description": "Celine lifts dumbbells with her trainer Fernando, sends him away, drinks from her flask and steps outside.",
+        "screenshot": "screenshots/gta6-random-event-1188.webp"
+    },
+    {
+        "id": "random-event-1189",
+        "kind": "event",
+        "x": 576.15625,
+        "y": 462.4375,
+        "name": "Celine by the Pool",
+        "type": "Random event",
+        "description": "Celine lounges by the pool. She tells you about her exhausting day, then suddenly falls asleep.",
+        "screenshot": "screenshots/gta6-random-event-1189.webp"
+    },
+    {
+        "id": "random-event-1168",
+        "kind": "event",
+        "x": 441.4375,
+        "y": 408.34375,
+        "name": "Final Chapter Beating",
+        "type": "Random event",
+        "description": "Two Final Chapter members are beating a man. Take them out and untie him, and he tells you about their hideout.",
+        "screenshot": "screenshots/gta6-random-event-1168.webp"
+    },
+    {
+        "id": "random-event-1175",
+        "kind": "event",
+        "x": 491.65,
+        "y": 475.8125,
+        "name": "Street Robbery",
+        "type": "Random event",
+        "description": "A man stops you on the street and demands your cash. You can hand it over or refuse.",
+        "screenshot": "screenshots/gta6-random-event-1175.webp"
+    },
+    {
+        "id": "random-event-1191",
+        "kind": "event",
+        "x": 575.25,
+        "y": 497.78125,
+        "name": "Man Tries to Impress Lucia",
+        "type": "Random event",
+        "description": "Playing as Lucia, an arrogant man tries to chat her up. You can mock or reject him.",
+        "screenshot": "screenshots/gta6-random-event-1191.webp"
+    },
+    {
+        "id": "animal-spawn-004",
+        "kind": "other",
+        "x": 451.34375,
+        "y": 666.5625,
+        "name": "Bottlenose Dolphin",
+        "type": "Animal Spawn",
+        "description": "Swimming near the seabed.",
+        "screenshot": "screenshots/gta6-animal-spawn-004.webp"
+    },
+    {
+        "id": "animal-spawn-005",
+        "kind": "other",
+        "x": 422.34375,
+        "y": 622.28125,
+        "name": "House Mouse",
+        "type": "Animal Spawn",
+        "description": "On the ground, among the scattered papers.",
+        "screenshot": "screenshots/gta6-animal-spawn-005.webp"
+    },
+    {
+        "id": "random-event-1173",
+        "kind": "event",
+        "x": 446.4375,
+        "y": 601.75,
+        "name": "Trunk Thief",
+        "type": "Random event",
+        "description": "Leave your car parked here and a thief may go for the bags in the trunk.",
+        "screenshot": "screenshots/gta6-random-event-1173.webp"
+    },
+    {
+        "id": "random-event-1195",
+        "kind": "event",
+        "x": 471.46875,
+        "y": 314.03125,
+        "name": "Vagrant at the ATM",
+        "type": "Random event",
+        "description": "After you use the ATM, a vagrant asks you for $20.",
+        "screenshot": "screenshots/gta6-random-event-1195.webp"
+    },
+    {
+        "id": "random-event-1170",
+        "kind": "event",
+        "x": 562.21875,
+        "y": 495.625,
+        "name": "Robbed Naked Man",
+        "type": "Random event",
+        "description": "A naked man in the street asks for a ride home.",
+        "screenshot": "screenshots/gta6-random-event-1170.webp"
+    },
+    {
+        "id": "random-event-1197",
+        "kind": "event",
+        "x": 573.46875,
+        "y": 462.5625,
+        "name": "Tourist Asking for Drugs",
+        "type": "Random event",
+        "description": "A British tourist asks the receptionist for drugs. You can step in and send him away, then ask the receptionist if he has any.",
+        "screenshot": "screenshots/gta6-random-event-1197.webp"
+    },
+    {
+        "id": "hunting-105",
+        "kind": "hunting",
+        "x": 249.71875,
+        "y": 702.1875,
+        "name": "Blue Axanthic Iguana",
+        "type": "Hunting",
+        "description": "On a patch of sand among the plants, on the remote island. You can land a helicopter or a plane there.",
+        "screenshot": "screenshots/gta6-hunting-105.webp"
+    },
+    {
+        "id": "hunting-102",
+        "kind": "hunting",
+        "x": 454.96875,
+        "y": 343.78125,
+        "name": "Albino American Alligator",
+        "type": "Hunting",
+        "description": "Seen in the water here.",
+        "screenshot": "screenshots/gta6-hunting-102.webp"
+    },
+    {
+        "id": "animal-spawn-006",
+        "kind": "other",
+        "x": 264.0625,
+        "y": 527.84375,
+        "name": "Bald Eagle",
+        "type": "Animal Spawn",
+        "description": "On the sand, eating a dead raccoon. Seen around 7 PM.",
+        "screenshot": "screenshots/gta6-animal-spawn-006.webp"
+    },
+    {
+        "id": "random-event-1178",
+        "kind": "event",
+        "x": 498.15625,
+        "y": 469.625,
+        "name": "Street Robbery",
+        "type": "Random event",
+        "description": "A stranger asks if you recognize him, then pulls a gun and demands your money. You can hand it over or refuse.",
+        "screenshot": "screenshots/gta6-random-event-1178.webp"
+    },
+    {
+        "id": "hunting-110",
+        "kind": "hunting",
+        "x": 343.5,
+        "y": 375.15625,
+        "name": "White River Otter",
+        "type": "Hunting",
+        "description": "Seen in the forest here.",
+        "screenshot": "screenshots/gta6-hunting-110.webp"
+    },
+    {
+        "id": "animal-spawn-007",
+        "kind": "other",
+        "x": 363.4375,
+        "y": 587.3125,
+        "name": "Big Brown Bat",
+        "type": "Animal Spawn",
+        "description": "Hanging from the ceiling of the tunnel.",
+        "screenshot": "screenshots/gta6-animal-spawn-007.webp"
+    },
+    {
+        "id": "random-event-1193",
+        "kind": "event",
+        "x": 435.5625,
+        "y": 380.21875,
+        "name": "Bag Thief",
+        "type": "Random event",
+        "description": "Come in with a bag of loot and a local tries to take it. You can hand it over or refuse.",
+        "screenshot": "screenshots/gta6-random-event-1193.webp"
+    },
+    {
+        "id": "random-event-1141",
+        "kind": "event",
+        "x": 560.625,
+        "y": 513.625,
+        "name": "Dumpster Lawyer",
+        "type": "Random event",
+        "description": "If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot.",
+        "screenshot": null
+    },
+    {
+        "id": "hunting-108",
+        "kind": "hunting",
+        "x": 566.03125,
+        "y": 513.21875,
+        "name": "Northern Albino Raccoon",
+        "type": "Hunting",
+        "description": "Eating from the trash on the ground. It doesn't run off when you get near.",
+        "screenshot": "screenshots/gta6-hunting-108.webp"
+    },
+    {
+        "id": "animal-spawn-008",
+        "kind": "other",
+        "x": 444.0625,
+        "y": 624.1875,
+        "name": "Mutated Mottled Duck",
+        "type": "Animal Spawn",
+        "description": "Swimming on the water.",
+        "screenshot": "screenshots/gta6-animal-spawn-008.webp"
+    },
+    {
+        "id": "random-event-1194",
+        "kind": "event",
+        "x": 478.21875,
+        "y": 489,
+        "name": "San4San Ambush (Store)",
+        "type": "Random event",
+        "description": "As you leave the store, a car pulls up: three San4San members attack you and set their dog on you.",
+        "screenshot": "screenshots/gta6-random-event-1194.webp"
+    },
+    {
+        "id": "gym-017",
+        "kind": "leisure",
+        "x": 290.34375,
+        "y": 497.875,
+        "name": "Garage Gym (Capri)",
+        "type": "Gym",
+        "description": "A home gym in the garage: treadmill, stationary bike, chest fly, dip bars and punching bag. You can train both strength and cardio.",
+        "screenshot": "screenshots/gta6-gym-017.webp"
+    },
+    {
+        "id": "gym-020",
+        "kind": "leisure",
+        "x": 422.65625,
+        "y": 706.625,
+        "name": "Weight Bench (Under the House)",
+        "type": "Gym",
+        "description": "A weight bench you can use, on the lower level of the house, outside the garage.",
+        "screenshot": "screenshots/gta6-gym-020.webp"
+    },
+    {
+        "id": "hunting-109",
+        "kind": "hunting",
+        "x": 454,
+        "y": 680.78125,
+        "name": "Super Red Iguana",
+        "type": "Hunting",
+        "description": "Seen on the dirt road.",
+        "screenshot": "screenshots/gta6-hunting-109.webp"
+    },
+    {
+        "id": "random-event-1182",
+        "kind": "event",
+        "x": 482.28125,
+        "y": 569.9375,
+        "name": "Carjacker at Gunpoint",
+        "type": "Random event",
+        "description": "An armed man with a stash bag takes your vehicle at gunpoint.",
+        "screenshot": "screenshots/gta6-random-event-1182.webp"
+    },
+    {
+        "id": "random-event-1143",
+        "kind": "event",
+        "x": 550.53125,
+        "y": 427.875,
+        "name": "Carjacker at Gunpoint",
+        "type": "Random event",
+        "description": "A stranger gets into your car, holds you at gunpoint and tells you to drive.",
+        "screenshot": "screenshots/gta6-random-event-1143.webp"
+    },
+    {
+        "id": "random-event-1156",
+        "kind": "event",
+        "x": 422.46875,
+        "y": 624.46875,
+        "name": "Carjacking (woman with a bag)",
+        "type": "Random event",
+        "description": "A masked woman carrying a bag of marked bills tries to steal your car at gunpoint.",
+        "screenshot": "screenshots/gta6-random-event-1156.webp"
+    },
+    {
+        "id": "hidden-package-517",
+        "kind": "package",
+        "x": 456.1875,
+        "y": 507.5625,
+        "name": "Cash Box (Ride & Glide Office)",
+        "type": "Hidden package",
+        "description": "On the filing cabinet next to the printer, in the small office.",
+        "screenshot": "screenshots/gta6-hidden-package-517.webp"
+    },
+    {
+        "id": "animal-spawn-009",
+        "kind": "hunting",
+        "x": 374.3125,
+        "y": 280.90625,
+        "name": "Gulf Coast Box Turtle",
+        "type": "Hunting",
+        "description": "On the rocky slope.",
+        "screenshot": "screenshots/gta6-animal-spawn-009.webp"
+    },
+    {
+        "id": "random-event-1145",
+        "kind": "event",
+        "x": 375.25,
+        "y": 607.78125,
+        "name": "Snake in the Trunk",
+        "type": "Random event",
+        "description": "A python jumps out when you open the trunk of the car.",
+        "screenshot": "screenshots/gta6-random-event-1145.webp"
+    },
+    {
+        "id": "random-event-1142",
+        "kind": "event",
+        "x": 482.1875,
+        "y": 471.28125,
+        "name": "Carjacker at Gunpoint",
+        "type": "Random event",
+        "description": "A stranger gets into your car, holds you at gunpoint and tells you to drive.",
+        "screenshot": "screenshots/gta6-random-event-1142.webp"
+    },
+    {
+        "id": "hunting-103",
+        "kind": "hunting",
+        "x": 413.03125,
+        "y": 243.40625,
+        "name": "Albino American Alligator",
+        "type": "Hunting",
+        "description": "Seen on the shore here. Random spawn, so it is not always there.",
+        "screenshot": "screenshots/gta6-hunting-103.webp"
+    },
+    {
+        "id": "random-event-1137",
+        "kind": "event",
+        "x": 496.828125,
+        "y": 517.21875,
+        "name": "Dumpster Lawyer",
+        "type": "Random event",
+        "description": "If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot.",
+        "screenshot": "screenshots/gta6-random-event-1137.webp"
+    },
+    {
+        "id": "random-event-1167",
+        "kind": "event",
+        "x": 314.484375,
+        "y": 408.90625,
+        "name": "Sleeping Cashier",
+        "type": "Random event",
+        "description": "Just before dawn, the cashier is asleep at the register. Stay quiet and you can rob the store.",
+        "screenshot": "screenshots/gta6-random-event-1167.webp"
+    },
+    {
+        "id": "random-event-1135",
+        "kind": "event",
+        "x": 344.53125,
+        "y": 402.09375,
+        "name": "Zach and the Dead Raccoon",
+        "type": "Random event",
+        "description": "At night, Zach is outside the Starlet Motel, poking at a dead raccoon. Seen in Chapter 2.",
+        "screenshot": "screenshots/gta6-random-event-1135.webp"
+    },
+    {
+        "id": "random-event-1190",
+        "kind": "event",
+        "x": 571.40625,
+        "y": 462.21875,
+        "name": "Drunk Celine at the Gym Bar",
+        "type": "Random event",
+        "description": "Celine wants alcohol at the gym bar and falls off her chair. You can help her up.",
+        "screenshot": "screenshots/gta6-random-event-1190.webp"
+    },
+    {
+        "id": "random-event-1163",
+        "kind": "event",
+        "x": 561.5625,
+        "y": 468.9375,
+        "name": "Sobriety Test",
+        "type": "Random event",
+        "description": "The police give a drunk man a sobriety test, and he points finger guns at them.",
+        "screenshot": "screenshots/gta6-random-event-1163.webp"
+    },
+    {
+        "id": "random-event-1144",
+        "kind": "event",
+        "x": 492.28125,
+        "y": 475.71875,
+        "name": "Carjacker at Gunpoint",
+        "type": "Random event",
+        "description": "A stranger gets into your car, holds you at gunpoint and tells you to drive.",
+        "screenshot": "screenshots/gta6-random-event-1144.webp"
+    },
+    {
+        "id": "yellow-loot-box-1137",
+        "kind": "loot",
+        "x": 347.21875,
+        "y": 456.75,
+        "name": "Yellow Loot Box (Prison Building Roof)",
+        "type": "Yellow Loot Box",
+        "description": "On the roof, by the black pipes.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1137.webp"
+    },
+    {
+        "id": "gym-021",
+        "kind": "leisure",
+        "x": 489.96875,
+        "y": 459.46875,
+        "name": "Weight Bench (La Perle Front Yard)",
+        "type": "Gym",
+        "description": "A weight bench you can use, in the front yard of a house.",
+        "screenshot": "screenshots/gta6-gym-021.webp"
+    },
+    {
+        "id": "hidden-package-506",
+        "kind": "package",
+        "x": 371.5875,
+        "y": 505.28125,
+        "name": "Lockbox (247 Storage Room)",
+        "type": "Hidden package",
+        "description": "On the shelves in the storage room of the store.",
+        "screenshot": "screenshots/gta6-hidden-package-506.webp"
+    },
+    {
+        "id": "yellow-loot-box-1138",
+        "kind": "loot",
+        "x": 389.53125,
+        "y": 569.15625,
+        "name": "Yellow Loot Box (Quarry Phone Box)",
+        "type": "Yellow Loot Box",
+        "description": "In the phone box on the wall of the building, next to the shutter.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1138.webp"
+    },
+    {
+        "id": "yellow-loot-box-1139",
+        "kind": "loot",
+        "x": 473.9375,
+        "y": 473.28125,
+        "name": "Yellow Loot Box (Broken Skylight)",
+        "type": "Yellow Loot Box",
+        "description": "Look down through the broken skylight on the roof.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1139.webp"
+    },
+    {
+        "id": "yellow-loot-box-1140",
+        "kind": "loot",
+        "x": 348.9375,
+        "y": 609.5625,
+        "name": "Yellow Loot Box (Roof by the Dock)",
+        "type": "Yellow Loot Box",
+        "description": "On the roof, on a sawhorse table.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1140.webp"
+    },
+    {
+        "id": "safe-340",
+        "kind": "safe",
+        "x": 353.75,
+        "y": 614.3,
+        "name": "Safe (Bank Office)",
+        "type": "Safe",
+        "description": "On the cabinet in the bank's office. No code needed.",
+        "screenshot": "screenshots/gta6-safe-340.webp"
+    },
+    {
+        "id": "random-event-1165",
+        "kind": "event",
+        "x": 463.0625,
+        "y": 534.53125,
+        "name": "Meth Head (Advice for Cash)",
+        "type": "Random event",
+        "description": "A woman offers advice for cash: bad advice for $1, good advice for $5.",
+        "screenshot": "screenshots/gta6-random-event-1165.webp"
+    },
+    {
+        "id": "random-event-1169",
+        "kind": "event",
+        "x": 313.40625,
+        "y": 424.9375,
+        "name": "Car Bomber",
+        "type": "Random event",
+        "description": "You get a text from a stranger about where you parked. When you go back to your car, it blows up.",
+        "screenshot": "screenshots/gta6-random-event-1169.webp"
+    },
+    {
+        "id": "hunting-106",
+        "kind": "hunting",
+        "x": 425.78125,
+        "y": 619,
+        "name": "Blue Axanthic Iguana",
+        "type": "Hunting",
+        "description": "Seen in the area with dry grass.",
+        "screenshot": "screenshots/gta6-hunting-106.webp"
+    },
+    {
+        "id": "random-event-1171",
+        "kind": "event",
+        "x": 438.96875,
+        "y": 722.15625,
+        "name": "Smuggler Boat Explosion",
+        "type": "Random event",
+        "description": "A boat explodes here, leaving packages of cocaine in the water. Watch out for the shark. Seen around 5 a.m. game time.",
+        "screenshot": "screenshots/gta6-random-event-1171.webp"
+    },
+    {
+        "id": "yellow-loot-box-1141",
+        "kind": "loot",
+        "x": 529.375,
+        "y": 570.03125,
+        "name": "Yellow Loot Box (Aqua Stadium Stands)",
+        "type": "Yellow Loot Box",
+        "description": "In the last row of the stands, by the graffiti wall. Can contain a Molotov in it.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1141.webp"
+    },
+    {
+        "id": "random-event-1157",
+        "kind": "event",
+        "x": 491.5,
+        "y": 506.40625,
+        "name": "Drive-By Shooting",
+        "type": "Random event",
+        "description": "A man talking on the phone at the corner is gunned down from a passing car.",
+        "screenshot": "screenshots/gta6-random-event-1157.webp"
+    },
+    {
+        "id": "side-mission-048",
+        "kind": "other",
+        "x": 450.375,
+        "y": 574.28125,
+        "name": "Manhunt (woman with a couch)",
+        "type": "Side Mission",
+        "description": "A woman asks for help loading a couch into a truck.; Unlocked: Chapter 2",
+        "screenshot": "screenshots/gta6-side-mission-048.webp"
+    },
+    {
+        "id": "gym-022",
+        "kind": "leisure",
+        "x": 491.96875,
+        "y": 468.40625,
+        "name": "Weight Bench (Bayside Apartments)",
+        "type": "Gym",
+        "description": "A weight bench you can use, in the front yard of an apartment complex.",
+        "screenshot": "screenshots/gta6-gym-022.webp"
+    },
+    {
+        "id": "random-event-1138",
+        "kind": "event",
+        "x": 454,
+        "y": 501.25,
+        "name": "Dumpster Lawyer",
+        "type": "Random event",
+        "description": "If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot.",
+        "screenshot": "screenshots/gta6-random-event-1138.webp"
+    },
+    {
+        "id": "hunting-111",
+        "kind": "hunting",
+        "x": 380.75,
+        "y": 400.9375,
+        "name": "Albino American Alligator",
+        "type": "Hunting",
+        "description": "Seen on the shore here, around 8 AM.",
+        "screenshot": "screenshots/gta6-hunting-111.webp"
+    },
+    {
+        "id": "random-event-1160",
+        "kind": "event",
+        "x": 557.78125,
+        "y": 502,
+        "name": "Paranoid Beggar",
+        "type": "Random event",
+        "description": "A beggar asks for money and says he is being followed. He leaves behind a ticket with a diagram on the back.",
+        "screenshot": "screenshots/gta6-random-event-1160.webp"
+    },
+    {
+        "id": "yellow-loot-box-1144",
+        "kind": "loot",
+        "x": 421.6875,
+        "y": 510.4375,
+        "name": "Yellow Loot Box (Airport Phone Box)",
+        "type": "Yellow Loot Box",
+        "description": "In the phone box on the wall, next to the electric meters.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1144.webp"
+    },
+    {
+        "id": "hidden-package-507",
+        "kind": "package",
+        "x": 273.8125,
+        "y": 360.25,
+        "name": "Weed (Pond)",
+        "type": "Hidden package",
+        "description": "In the pond, on the overturned shopping cart.",
+        "screenshot": "screenshots/gta6-hidden-package-507.webp"
+    },
+    {
+        "id": "hidden-package-508",
+        "kind": "package",
+        "x": 370.65625,
+        "y": 650.0625,
+        "name": "Black Lockbox (Fishing Shacks Boat)",
+        "type": "Hidden package",
+        "description": "On the boat moored at the dock. A member found cash and cocaine in it.",
+        "screenshot": "screenshots/gta6-hidden-package-508.webp"
+    },
+    {
+        "id": "yellow-loot-box-1142",
+        "kind": "loot",
+        "x": 433.25,
+        "y": 514.78125,
+        "name": "Yellow Loot Box (Airport Crates)",
+        "type": "Yellow Loot Box",
+        "description": "Outside the hangar, on a wooden crate.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1142.webp"
+    },
+    {
+        "id": "random-event-1139",
+        "kind": "event",
+        "x": 467.21875,
+        "y": 572.96875,
+        "name": "Dumpster Lawyer",
+        "type": "Random event",
+        "description": "If you carry a stash bag, a lawyer pops out of the dumpster and asks for some of your loot.",
+        "screenshot": "screenshots/gta6-random-event-1139.webp"
+    },
+    {
+        "id": "random-event-1172",
+        "kind": "event",
+        "x": 362.03125,
+        "y": 445.9375,
+        "name": "Harper Hiding in Your Car",
+        "type": "Random event",
+        "description": "Leave your car unlocked here and step away: a woman may hide in the back seat and ask for help.",
+        "screenshot": "screenshots/gta6-random-event-1172.webp"
+    },
+    {
+        "id": "hidden-package-513",
+        "kind": "package",
+        "x": 427.9375,
+        "y": 496.5625,
+        "name": "Purple Drank (Mobile Home Shelf)",
+        "type": "Hidden package",
+        "description": "On the shelf against the wall, inside the mobile home.",
+        "screenshot": "screenshots/gta6-hidden-package-513.webp"
+    },
+    {
+        "id": "random-event-1162",
+        "kind": "event",
+        "x": 309.375,
+        "y": 407.78125,
+        "name": "Gator Van",
+        "type": "Random event",
+        "description": "Crash into the back of the van and the doors open, revealing an alligator.",
+        "screenshot": "screenshots/gta6-random-event-1162.webp"
+    },
+    {
+        "id": "hidden-package-509",
+        "kind": "package",
+        "x": 350.65625,
+        "y": 603.0625,
+        "name": "Black Lockbox (Garth's Boat Repairs)",
+        "type": "Hidden package",
+        "description": "On the outdoor workbench.",
+        "screenshot": "screenshots/gta6-hidden-package-509.webp"
+    },
+    {
+        "id": "hidden-package-510",
+        "kind": "package",
+        "x": 345.53125,
+        "y": 606.9375,
+        "name": "Black Lockbox (Bait Shop)",
+        "type": "Hidden package",
+        "description": "Behind the bait shop, on top of the white cooler. A member found some cash in it.",
+        "screenshot": "screenshots/gta6-hidden-package-510.webp"
+    },
+    {
+        "id": "hidden-package-514",
+        "kind": "package",
+        "x": 557.5625,
+        "y": 512.09375,
+        "name": "Clutch Bag (Roof Terrace)",
+        "type": "Hidden package",
+        "description": "Take the elevator to the roof, climb the ladder next to the tower, then go down the ladder on the other side. The bag is on a table. A member also found adrenaline on the next table.",
+        "screenshot": "screenshots/gta6-hidden-package-514.webp"
+    },
+    {
+        "id": "random-event-1146",
+        "kind": "event",
+        "x": 481.46875,
+        "y": 468.03125,
+        "name": "Drug Deal Gone Wrong",
+        "type": "Random event",
+        "description": "A drug deal at a parked car goes wrong and a man gets shot. Check the car's trunk for cash and drugs.",
+        "screenshot": "screenshots/gta6-random-event-1146.webp"
+    },
+    {
+        "id": "hunting-112",
+        "kind": "hunting",
+        "x": 347.1875,
+        "y": 383.15625,
+        "name": "Golden Fox",
+        "type": "Hunting",
+        "description": "Seen in the forest here. It's rare, so it may not always spawn.",
+        "screenshot": "screenshots/gta6-hunting-112.webp"
+    },
+    {
+        "id": "random-event-1164",
+        "kind": "event",
+        "x": 510.0625,
+        "y": 437.5625,
+        "name": "Cigarette Tip-Off",
+        "type": "Random event",
+        "description": "A man under the bridge asks for a cigarette. Give him one and he tells you about a San4San studio.",
+        "screenshot": null
+    },
+    {
+        "id": "hunting-104",
+        "kind": "hunting",
+        "x": 515.03125,
+        "y": 345.9375,
+        "name": "Albino American Alligator",
+        "type": "Hunting",
+        "description": "Seen on the shore here. It may not always spawn.",
+        "screenshot": "screenshots/gta6-hunting-104.webp"
+    },
+    {
+        "id": "hidden-package-511",
+        "kind": "package",
+        "x": 468.09375,
+        "y": 553.09375,
+        "name": "Lockbox (Warehouse Office)",
+        "type": "Hidden package",
+        "description": "On the filing cabinet in the office. Cash inside.",
+        "screenshot": "screenshots/gta6-hidden-package-511.webp"
+    },
+    {
+        "id": "yellow-loot-box-1143",
+        "kind": "loot",
+        "x": 471.734375,
+        "y": 313.03125,
+        "name": "Yellow Loot Box (Gas Station Canopy)",
+        "type": "Yellow Loot Box",
+        "description": "On top of the canopy above the gas pumps, next to a bucket.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1143.webp"
+    },
+    {
+        "id": "hidden-package-512",
+        "kind": "package",
+        "x": 537.5625,
+        "y": 468,
+        "name": "Anabolics (Gym Room)",
+        "type": "Hidden package",
+        "description": "Upstairs in the gym room, on the white console.",
+        "screenshot": "screenshots/gta6-hidden-package-512.webp"
+    },
+    {
+        "id": "hidden-package-515",
+        "kind": "package",
+        "x": 475.1875,
+        "y": 504.59375,
+        "name": "Jewelry Bags (Fast Cash Toilet Tank)",
+        "type": "Hidden package",
+        "description": "Three jewelry bags hidden in the toilet tank, in the restricted office area of Fast Cash. Shoot the lid off the tank to reach them.",
+        "screenshot": "screenshots/gta6-hidden-package-515.webp"
+    },
+    {
+        "id": "gym-023",
+        "kind": "leisure",
+        "x": 519.9875,
+        "y": 389.834375,
+        "name": "Garage Gym (Waning Sands)",
+        "type": "Gym",
+        "description": "A weight bench with a barbell and a treadmill in the garage of a house. If the garage is locked, walk away and come back.",
+        "screenshot": "screenshots/gta6-gym-023.webp"
+    },
+    {
+        "id": "fire-station-019",
+        "kind": "civic",
+        "x": 303.34375,
+        "y": 719.78125,
+        "name": "Mile Zero Fire Station",
+        "type": "Fire station",
+        "description": "On the east side of the Mile Zero Air Station, near the main entrance. It's a restricted military area. Fire trucks are parked here.",
+        "screenshot": "screenshots/gta6-fire-station-019.webp"
+    },
+    {
+        "id": "vehicle-spawn-657",
+        "kind": "vehicle",
+        "x": 514.65625,
+        "y": 540.75,
+        "name": "Clarion",
+        "type": "Standout vehicle",
+        "description": "A Clarion speedboat docked by the Pegassi Residences, unlocked and with no alarm.; Unlocked: Chapter 5",
+        "screenshot": "screenshots/gta6-vehicle-spawn-657.webp"
+    },
+    {
+        "id": "random-event-1201",
+        "kind": "event",
+        "x": 441.25,
+        "y": 676.59375,
+        "name": "Rhonda at the Rusty Anchor",
+        "type": "Random event",
+        "description": "Rhonda sits at the outdoor bar. Talk to her to learn more about her and Cal.",
+        "screenshot": "screenshots/gta6-random-event-1201.webp"
+    },
+    {
+        "id": "random-event-1202",
+        "kind": "event",
+        "x": 443.259375,
+        "y": 682.5,
+        "name": "Mandy Cleaning Up a Bloodstain",
+        "type": "Random event",
+        "description": "After you fix Mandy's sink, come back at night and look through her window: she is cleaning a bloodstain in the bathroom.",
+        "screenshot": "screenshots/gta6-random-event-1202.webp"
+    },
+    {
+        "id": "easter-egg-320",
+        "kind": "easteregg",
+        "x": 442.7875,
+        "y": 682.003125,
+        "name": "Mandy's Car Trunk",
+        "type": "Easter Egg",
+        "description": "Open the trunk of the car parked in front of Mandy's house: inside are a cleaver, garden shears, tape, a spool of wire and a jug of battery acid.",
+        "screenshot": "screenshots/gta6-easter-egg-320.webp"
+    },
+    {
+        "id": "easter-egg-321",
+        "kind": "easteregg",
+        "x": 345.03125,
+        "y": 670.1875,
+        "name": "Underwater Ruins",
+        "type": "Easter Egg",
+        "description": "A field of ancient ruins on the sea floor, with stone slabs, pillars, steps and a large stone ring. Players call it Atlantis.",
+        "screenshot": "screenshots/gta6-easter-egg-321.webp"
+    },
+    {
+        "id": "easter-egg-322",
+        "kind": "easteregg",
+        "x": 357.84375,
+        "y": 618.90625,
+        "name": "Marcus Fielding's Email",
+        "type": "Easter Egg",
+        "description": "On the computer in the back office, behind the Employees Only door. Photograph the email with the symbols: it is one of the two emails you need to open the Evergreen cabin at Lake Tallaloko.",
+        "screenshot": "screenshots/gta6-easter-egg-322.webp"
+    },
+    {
+        "id": "random-event-1204",
+        "kind": "event",
+        "x": 488.125,
+        "y": 498.375,
+        "name": "Man Walking a Leonida Bobcat",
+        "type": "Random event",
+        "description": "A man with blue hair walks his pet bobcat on a leash. Bother him and he gets angry, while the bobcat growls at you. Seen around 2:10 PM.",
+        "screenshot": "screenshots/gta6-random-event-1204.webp"
+    },
+    {
+        "id": "easter-egg-323",
+        "kind": "easteregg",
+        "x": 392.3125,
+        "y": 593.96875,
+        "name": "Skunk Ape Graffiti",
+        "type": "Easter Egg",
+        "description": "\"Skunk Ape sighted 06.17 22:42\" written on the low wall.",
+        "screenshot": "screenshots/gta6-easter-egg-323.webp"
+    },
+    {
+        "id": "random-event-1205",
+        "kind": "event",
+        "x": 291.0625,
+        "y": 514.03125,
+        "name": "Golden Street Performer",
+        "type": "Random event",
+        "description": "Tip the golden statue performer or steal her jar. She warns you about the police, then two officers turn up and chase her away.",
+        "screenshot": "screenshots/gta6-random-event-1205.webp"
+    },
+    {
+        "id": "car-dealership-008",
+        "kind": "other",
+        "x": 506.6875,
+        "y": 445.375,
+        "name": "Coil Dealership",
+        "type": "Car Dealership",
+        "description": "Several Coil Raidens are parked outside.",
+        "screenshot": "screenshots/gta6-car-dealership-008.webp"
     }
 ]

@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-22",
+  "last_checked": "2026-12-23",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -145,6 +145,11 @@
     "date": "2026-12-22",
     "searches": 6,
     "result": "No update after 01.003.001 (8 December). God-mode trick at the Vice Beach drone van: guides still list it as working after that patch, no hotfix reported. Hand Over Bag trick: summaries conflict, no fix reported. New: a solo 'ladder' variant of the stash-bag doubling (footage from 17 December; PlayDay 19 December, Beebom hands-on, games.gg) - works on any ladder, so it went to the unpinned list and the Hand Over Bag pin now mentions it. RockstarINTEL headline about an 'infinite plane glitch' (9 December): single source, no details in the summaries, not added. Nothing on the Advanced Tracker bypass or Donnie's payment. Map data: the community map added 129 vehicle spawns; the lock parser now reads 'normal lock' and 'no security or tracker'; the Watson Bay Sungrazer guide entry is tied by hand to its named pin."
+   },
+   {
+    "date": "2026-12-23",
+    "searches": 8,
+    "result": "No update after 01.003.001 (8 December); trackers and news sites list nothing newer. God-mode trick at the Vice Beach drone van: guides still describe it as working after that patch, no hotfix reported. Ladder variant of the stash-bag doubling: reports from 18-19 December say it works on 01.003.001, no fix reported. Hand Over Bag trick: summaries still conflict (the 'patched' reports are about the older drop-and-pick-up duplication), no fix reported. Advanced Tracker bypass and Donnie's payment: nothing newer than November. No new located bug or secret with two sources: the hidden message in a Circoloco Records song is still unsolved and has no place. Map data: GTADB introduced the tags property, park, abandoned, statepark and naturalfeature - parks and named complex grounds go to the sights layer, state parks to nature."
    }
   ]
  },

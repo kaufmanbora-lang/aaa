@@ -125,14 +125,14 @@ lm_xy, lm_area, lm_name, lm_id, lm_tags, lm_photo, lm_pw = [], [], [], [], [], [
 # GTADB writes the same kind with and without '#' ('#marina' / 'marina') and renames kinds over time, so tags are compared bare
 LM_SIGHT = {'landmark', 'landmarks', 'leisure', 'public', 'government', 'point-of-interest', 'ferriswheel', 'racetrack', 'police',
             'hospital', 'jail', 'prison', 'safehouse', 'airport', 'airbase', 'marina', 'blimp', 'sculpture', 'sports', 'golf',
-            'tennis', 'volleyball', 'recreation', 'church', 'racing', 'gunrange'}
+            'tennis', 'volleyball', 'recreation', 'church', 'racing', 'gunrange', 'park'}
 LM_TRANSIT = {'bus', 'train', 'metro', 'metromover', 'ferry'}
 LM_SHOP = {'retail', 'restaurant', 'supermarket', 'bank', 'bar', 'bargain', 'beer', 'bikeshop', 'carwash', 'casual', 'clothes',
            'clothing', 'convenience', 'curiosities', 'curiosity', 'deli', 'delit', 'diamonds', 'drinks', 'drivethru', 'electronics', 'fastfood',
            'fence', 'food', 'formal', 'garage', 'gas', 'guns', 'gym', 'hair', 'ice', 'jewelry', 'jewels', 'juice', 'liquor', 'loans',
            'modshop', 'nightclub', 'pawn', "pay'n'spray", 'paynspray', 'pharmacy', 'service', 'shoes', 'souvenirs', 'sportswear',
            'streetfood', 'streetwear', 'stripclub', 'tattoos', 'thrift', 'vendor'}
-LM_REST = {'enterable', 'events', 'hotel', 'transportation', 'natural', 'industrial', 'utilities', 'utility', 'storage', 'construction', 'agriculture',
+LM_REST = {'enterable', 'events', 'hotel', 'transportation', 'natural', 'statepark', 'naturalfeature', 'property', 'abandoned', 'industrial', 'utilities', 'utility', 'storage', 'construction', 'agriculture',
            'office', 'residential', 'closed', 'demolished', 'reused', 'mirrored', 'unconfirmed', 'uncomfirmed', 'gtav', 'fictional',
            'dexter', 'scarface', 'badboys'}
 lm_unknown = collections.Counter()
@@ -159,7 +159,7 @@ def lm_category(tags):
         return 'lm_shop'
     if t & ({'transportation'} | LM_TRANSIT):
         return 'lm_transport'
-    if 'natural' in t:
+    if t & {'natural', 'statepark', 'naturalfeature'}:
         return 'lm_nature'
     if t & {'industrial', 'utilities', 'utility', 'storage', 'construction', 'agriculture', 'office'}:
         return 'lm_industry'
@@ -198,7 +198,10 @@ for key, it in G.items():
         note = 'Место впервые опознано по материалам слива 2022 года (фото из слива не публикуются).'
     if not name and is_leak:
         v = min(v, 1)
-    m = {'id': key, 'c': lm_category(tags), 'n': title, 'x': round(xy[0]), 'y': round(xy[1]), 'r': 1, 'a': area, 's': ['gtadb'], 'v': v}
+    cat = lm_category(tags)
+    if cat == 'lm_other' and name and 'property' in bare(tags):     # the named grounds of a big complex (zoo, oceanarium) with no kind given
+        cat = 'lm_sight'
+    m = {'id': key, 'c': cat, 'n': title, 'x': round(xy[0]), 'y': round(xy[1]), 'r': 1, 'a': area, 's': ['gtadb'], 'v': v}
     if facts:
         m['f'] = facts
     if note:
@@ -880,8 +883,22 @@ def requirements(mk):
             q.append(['shield', SEC_C[mk['_sec']], 'Охрана: ' + SEC_RU[mk['_sec']], M['gang_item']])
     elif c == 'safe':
         code = fd.get('Код') or fd.get('Код сейфа') or fd.get('Коды')
-        if code:
-            q.append(['dialpad', 'g', 'Код: ' + code, 'Введите код на панели сейфа.'])
+        txt = str(mk.get('t') or '')
+        # the card must not ask for a code when its own text says the safe opens without one
+        free = re.search(r'код(?: для открытия)? не (?:нужен|требуется|понадобится|потребовал\w*)|не требует кода|без кода|'
+                         r'no code (?:is )?(?:needed|required)', txt, re.I)
+        listed = re.search(r'код\s*[—-]?\s*один из|code is one of', txt, re.I)
+        asks = listed or re.search(r'нужен код|needs? a code', txt, re.I)
+        if code:    # the fact may carry a remark after the digits ("7448. Another member reports the code 4138.")
+            nums = list(dict.fromkeys(re.findall(r'(?<![\d$,.])\d{3,6}(?![\d,])', code)))
+            q.append(['dialpad', 'g', 'Код: ' + (' или '.join(nums) if nums else code), 'Введите код на панели сейфа.'])
+        elif free and asks:
+            q.append(['safe', 'y', 'Один сейф: нужен код', M['safe']])
+            q.append(['hand', 'g', 'Другой сейф: код не нужен', M['safe_open']])
+        elif free:
+            q.append(['hand', 'g', 'Код не нужен', M['safe_open']])
+        elif listed:
+            q.append(['dialpad', 'y', 'Код — один из указанных в описании', M['safe_list']])
         else:
             q.append(['safe', 'y', 'Нужен код или взрывчатка', M['safe']])
     elif c == 'scoop':
