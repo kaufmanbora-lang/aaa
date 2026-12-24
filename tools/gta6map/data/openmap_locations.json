@@ -112769,5 +112769,1315 @@
         "type": "Car Dealership",
         "description": "Several Coil Raidens are parked outside.",
         "screenshot": "screenshots/gta6-car-dealership-008.webp"
+    },
+    {
+        "id": "random-event-1206",
+        "kind": "event",
+        "x": 395.15625,
+        "y": 626.125,
+        "name": "Skunk Ape Effigy 13",
+        "type": "Random event",
+        "description": "A wooden figure on a tree, surrounded by flowers.",
+        "screenshot": "screenshots/gta6-random-event-1206.webp"
+    },
+    {
+        "id": "luxury-watch-049",
+        "kind": "watch",
+        "x": 525.375,
+        "y": 577.28125,
+        "name": "Luxury Watch: B&G Ark Royal Ashore Chrono (Platinum & White)",
+        "type": "Luxury Watch",
+        "description": "On the sand at the edge of the bushes, among some trash. A dog on the beach can lead you here.",
+        "screenshot": "screenshots/gta6-luxury-watch-049.webp"
+    },
+    {
+        "id": "easter-egg-324",
+        "kind": "easteregg",
+        "x": 409.5625,
+        "y": 251.125,
+        "name": "Campfire Boost",
+        "type": "Easter Egg",
+        "description": "Come here alone and sit in one of the chairs for a while. It boosts all your stats and opens the locked garage up the road.",
+        "screenshot": "screenshots/gta6-easter-egg-324.webp"
+    },
+    {
+        "id": "random-event-1207",
+        "kind": "event",
+        "x": 477.375,
+        "y": 576.8125,
+        "name": "Sobriety Test",
+        "type": "Random event",
+        "description": "The police give a drunk woman a sobriety test.",
+        "screenshot": "screenshots/gta6-random-event-1207.webp"
+    },
+    {
+        "id": "clothing-pickups-092",
+        "kind": "clothing",
+        "x": 505.71875,
+        "y": 512.625,
+        "name": "Scuba Gear",
+        "type": "Clothing Pickups",
+        "description": "On the left side of the deck of a boat, across from Pollo Diablo.",
+        "screenshot": "screenshots/gta6-clothing-pickups-092.webp"
+    },
+    {
+        "id": "animal-spawn-010",
+        "kind": "other",
+        "x": 282.875,
+        "y": 503.1875,
+        "name": "Indian Peacock",
+        "type": "Animal Spawn",
+        "description": "In the driveway of the mansion.",
+        "screenshot": "screenshots/gta6-animal-spawn-010.webp"
+    },
+    {
+        "id": "random-event-1208",
+        "kind": "event",
+        "x": 474.84375,
+        "y": 549.8125,
+        "name": "Vagrant Asks for $1",
+        "type": "Random event",
+        "description": "He sits outside the shops next to Frank's Waffles and asks you for a dollar. He may think you're an alien.",
+        "screenshot": "screenshots/gta6-random-event-1208.webp"
+    },
+    {
+        "id": "armor-spawn-003",
+        "kind": "other",
+        "x": 424.53125,
+        "y": 555.8125,
+        "name": "Body Armor",
+        "type": "Armor Spawn",
+        "description": "On the roof of the building.",
+        "screenshot": "screenshots/gta6-armor-spawn-003.webp"
+    },
+    {
+        "id": "random-event-1209",
+        "kind": "event",
+        "x": 482.90625,
+        "y": 465.78125,
+        "name": "Naked Man Doing Backflips",
+        "type": "Random event",
+        "description": "A naked man does backflips in an empty lot.",
+        "screenshot": "screenshots/gta6-random-event-1209.webp"
+    },
+    {
+        "id": "easter-egg-325",
+        "kind": "easteregg",
+        "x": 335.09375,
+        "y": 562.375,
+        "name": "President Russo's Bunkers: Big Pine Bunker",
+        "type": "Easter Egg",
+        "description": "Step 4 of the secret questline. The keypad is on the tree next to the hatch. Code: 085355.",
+        "screenshot": "screenshots/gta6-easter-egg-325.webp"
+    },
+    {
+        "id": "landmark-076",
+        "kind": "building",
+        "x": 282.78125,
+        "y": 737.21875,
+        "name": "Secret Entrance (Mile Zero Air Station)",
+        "type": "Landmark",
+        "description": "Swim through the open pipe on the right, under the road, to get into the military base.",
+        "screenshot": "screenshots/gta6-landmark-076.webp"
+    },
+    {
+        "id": "random-event-1210",
+        "kind": "event",
+        "x": 424.09375,
+        "y": 615.34375,
+        "name": "Corrupt Cops Shake Down a Driver",
+        "type": "Random event",
+        "description": "The cops pull a man over and take an envelope full of his cash.",
+        "screenshot": "screenshots/gta6-random-event-1210.webp"
+    },
+    {
+        "id": "random-event-1211",
+        "kind": "event",
+        "x": 501.3125,
+        "y": 446.459375,
+        "name": "Homeless Woman Car Theft",
+        "type": "Random event",
+        "description": "In the parking lot under the expressway: a homeless woman tries to steal a car. Help her or refuse.",
+        "screenshot": "screenshots/gta6-random-event-1211.webp"
+    },
+    {
+        "id": "vehicle-spawn-658",
+        "kind": "vehicle",
+        "x": 483.546875,
+        "y": 483.825,
+        "name": "Übermacht FCR 1000",
+        "type": "Standout vehicle",
+        "description": "Inside a Lock'N'Store unit under the overpass.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-658.webp"
+    },
+    {
+        "id": "vehicle-spawn-659",
+        "kind": "vehicle",
+        "x": 473.46875,
+        "y": 493.59375,
+        "name": "Dinka Double-T",
+        "type": "Standout vehicle",
+        "description": "Parked next to the tire stacks by the garage.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-659.webp"
+    },
+    {
+        "id": "random-event-1212",
+        "kind": "event",
+        "x": 467.5625,
+        "y": 288.40625,
+        "name": "Final Chapter Shakes Down the M7",
+        "type": "Random event",
+        "description": "Two Final Chapter bikers visit the M7 compound and demand a bag of weed.",
+        "screenshot": "screenshots/gta6-random-event-1212.webp"
+    },
+    {
+        "id": "random-event-1213",
+        "kind": "event",
+        "x": 548,
+        "y": 467.5,
+        "name": "Getaway Fail",
+        "type": "Random event",
+        "description": "A couple flees after a robbery but crashes their car. Their stash bag holds $13,500 in marked bills.",
+        "screenshot": "screenshots/gta6-random-event-1213.webp"
+    },
+    {
+        "id": "helipad-060",
+        "kind": "transport",
+        "x": 485.90625,
+        "y": 560.15625,
+        "name": "The Borough Condominiums Helipad",
+        "type": "Helipad",
+        "description": "On the roof of The Borough Condominiums.",
+        "screenshot": "screenshots/gta6-helipad-060.webp"
+    },
+    {
+        "id": "random-event-1214",
+        "kind": "event",
+        "x": 579.5,
+        "y": 450.21875,
+        "name": "Influencer Taking Photos",
+        "type": "Random event",
+        "description": "A woman asks you to take a photo of her with your phone. If you help, she is attacked by birds, and once she goes into the water a shark attacks her.",
+        "screenshot": null
+    },
+    {
+        "id": "landmark-077",
+        "kind": "building",
+        "x": 375.28125,
+        "y": 427.53125,
+        "name": "Underwater Cave Entrance",
+        "type": "Landmark",
+        "description": "One of the entrances and exits of the underwater cave system.",
+        "screenshot": "screenshots/gta6-landmark-077.webp"
+    },
+    {
+        "id": "random-event-1215",
+        "kind": "event",
+        "x": 492.71875,
+        "y": 384,
+        "name": "Beefslap Needs a Ride",
+        "type": "Random event",
+        "description": "A race driver has broken down on the side of the road and asks for a ride to a race before it's too late.",
+        "screenshot": "screenshots/gta6-random-event-1215.webp"
+    },
+    {
+        "id": "weapon-spawn-285",
+        "kind": "weapon",
+        "x": 475.90625,
+        "y": 292.34375,
+        "name": "Baseball Bat",
+        "type": "Weapon pickup",
+        "description": "Inside the shipping container next to the scrap cars.",
+        "screenshot": "screenshots/gta6-weapon-spawn-285.webp"
+    },
+    {
+        "id": "scoop-container-421",
+        "kind": "scoop",
+        "x": 434.0625,
+        "y": 595.125,
+        "name": "SCOOP Crate (By the Lumber Stacks)",
+        "type": "Scoop Container",
+        "description": "On the grass, in front of the tall stacks of lumber. A wooden SCOOP crate: break it open, no Cut-Off Tool needed. Random contents.",
+        "screenshot": "screenshots/gta6-scoop-container-421.webp"
+    },
+    {
+        "id": "armor-spawn-004",
+        "kind": "other",
+        "x": 368.40625,
+        "y": 603.46875,
+        "name": "Body Armor",
+        "type": "Armor Spawn",
+        "description": "On the wall in the house.",
+        "screenshot": "screenshots/gta6-armor-spawn-004.webp"
+    },
+    {
+        "id": "easter-egg-329",
+        "kind": "easteregg",
+        "x": 560.4375,
+        "y": 495.0625,
+        "name": "\"Content\" Filming Terrace",
+        "type": "Easter Egg",
+        "description": "An adult film set on the terrace. Climb the ladder in the alley to the roof, then drop down.",
+        "screenshot": "screenshots/gta6-easter-egg-329.webp"
+    },
+    {
+        "id": "easter-egg-326",
+        "kind": "easteregg",
+        "x": 416.28125,
+        "y": 289.84375,
+        "name": "Watch Guard Logbook (Mount Kalaga)",
+        "type": "Easter Egg",
+        "description": "At the top of the fire tower, on the desk. Part of the fire watchtowers mystery.",
+        "screenshot": "screenshots/gta6-easter-egg-326.webp"
+    },
+    {
+        "id": "weapon-spawn-286",
+        "kind": "weapon",
+        "x": 364,
+        "y": 382.125,
+        "name": "Duke Arms 556 Assault Rifle",
+        "type": "Weapon pickup",
+        "description": "Inside the container, with body armor and a first aid kit.",
+        "screenshot": "screenshots/gta6-weapon-spawn-286.webp"
+    },
+    {
+        "id": "weapon-spawn-288",
+        "kind": "weapon",
+        "x": 497.5625,
+        "y": 481.53125,
+        "name": "Hammer",
+        "type": "Weapon pickup",
+        "description": "On top of the wooden crate.",
+        "screenshot": "screenshots/gta6-weapon-spawn-288.webp"
+    },
+    {
+        "id": "vehicle-spawn-660",
+        "kind": "vehicle",
+        "x": 369.75,
+        "y": 392.78125,
+        "name": "Vapid Shifter",
+        "type": "Standout vehicle",
+        "description": "A van with a Milk King livery, in front of The Horn cafeteria.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-660.webp"
+    },
+    {
+        "id": "parachuting-053",
+        "kind": "basejump",
+        "x": 356.09375,
+        "y": 610.65625,
+        "name": "Parachute (Triangle Tower)",
+        "type": "Parachuting",
+        "description": "At the top of the triangle-shaped tower.",
+        "screenshot": "screenshots/gta6-parachuting-053.webp"
+    },
+    {
+        "id": "easter-egg-327",
+        "kind": "easteregg",
+        "x": 432.15625,
+        "y": 315.46875,
+        "name": "Watch Guard Logbook (Switchback)",
+        "type": "Easter Egg",
+        "description": "At the top of the fire tower. Part of the fire watchtowers mystery.",
+        "screenshot": "screenshots/gta6-easter-egg-327.webp"
+    },
+    {
+        "id": "vehicle-spawn-661",
+        "kind": "vehicle",
+        "x": 384.03125,
+        "y": 652.84375,
+        "name": "Airgator Airboat 09",
+        "type": "Standout vehicle",
+        "description": "On the shore, by the water.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-661.webp"
+    },
+    {
+        "id": "side-mission-050",
+        "kind": "other",
+        "x": 313.15625,
+        "y": 711.90625,
+        "name": "Skunk Apeology 101 (Kirk's flyer)",
+        "type": "Side Mission",
+        "description": "One of Kirk's Skunk Ape flyers, which are posted in bars, gas stations and by ATMs around Leonida. Read it and call Kirk from your contacts to start the mission; you meet him at night by his truck near the Pelican River.; Unlocked: Chapter 1",
+        "screenshot": "screenshots/gta6-side-mission-050.webp"
+    },
+    {
+        "id": "side-mission-051",
+        "kind": "other",
+        "x": 412.75,
+        "y": 720.125,
+        "name": "Skunk Apeology 101 (Kirk's flyer)",
+        "type": "Side Mission",
+        "description": "One of Kirk's Skunk Ape flyers, which are posted in bars, gas stations and by ATMs around Leonida. Read it and call Kirk from your contacts to start the mission; you meet him at night by his truck near the Pelican River.; Unlocked: Chapter 1",
+        "screenshot": "screenshots/gta6-side-mission-051.webp"
+    },
+    {
+        "id": "side-mission-052",
+        "kind": "other",
+        "x": 434.375,
+        "y": 698.75,
+        "name": "Skunk Apeology 101 (Kirk's flyer)",
+        "type": "Side Mission",
+        "description": "One of Kirk's Skunk Ape flyers, which are posted in bars, gas stations and by ATMs around Leonida. Read it and call Kirk from your contacts to start the mission; you meet him at night by his truck near the Pelican River.; Unlocked: Chapter 1",
+        "screenshot": "screenshots/gta6-side-mission-052.webp"
+    },
+    {
+        "id": "weapon-spawn-289",
+        "kind": "weapon",
+        "x": 369,
+        "y": 604.125,
+        "name": "Sticky Bombs",
+        "type": "Weapon pickup",
+        "description": "In the box on the top floor of the house.",
+        "screenshot": "screenshots/gta6-weapon-spawn-289.webp"
+    },
+    {
+        "id": "vehicle-spawn-662",
+        "kind": "vehicle",
+        "x": 410.03125,
+        "y": 384.15625,
+        "name": "Declasse Tulip M-100 '78",
+        "type": "Standout vehicle",
+        "description": "On the grass beside the house, near the shed.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-662.webp"
+    },
+    {
+        "id": "clothing-pickups-098",
+        "kind": "clothing",
+        "x": 486.0625,
+        "y": 586.84375,
+        "name": "Scuba Gear",
+        "type": "Clothing Pickups",
+        "description": "On the dock, next to the white storage box.",
+        "screenshot": "screenshots/gta6-clothing-pickups-098.webp"
+    },
+    {
+        "id": "clothing-pickups-103",
+        "kind": "clothing",
+        "x": 368.59375,
+        "y": 614.3125,
+        "name": "Changing Bag (swimwear)",
+        "type": "Clothing Pickups",
+        "description": "In the boat on dry land behind the marina.",
+        "screenshot": "screenshots/gta6-clothing-pickups-103.webp"
+    },
+    {
+        "id": "clothing-pickups-099",
+        "kind": "clothing",
+        "x": 364.09375,
+        "y": 609.1875,
+        "name": "Scuba Gear",
+        "type": "Clothing Pickups",
+        "description": "On the side of the house.",
+        "screenshot": "screenshots/gta6-clothing-pickups-099.webp"
+    },
+    {
+        "id": "clothing-pickups-100",
+        "kind": "clothing",
+        "x": 351.28125,
+        "y": 601.875,
+        "name": "Scuba Gear",
+        "type": "Clothing Pickups",
+        "description": "On the boat at the dock.",
+        "screenshot": "screenshots/gta6-clothing-pickups-100.webp"
+    },
+    {
+        "id": "clothing-pickups-104",
+        "kind": "clothing",
+        "x": 346.1875,
+        "y": 603.34375,
+        "name": "Changing Bag (swimwear)",
+        "type": "Clothing Pickups",
+        "description": "On the boat at the dock.",
+        "screenshot": "screenshots/gta6-clothing-pickups-104.webp"
+    },
+    {
+        "id": "parachuting-054",
+        "kind": "basejump",
+        "x": 487.75,
+        "y": 551.28125,
+        "name": "Parachute (By the Helipad)",
+        "type": "Parachuting",
+        "description": "In the crate on the metal walkway, on the roof.",
+        "screenshot": "screenshots/gta6-parachuting-054.webp"
+    },
+    {
+        "id": "parachuting-055",
+        "kind": "basejump",
+        "x": 481.03125,
+        "y": 554.4375,
+        "name": "Parachute (By the Stairs)",
+        "type": "Parachuting",
+        "description": "In the crate against the wall, near the stairs.",
+        "screenshot": "screenshots/gta6-parachuting-055.webp"
+    },
+    {
+        "id": "parachuting-056",
+        "kind": "basejump",
+        "x": 485,
+        "y": 552.875,
+        "name": "Parachute (Rooftop Walkway)",
+        "type": "Parachuting",
+        "description": "In the crate on the metal walkway, at the edge of the roof.",
+        "screenshot": "screenshots/gta6-parachuting-056.webp"
+    },
+    {
+        "id": "clothing-pickups-105",
+        "kind": "clothing",
+        "x": 349.53125,
+        "y": 610.46875,
+        "name": "Changing Bag (swimwear)",
+        "type": "Clothing Pickups",
+        "description": "In the small boat.",
+        "screenshot": "screenshots/gta6-clothing-pickups-105.webp"
+    },
+    {
+        "id": "weapon-spawn-290",
+        "kind": "weapon",
+        "x": 417.5,
+        "y": 640.40625,
+        "name": "Molotov Cocktails",
+        "type": "Weapon pickup",
+        "description": "In the red crate in the room with the kitchen.",
+        "screenshot": "screenshots/gta6-weapon-spawn-290.webp"
+    },
+    {
+        "id": "parachuting-057",
+        "kind": "basejump",
+        "x": 502.25,
+        "y": 481.96875,
+        "name": "Parachute (Gemini Tower)",
+        "type": "Parachuting",
+        "description": "On the left as you come out of the roof access.",
+        "screenshot": "screenshots/gta6-parachuting-057.webp"
+    },
+    {
+        "id": "parachuting-058",
+        "kind": "basejump",
+        "x": 480.40625,
+        "y": 551.15625,
+        "name": "Parachute (Grand Majestic Roof)",
+        "type": "Parachuting",
+        "description": "In the crate on the metal walkway, on the roof.",
+        "screenshot": "screenshots/gta6-parachuting-058.webp"
+    },
+    {
+        "id": "parachuting-059",
+        "kind": "basejump",
+        "x": 467.03125,
+        "y": 549.75,
+        "name": "Parachute (Rooftop Wall)",
+        "type": "Parachuting",
+        "description": "In the crate against the wall, on the roof.",
+        "screenshot": "screenshots/gta6-parachuting-059.webp"
+    },
+    {
+        "id": "yellow-loot-box-1149",
+        "kind": "loot",
+        "x": 470.96875,
+        "y": 305.125,
+        "name": "Yellow Loot Box (Railway Platform)",
+        "type": "Yellow Loot Box",
+        "description": "On the platform beside the railway bridge, above the small cemetery.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1149.webp"
+    },
+    {
+        "id": "vehicle-spawn-663",
+        "kind": "vehicle",
+        "x": 281.125,
+        "y": 492.25,
+        "name": "Pegassi Infernus '96",
+        "type": "Standout vehicle",
+        "description": "In the driveway of the villa.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-663.webp"
+    },
+    {
+        "id": "vehicle-spawn-664",
+        "kind": "vehicle",
+        "x": 513.96875,
+        "y": 391.375,
+        "name": "Maibatsu Caddy '82",
+        "type": "Standout vehicle",
+        "description": "With a PAD Homes livery, outside the show home.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-664.webp"
+    },
+    {
+        "id": "hidden-package-518",
+        "kind": "package",
+        "x": 471.71875,
+        "y": 564.375,
+        "name": "Cash Box (Bank Storage Room)",
+        "type": "Hidden package",
+        "description": "A black cash box on the table in the storage room of the Fleeca bank. Random contents.",
+        "screenshot": "screenshots/gta6-hidden-package-518.webp"
+    },
+    {
+        "id": "clothing-pickups-097",
+        "kind": "clothing",
+        "x": 462.21875,
+        "y": 588.125,
+        "name": "Dodos Rising Cap",
+        "type": "Clothing Pickups",
+        "description": "During the Free the Bear Protest: tell the driver to open the doors, let the bear run off, then pick up the cap from the ground.",
+        "screenshot": "screenshots/gta6-clothing-pickups-097.webp"
+    },
+    {
+        "id": "yellow-loot-box-1148",
+        "kind": "loot",
+        "x": 490.09375,
+        "y": 516.46875,
+        "name": "Yellow Loot Box (Lower Rooftop)",
+        "type": "Yellow Loot Box",
+        "description": "On the lower rooftop, next to the green folding chair and the radio.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1148.webp"
+    },
+    {
+        "id": "clothing-pickups-101",
+        "kind": "clothing",
+        "x": 475.625,
+        "y": 532.5,
+        "name": "Scuba Gear",
+        "type": "Clothing Pickups",
+        "description": "Outside the building, under the window.",
+        "screenshot": "screenshots/gta6-clothing-pickups-101.webp"
+    },
+    {
+        "id": "random-event-1220",
+        "kind": "event",
+        "x": 448.4375,
+        "y": 332.9375,
+        "name": "Lookalike Couple Robbery",
+        "type": "Random event",
+        "description": "A couple who look a lot like Jason and Lucia pull up in a muscle car and try to rob you at gunpoint.",
+        "screenshot": "screenshots/gta6-random-event-1220.webp"
+    },
+    {
+        "id": "safe-342",
+        "kind": "safe",
+        "x": 487.46875,
+        "y": 483.96875,
+        "name": "Safe (Down Town Pawn)",
+        "type": "Safe",
+        "description": "In the back office of Down Town Pawn. No code needed.",
+        "screenshot": "screenshots/gta6-safe-342.webp"
+    },
+    {
+        "id": "easter-egg-328",
+        "kind": "easteregg",
+        "x": 513.78125,
+        "y": 473.5625,
+        "name": "Flamingo Graveyard",
+        "type": "Easter Egg",
+        "description": "Plastic flamingos gathered around a skeleton in the garden.",
+        "screenshot": "screenshots/gta6-easter-egg-328.webp"
+    },
+    {
+        "id": "luxury-watch-050",
+        "kind": "watch",
+        "x": 301.25,
+        "y": 511.03125,
+        "name": "Luxury Watch: B&G Ark Royal Quantum (Titanium & Gray)",
+        "type": "Luxury Watch",
+        "description": "In the safe in the hallway, but only when the VR gamer is home. Other times you find someone else or nobody. Save before you go in: if he isn't there, reload and try again. Players had more luck during the day and playing as Lucia alone. There is only one of these watches, and it goes in Lucia's wardrobe.",
+        "screenshot": "screenshots/gta6-luxury-watch-050.webp"
+    },
+    {
+        "id": "parachuting-060",
+        "kind": "basejump",
+        "x": 572.34375,
+        "y": 456.53125,
+        "name": "Parachute (Albany Hotel)",
+        "type": "Parachuting",
+        "description": "In the crate on the roof, next to the double doors.",
+        "screenshot": "screenshots/gta6-parachuting-060.webp"
+    },
+    {
+        "id": "random-event-1219",
+        "kind": "event",
+        "x": 570.625,
+        "y": 469.6875,
+        "name": "Drag Queen Sobriety Test",
+        "type": "Random event",
+        "description": "Two cops give a drag queen a sobriety test: she performs and does the splits.",
+        "screenshot": "screenshots/gta6-random-event-1219.webp"
+    },
+    {
+        "id": "vehicle-spawn-672",
+        "kind": "vehicle",
+        "x": 337.40625,
+        "y": 477.96875,
+        "name": "Vapid Stanier G2",
+        "type": "Standout vehicle",
+        "description": "Wreck, inside the open shed.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-672.webp"
+    },
+    {
+        "id": "parachuting-061",
+        "kind": "basejump",
+        "x": 565,
+        "y": 440.46875,
+        "name": "Parachute: Washington Beach #3",
+        "type": "Parachuting",
+        "description": "In the crate against the wall.",
+        "screenshot": "screenshots/gta6-parachuting-061.webp"
+    },
+    {
+        "id": "hidden-package-525",
+        "kind": "package",
+        "x": 300.75,
+        "y": 394.125,
+        "name": "Weed (Trailer Bed)",
+        "type": "Hidden package",
+        "description": "In the trailer, on the bed.",
+        "screenshot": "screenshots/gta6-hidden-package-525.webp"
+    },
+    {
+        "id": "yellow-loot-box-1150",
+        "kind": "loot",
+        "x": 470.53125,
+        "y": 503.34375,
+        "name": "Yellow Loot Box (By the Tree)",
+        "type": "Yellow Loot Box",
+        "description": "On the ground, at the foot of the big tree.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1150.webp"
+    },
+    {
+        "id": "hidden-package-526",
+        "kind": "package",
+        "x": 306.71875,
+        "y": 376.03125,
+        "name": "Pills (Boat Crate)",
+        "type": "Hidden package",
+        "description": "In the crate on the boat behind Brooks Boatworks: 3 packs of pills.",
+        "screenshot": "screenshots/gta6-hidden-package-526.webp"
+    },
+    {
+        "id": "hidden-package-527",
+        "kind": "package",
+        "x": 476.3125,
+        "y": 291.84375,
+        "name": "Weed (Car Trunk)",
+        "type": "Hidden package",
+        "description": "Two bags of weed in the trunk of the parked car: shoot the trunk to open it.",
+        "screenshot": "screenshots/gta6-hidden-package-527.webp"
+    },
+    {
+        "id": "random-event-1216",
+        "kind": "event",
+        "x": 473.4375,
+        "y": 565.90625,
+        "name": "Robbed at the ATM",
+        "type": "Random event",
+        "description": "After you use the ATM, a woman asks you for $500. If you give it to her, she pulls a gun and demands the rest.",
+        "screenshot": "screenshots/gta6-random-event-1216.webp"
+    },
+    {
+        "id": "hidden-package-528",
+        "kind": "package",
+        "x": 430.78125,
+        "y": 611.375,
+        "name": "Purple Drank (Cafeteria Counter)",
+        "type": "Hidden package",
+        "description": "Behind the counter in Mariana's Cafeteria.",
+        "screenshot": "screenshots/gta6-hidden-package-528.webp"
+    },
+    {
+        "id": "magazine-180",
+        "kind": "magazine",
+        "x": 509.78125,
+        "y": 452.375,
+        "name": "Body Copy",
+        "type": "Magazine",
+        "description": "Issue \"Pump Action America\", on the magazine rack inside the gas station.",
+        "screenshot": "screenshots/gta6-magazine-180.webp"
+    },
+    {
+        "id": "hidden-package-520",
+        "kind": "package",
+        "x": 429.46875,
+        "y": 611.21875,
+        "name": "Weed and Jewelry (Apartment Table)",
+        "type": "Hidden package",
+        "description": "Top-floor apartment on the right: on the table as you enter.",
+        "screenshot": "screenshots/gta6-hidden-package-520.webp"
+    },
+    {
+        "id": "clothing-pickups-102",
+        "kind": "clothing",
+        "x": 316.375,
+        "y": 713.75,
+        "name": "Scuba Gear",
+        "type": "Clothing Pickups",
+        "description": "Towards the end of the dock, by the lifebuoy.",
+        "screenshot": "screenshots/gta6-clothing-pickups-102.webp"
+    },
+    {
+        "id": "yellow-loot-box-1151",
+        "kind": "loot",
+        "x": 321.375,
+        "y": 363.15625,
+        "name": "Yellow Loot Box (Bridge Support Beam)",
+        "type": "Yellow Loot Box",
+        "description": "Over the side of the bridge railing, on a support beam.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1151.webp"
+    },
+    {
+        "id": "yellow-loot-box-1152",
+        "kind": "loot",
+        "x": 574.25,
+        "y": 484.03125,
+        "name": "Yellow Loot Box (Below the Rooftop Bar)",
+        "type": "Yellow Loot Box",
+        "description": "From the rooftop bar, go north and jump down to the lower roof.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1152.webp"
+    },
+    {
+        "id": "clothing-pickups-094",
+        "kind": "clothing",
+        "x": 418.90625,
+        "y": 292.5625,
+        "name": "Square Glasses",
+        "type": "Clothing Pickups",
+        "description": "At the end of the Missing Persons side mission: win the fight before he reaches the hole, then pick up the glasses.; Missable: Missing Persons",
+        "screenshot": "screenshots/gta6-clothing-pickups-094.webp"
+    },
+    {
+        "id": "random-event-1224",
+        "kind": "event",
+        "x": 425.25,
+        "y": 708.40625,
+        "name": "Woman with a Broken-Down Car",
+        "type": "Random event",
+        "description": "A woman has a broken-down car with a smoking engine and refuses your help.",
+        "screenshot": "screenshots/gta6-random-event-1224.webp"
+    },
+    {
+        "id": "clothing-pickups-095",
+        "kind": "clothing",
+        "x": 393.03125,
+        "y": 675.15625,
+        "name": "Cool Glasses",
+        "type": "Clothing Pickups",
+        "description": "In the loot box at the camp where Cool Dog takes you on his jet ski.",
+        "screenshot": "screenshots/gta6-clothing-pickups-095.webp"
+    },
+    {
+        "id": "clothing-pickups-096",
+        "kind": "clothing",
+        "x": 384.4375,
+        "y": 280.71875,
+        "name": "J & L Baseball Caps",
+        "type": "Clothing Pickups",
+        "description": "Smoke the bong on the table, then look up above the tallest part of the ruin: shoot the see-through block and the two caps drop.",
+        "screenshot": "screenshots/gta6-clothing-pickups-096.webp"
+    },
+    {
+        "id": "vehicle-spawn-665",
+        "kind": "vehicle",
+        "x": 476.96875,
+        "y": 498.5,
+        "name": "Nagasaki SFB 1000",
+        "type": "Standout vehicle",
+        "description": "Two bikes under the bridge, next to a pile of wood.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-665.webp"
+    },
+    {
+        "id": "random-event-1221",
+        "kind": "event",
+        "x": 493.34375,
+        "y": 496.5,
+        "name": "Paranoid Beggar",
+        "type": "Random event",
+        "description": "A beggar asks for money and says he is being followed. He gets shot and leaves a ferry ticket behind.",
+        "screenshot": "screenshots/gta6-random-event-1221.webp"
+    },
+    {
+        "id": "hidden-package-521",
+        "kind": "package",
+        "x": 429.3125,
+        "y": 611.5,
+        "name": "Purple Drank (Green Bathroom)",
+        "type": "Hidden package",
+        "description": "First-floor apartment on the right, in the bathroom.",
+        "screenshot": "screenshots/gta6-hidden-package-521.webp"
+    },
+    {
+        "id": "hidden-package-522",
+        "kind": "package",
+        "x": 428.625,
+        "y": 611.28125,
+        "name": "Weed (Bathroom Sink)",
+        "type": "Hidden package",
+        "description": "First-floor apartment on the left, in the bathroom.",
+        "screenshot": "screenshots/gta6-hidden-package-522.webp"
+    },
+    {
+        "id": "hidden-package-529",
+        "kind": "package",
+        "x": 297.34375,
+        "y": 387.78125,
+        "name": "Pills (La Cascara Motel, Top Floor)",
+        "type": "Hidden package",
+        "description": "On the tables on the top floor, with 9 more packs in the room with the safe.",
+        "screenshot": "screenshots/gta6-hidden-package-529.webp"
+    },
+    {
+        "id": "weapon-spawn-287",
+        "kind": "weapon",
+        "x": 364.96875,
+        "y": 382.59375,
+        "name": "Duke Arms 556 Assault Rifle",
+        "type": "Weapon pickup",
+        "description": "Leaning against the barrels next to the door.",
+        "screenshot": "screenshots/gta6-weapon-spawn-287.webp"
+    },
+    {
+        "id": "hidden-package-523",
+        "kind": "package",
+        "x": 428.25,
+        "y": 611.03125,
+        "name": "Purple Drank (Pink Bathroom)",
+        "type": "Hidden package",
+        "description": "First-floor apartment on the right, in the bathroom.",
+        "screenshot": "screenshots/gta6-hidden-package-523.webp"
+    },
+    {
+        "id": "hidden-package-524",
+        "kind": "package",
+        "x": 427.84375,
+        "y": 610.96875,
+        "name": "Purple Drank (Top-Floor Bathroom)",
+        "type": "Hidden package",
+        "description": "Top-floor apartment on the left, in the bathroom.",
+        "screenshot": "screenshots/gta6-hidden-package-524.webp"
+    },
+    {
+        "id": "yellow-loot-box-1153",
+        "kind": "loot",
+        "x": 493.03125,
+        "y": 503.125,
+        "name": "Yellow Loot Box (Rooftop, by the A/C Unit)",
+        "type": "Yellow Loot Box",
+        "description": "On the roof, next to the A/C unit.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1153.webp"
+    },
+    {
+        "id": "hidden-package-519",
+        "kind": "package",
+        "x": 312.46875,
+        "y": 390.35,
+        "name": "Cash Box (Shoe Store Storage Room)",
+        "type": "Hidden package",
+        "description": "A black cash box on the shelf with the shoe boxes, near the garage door.",
+        "screenshot": "screenshots/gta6-hidden-package-519.webp"
+    },
+    {
+        "id": "random-event-1217",
+        "kind": "event",
+        "x": 307.625,
+        "y": 415.5,
+        "name": "Bag Thief",
+        "type": "Random event",
+        "description": "When you carry a bag, an old man pulls a gun and tells you to hand it over.",
+        "screenshot": "screenshots/gta6-random-event-1217.webp"
+    },
+    {
+        "id": "yellow-loot-box-1146",
+        "kind": "loot",
+        "x": 426.96875,
+        "y": 375.625,
+        "name": "Yellow Loot Box (Next to the Automatic Door)",
+        "type": "Yellow Loot Box",
+        "description": "On the green barrel to the right of the automatic door.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1146.webp"
+    },
+    {
+        "id": "random-event-1222",
+        "kind": "event",
+        "x": 306.3125,
+        "y": 415.03125,
+        "name": "Homeless Woman Car Theft",
+        "type": "Random event",
+        "description": "A homeless woman tries to steal a car: help her for a reputation boost.",
+        "screenshot": "screenshots/gta6-random-event-1222.webp"
+    },
+    {
+        "id": "vehicle-spawn-666",
+        "kind": "vehicle",
+        "x": 295.96875,
+        "y": 492.625,
+        "name": "Maibatsu Caddy '82",
+        "type": "Standout vehicle",
+        "description": "With a Rusty Town livery, parked in the lot.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-666.webp"
+    },
+    {
+        "id": "vehicle-spawn-670",
+        "kind": "vehicle",
+        "x": 314.28125,
+        "y": 404.125,
+        "name": "Benefactor Schafter V12",
+        "type": "Standout vehicle",
+        "description": "Parked in the lot by the main road.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-670.webp"
+    },
+    {
+        "id": "vehicle-spawn-667",
+        "kind": "vehicle",
+        "x": 479.428125,
+        "y": 505.36875,
+        "name": "Walter Crusher",
+        "type": "Standout vehicle",
+        "description": "In the garage of the gas station.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-667.webp"
+    },
+    {
+        "id": "hidden-package-530",
+        "kind": "package",
+        "x": 469.84375,
+        "y": 289.5,
+        "name": "Cash (Ventilation Shaft)",
+        "type": "Hidden package",
+        "description": "At the back of the building: climb up to the ledge and use Focus to spot the vent.",
+        "screenshot": "screenshots/gta6-hidden-package-530.webp"
+    },
+    {
+        "id": "hidden-package-531",
+        "kind": "package",
+        "x": 469.53125,
+        "y": 288.28125,
+        "name": "Weed and Explosives (Open Container)",
+        "type": "Hidden package",
+        "description": "In the open container: weed, ammo, sticky bombs, grenades and a grenade launcher.",
+        "screenshot": "screenshots/gta6-hidden-package-531.webp"
+    },
+    {
+        "id": "random-event-1218",
+        "kind": "event",
+        "x": 484.9375,
+        "y": 517.1875,
+        "name": "Car Thief",
+        "type": "Random event",
+        "description": "When you come back to your car in the parking garage, a man is trying to steal it. Threaten him and he tells you about a car operation on Waxman Island.",
+        "screenshot": "screenshots/gta6-random-event-1218.webp"
+    },
+    {
+        "id": "vehicle-spawn-671",
+        "kind": "vehicle",
+        "x": 385.96875,
+        "y": 347.59375,
+        "name": "Maibatsu Sanchez",
+        "type": "Standout vehicle",
+        "description": "Outside the tunnel, after you deliver the Impaler to Billy and Wyman.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-671.webp"
+    },
+    {
+        "id": "random-event-1223",
+        "kind": "event",
+        "x": 570.5625,
+        "y": 498.78125,
+        "name": "Homeless Woman Car Theft",
+        "type": "Random event",
+        "description": "In the parking garage, a homeless woman tries to steal a car: help her or refuse.",
+        "screenshot": "screenshots/gta6-random-event-1223.webp"
+    },
+    {
+        "id": "vehicle-spawn-668",
+        "kind": "vehicle",
+        "x": 374.875,
+        "y": 423.75,
+        "name": "Lure Predator L35P",
+        "type": "Standout vehicle",
+        "description": "At the marina, with scuba gear on board.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-668.webp"
+    },
+    {
+        "id": "yellow-loot-box-1145",
+        "kind": "loot",
+        "x": 485.375,
+        "y": 514.84375,
+        "name": "Yellow Loot Box (On the Scaffolding)",
+        "type": "Yellow Loot Box",
+        "description": "On the yellow scaffolding, near the blue portable toilet.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1145.webp"
+    },
+    {
+        "id": "weapon-spawn-292",
+        "kind": "weapon",
+        "x": 438.40625,
+        "y": 688.03125,
+        "name": "WCR1 Compact Revolver",
+        "type": "Weapon pickup",
+        "description": "On the couch outside the house.",
+        "screenshot": "screenshots/gta6-weapon-spawn-292.webp"
+    },
+    {
+        "id": "vehicle-spawn-669",
+        "kind": "vehicle",
+        "x": 481.3125,
+        "y": 587.1875,
+        "name": "Pegassi Speeder",
+        "type": "Standout vehicle",
+        "description": "Moored at the pier, at the 9th berth on the right.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-669.webp"
+    },
+    {
+        "id": "yellow-loot-box-1147",
+        "kind": "loot",
+        "x": 441.0625,
+        "y": 679.09375,
+        "name": "Yellow Loot Box (Next to the Back Steps)",
+        "type": "Yellow Loot Box",
+        "description": "Behind the house, on the ground next to the back steps. Random contents.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1147.webp"
+    },
+    {
+        "id": "yellow-loot-box-1154",
+        "kind": "loot",
+        "x": 314.90625,
+        "y": 418.21875,
+        "name": "Yellow Loot Box (Billboard)",
+        "type": "Yellow Loot Box",
+        "description": "On the walkway of the billboard.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1154.webp"
+    },
+    {
+        "id": "hidden-package-532",
+        "kind": "package",
+        "x": 280.28125,
+        "y": 495.3125,
+        "name": "Jewelry (Main Bedroom)",
+        "type": "Hidden package",
+        "description": "On the bedside table, on the counter under the TV and on the table next to the armchair.",
+        "screenshot": "screenshots/gta6-hidden-package-532.webp"
+    },
+    {
+        "id": "scoop-container-422",
+        "kind": "scoop",
+        "x": 421.5625,
+        "y": 560.40625,
+        "name": "SCOOP Crate",
+        "type": "Scoop Container",
+        "description": "Under the shelter, in the corner.",
+        "screenshot": "screenshots/gta6-scoop-container-422.webp"
+    },
+    {
+        "id": "weapon-spawn-291",
+        "kind": "weapon",
+        "x": 390.46875,
+        "y": 243.96875,
+        "name": "Molotov Cocktails",
+        "type": "Weapon pickup",
+        "description": "In the red crate, in the south corner past the safe.",
+        "screenshot": "screenshots/gta6-weapon-spawn-291.webp"
+    },
+    {
+        "id": "yellow-loot-box-1155",
+        "kind": "loot",
+        "x": 479.5,
+        "y": 536.875,
+        "name": "Yellow Loot Box (Rooftop Metal Platform)",
+        "type": "Yellow Loot Box",
+        "description": "On the metal platform on the roof, near the folding chair.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1155.webp"
+    },
+    {
+        "id": "scoop-container-426",
+        "kind": "scoop",
+        "x": 483,
+        "y": 482.75,
+        "name": "SCOOP Crate",
+        "type": "Scoop Container",
+        "description": "Inside Unit 8. Climb over the wall of boxes.",
+        "screenshot": "screenshots/gta6-scoop-container-426.webp"
+    },
+    {
+        "id": "scoop-container-423",
+        "kind": "scoop",
+        "x": 468.53125,
+        "y": 291.78125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Next to the other shipping containers, guarded by three people.",
+        "screenshot": "screenshots/gta6-scoop-container-423.webp"
+    },
+    {
+        "id": "scoop-container-424",
+        "kind": "scoop",
+        "x": 461.28125,
+        "y": 485.96875,
+        "name": "SCOOP Crate",
+        "type": "Scoop Container",
+        "description": "Next to the row of dumpsters, against the portable building.",
+        "screenshot": "screenshots/gta6-scoop-container-424.webp"
+    },
+    {
+        "id": "scoop-container-425",
+        "kind": "scoop",
+        "x": 434.53125,
+        "y": 475.40625,
+        "name": "SCOOP Crate",
+        "type": "Scoop Container",
+        "description": "Next to the dumpsters.",
+        "screenshot": "screenshots/gta6-scoop-container-425.webp"
+    },
+    {
+        "id": "clothing-pickups-106",
+        "kind": "clothing",
+        "x": 472.15625,
+        "y": 487.125,
+        "name": "Rico's Tank Tops",
+        "type": "Clothing Pickups",
+        "description": "On sale at Rico's Convenience Store: one tank top for Jason and one for Lucia.",
+        "screenshot": "screenshots/gta6-clothing-pickups-106.webp"
+    },
+    {
+        "id": "hidden-package-533",
+        "kind": "package",
+        "x": 477.53125,
+        "y": 474.40625,
+        "name": "Cash Box (Blessed Food Market)",
+        "type": "Hidden package",
+        "description": "On the desk in the back office.",
+        "screenshot": "screenshots/gta6-hidden-package-533.webp"
+    },
+    {
+        "id": "hidden-package-534",
+        "kind": "package",
+        "x": 473.875,
+        "y": 421.0625,
+        "name": "Cash Box (Brilliant Cuts)",
+        "type": "Hidden package",
+        "description": "In the back office, on top of the filing cabinets.",
+        "screenshot": "screenshots/gta6-hidden-package-534.webp"
+    },
+    {
+        "id": "gym-024",
+        "kind": "leisure",
+        "x": 485.09375,
+        "y": 460.03125,
+        "name": "Weight Bench (La Perle Back Yard)",
+        "type": "Gym",
+        "description": "A weight bench you can use, in the backyard of a house.",
+        "screenshot": "screenshots/gta6-gym-024.webp"
+    },
+    {
+        "id": "hidden-package-536",
+        "kind": "package",
+        "x": 485.9375,
+        "y": 466.75,
+        "name": "Cash Box (Room by the Car Park)",
+        "type": "Hidden package",
+        "description": "Through the door in the car park: on the shelf, next to the dead plant.",
+        "screenshot": "screenshots/gta6-hidden-package-536.webp"
+    },
+    {
+        "id": "hidden-package-535",
+        "kind": "package",
+        "x": 371.90625,
+        "y": 650.53125,
+        "name": "Cocaine (Storage Shed)",
+        "type": "Hidden package",
+        "description": "On the wooden workbench inside the storage shed, next to the digital scale.",
+        "screenshot": "screenshots/gta6-hidden-package-535.webp"
+    },
+    {
+        "id": "hidden-package-539",
+        "kind": "package",
+        "x": 365.46875,
+        "y": 261.125,
+        "name": "Cocaine (Wooden Wreck)",
+        "type": "Hidden package",
+        "description": "Bricks of cocaine in the wooden wreck, underwater.",
+        "screenshot": "screenshots/gta6-hidden-package-539.webp"
+    },
+    {
+        "id": "weapon-spawn-293",
+        "kind": "weapon",
+        "x": 308.34375,
+        "y": 395.6875,
+        "name": "Baseball Bat",
+        "type": "Weapon pickup",
+        "description": "Leaning against the purple trailer, next to the steps.",
+        "screenshot": "screenshots/gta6-weapon-spawn-293.webp"
+    },
+    {
+        "id": "hidden-package-537",
+        "kind": "package",
+        "x": 429.5,
+        "y": 622.15625,
+        "name": "Crystal (Police Evidence Room)",
+        "type": "Hidden package",
+        "description": "Three packs of crystal in the evidence room.",
+        "screenshot": "screenshots/gta6-hidden-package-537.webp"
+    },
+    {
+        "id": "hidden-package-538",
+        "kind": "package",
+        "x": 429.5,
+        "y": 622.375,
+        "name": "Cash Box (Police Evidence Room)",
+        "type": "Hidden package",
+        "description": "On the shelf in the evidence room.",
+        "screenshot": "screenshots/gta6-hidden-package-538.webp"
+    },
+    {
+        "id": "safe-343",
+        "kind": "safe",
+        "x": 311.0625,
+        "y": 416.59375,
+        "name": "Safe (Behind the Counter)",
+        "type": "Safe",
+        "description": "Behind the counter, between the filing cabinets.",
+        "screenshot": "screenshots/gta6-safe-343.webp"
+    },
+    {
+        "id": "hidden-package-540",
+        "kind": "package",
+        "x": 401.5625,
+        "y": 640.15625,
+        "name": "Weed (Red Bucket)",
+        "type": "Hidden package",
+        "description": "Two packs of weed under the red bucket.",
+        "screenshot": null
+    },
+    {
+        "id": "yellow-loot-box-1156",
+        "kind": "loot",
+        "x": 569.1875,
+        "y": 508.1875,
+        "name": "Yellow Loot Box (Motel Second Floor)",
+        "type": "Yellow Loot Box",
+        "description": "On the second floor, outside next to the door.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1156.webp"
+    },
+    {
+        "id": "yellow-loot-box-1157",
+        "kind": "loot",
+        "x": 496.6875,
+        "y": 496.75,
+        "name": "Yellow Loot Box (Rooftop Ledge)",
+        "type": "Yellow Loot Box",
+        "description": "Parachute down from the roof of the building to the south.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1157.webp"
+    },
+    {
+        "id": "scoop-container-427",
+        "kind": "scoop",
+        "x": 386.65625,
+        "y": 297.8125,
+        "name": "SCOOP Crate (Outside the Office)",
+        "type": "Scoop Container",
+        "description": "Upstairs, outside the office. Contents are random.",
+        "screenshot": "screenshots/gta6-scoop-container-427.webp"
+    },
+    {
+        "id": "yellow-loot-box-1158",
+        "kind": "loot",
+        "x": 244.5625,
+        "y": 435.9375,
+        "name": "Yellow Loot Box (Red Bins)",
+        "type": "Yellow Loot Box",
+        "description": "On top of the red bins, under the large tank.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1158.webp"
     }
 ]

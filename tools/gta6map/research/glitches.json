@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-23",
+  "last_checked": "2026-12-24",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -150,6 +150,11 @@
     "date": "2026-12-23",
     "searches": 8,
     "result": "No update after 01.003.001 (8 December); trackers and news sites list nothing newer. God-mode trick at the Vice Beach drone van: guides still describe it as working after that patch, no hotfix reported. Ladder variant of the stash-bag doubling: reports from 18-19 December say it works on 01.003.001, no fix reported. Hand Over Bag trick: summaries still conflict (the 'patched' reports are about the older drop-and-pick-up duplication), no fix reported. Advanced Tracker bypass and Donnie's payment: nothing newer than November. No new located bug or secret with two sources: the hidden message in a Circoloco Records song is still unsolved and has no place. Map data: GTADB introduced the tags property, park, abandoned, statepark and naturalfeature - parks and named complex grounds go to the sights layer, state parks to nature."
+   },
+   {
+    "date": "2026-12-24",
+    "searches": 7,
+    "result": "No update after 01.003.001 (8 December). God-mode trick at the Vice Beach drone van: guides still describe it as working after that patch, nothing newer. Ladder variant of the stash-bag doubling: last confirmations are from 18-19 December, no fix reported. Hand Over Bag trick, Advanced Tracker bypass, Donnie's payment: nothing new. RockstarINTEL's 'infinite plane glitch' is still a single source and its place is given only in a picture - not added. No new located bug or secret with two sources. Map data: GTADB turned Mile Zero Air Station into a district label and added its own Sweetbay Inn point, so five guide cars changed their anchor; the Banshee and the Valkyrie are tied by hand to their community pins, the APC stays by the tanks, the 015A and the Buzzard now sit on the centre of the base as approximate, and the Cargobob guide pin merged into the community Cargobob pin."
    }
   ]
  },

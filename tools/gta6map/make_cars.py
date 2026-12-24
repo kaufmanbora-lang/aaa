@@ -113,6 +113,8 @@ MAN = {
     ('s', 11): at(1700, -1400, 'парковка за Dalton Island Club', 1),
     ('s', 19): at(520, 2640, 'причалы Leaf Links Country Club', 1),
     ('s', 23): at(-7120, 540, 'богатый район на севере Capri', 1),
+    # GTADB's own "Sweetbay Inn" point is unconfirmed and 470 m from the community pin whose screenshot shows the car
+    ('s', 24): {'merge': 'o-vehicle-spawn-283', 'x': -6954, 'y': 596, 'where': 'Sweetbay Inn, East Buckley Dr, Capri', 'ap': 0},
     ('s', 25): {'x': 1731, 'y': 740, 'where': 'многоэтажная парковка на Fig Street, Ocean Beach', 'ap': 1, 'nomerge': 1},
     ('s', 27): A('Shore Dr - A', ap=1, where='парковка у пляжа вдоль Shore Drive'),
     ('s', 43): None, ('s', 45): None, ('s', 36): None, ('s', 35): None, ('s', 18): None,
@@ -148,7 +150,11 @@ MAN = {
     ('r2', 8): None, ('r2', 9): None, ('r6', 20): None, ('r6', 21): None,          # "Flamingo Island": no guide says where on the map
     ('r6', 14): A('Mariana County Airfield', where='ангары аэродрома Mariana County Airfield'),
     ('r6', 22): A('Ambrosia Medical Center Helipad', ap=1, where='вертолётная площадка на севере Ambrosia'),
-    ('r6', 34): A('Mile Zero Air Station', dx=-30, dy=-45, where='южная часть базы Mile Zero Air Station'),
+    ('r6', 34): A('Mile Zero Air Station', ap=1, dx=-30, dy=-45, where='южная часть базы Mile Zero Air Station'),
+    # "Mile Zero Air Station" became a district label, so plain entries now land on the centre of the base: the APC stays by the
+    # tanks it is parked in front of, the Valkyrie stays with the community pin of the same helicopter
+    ('r4', 0): at(-6954, -6416, 'южная часть базы Mile Zero Air Station', 1),
+    ('r4', 3): {'merge': 'o-vehicle-spawn-389', 'x': -6825, 'y': -6365, 'where': 'Mile Zero Air Station', 'ap': 0},
     ('c', 8): at(-1406, 2925, 'особняк в Belville', 1),
     # matched by district only: the district label is the centre of GTADB's landmarks there and drifts as landmarks are added
     ('r3', 5): {'merge': 'o-vehicle-spawn-292', 'x': 55, 'y': 3375, 'where': 'Waning Sands', 'ap': 0},
