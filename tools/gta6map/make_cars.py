@@ -163,6 +163,8 @@ MAN = {
     ('r4', 20): {'merge': 'i1091154', 'x': -4712, 'y': -3000, 'where': 'Watson Bay', 'ap': 0},
     # "airstrip at Wild Hog Point": the cape became a district label, and a district alone is too vague for a pin
     ('r5', 2): at(-7335, 3252, 'Wild Hog Airfield', 1),
+    # the container with the bike is a community pin; "Draper Island" alone resolves to the middle of the island, 150 m away
+    ('r5', 27): {'merge': 'o-standout-vehicle-293', 'x': -7311, 'y': 5185, 'where': 'доки Draper Island', 'ap': 0},
 }
 R_LIST = {'randy': ('veh_randy', 'Заказ Рэнди'), 'moses': ('veh_moses', 'Заказ Мозеса'), 'wyman': ('veh_randy', 'Заказ Уаймана (остов для восстановления)'),
           'reward': ('veh_standout', 'Бесплатная / наградная машина'), 'container': ('veh_standout', 'Машина в контейнере'),

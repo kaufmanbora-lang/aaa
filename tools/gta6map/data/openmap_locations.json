@@ -114079,5 +114079,85 @@
         "type": "Yellow Loot Box",
         "description": "On top of the red bins, under the large tank.",
         "screenshot": "screenshots/gta6-yellow-loot-box-1158.webp"
+    },
+    {
+        "id": "gym-025",
+        "kind": "leisure",
+        "x": 442.303125,
+        "y": 696.1,
+        "name": "Stationary Bike (Under the House)",
+        "type": "Gym",
+        "description": "Cardio only: a stationary bike under the house.",
+        "screenshot": "screenshots/gta6-gym-025.webp"
+    },
+    {
+        "id": "parking-garage-038",
+        "kind": "transport",
+        "x": 558.0625,
+        "y": 500.03125,
+        "name": "Vice City Parking Department (Police Headquarters)",
+        "type": "Parking Garage",
+        "description": "Parking garage with 4 floors. Stunt jump on the roof.",
+        "screenshot": "screenshots/gta6-parking-garage-038.webp"
+    },
+    {
+        "id": "parking-garage-041",
+        "kind": "transport",
+        "x": 557.5,
+        "y": 496.875,
+        "name": "Cruda y Asi Parking Garage",
+        "type": "Parking Garage",
+        "description": "Covered parking garage with 2 levels. Stunt jump on the roof.",
+        "screenshot": "screenshots/gta6-parking-garage-041.webp"
+    },
+    {
+        "id": "gym-026",
+        "kind": "leisure",
+        "x": 530.25,
+        "y": 470.5,
+        "name": "Stationary Bike (Garage)",
+        "type": "Gym",
+        "description": "Cardio only: a stationary bike in the garage. Break open the garage door to get in.",
+        "screenshot": "screenshots/gta6-gym-026.webp"
+    },
+    {
+        "id": "parking-garage-042",
+        "kind": "transport",
+        "x": 485.125,
+        "y": 517.1875,
+        "name": "Plus Parking",
+        "type": "Parking Garage",
+        "description": "Covered parking garage, tight and narrow.",
+        "screenshot": "screenshots/gta6-parking-garage-042.webp"
+    },
+    {
+        "id": "parking-garage-040",
+        "kind": "transport",
+        "x": 504.75,
+        "y": 549.9375,
+        "name": "Monezza Heights Parking Garage",
+        "type": "Parking Garage",
+        "description": "Multi-storey parking garage. Stairs inside lead to the top level.",
+        "screenshot": "screenshots/gta6-parking-garage-040.webp"
+    },
+    {
+        "id": "clothing-pickups-107",
+        "kind": "clothing",
+        "x": 492.5625,
+        "y": 360.78125,
+        "name": "Pollo Diablo Cap",
+        "type": "Clothing Pickups",
+        "description": "Knock out the woman asking for cheese at the drive-thru, then go inside: the manager gives you the cap.",
+        "screenshot": "screenshots/gta6-clothing-pickups-107.webp"
+    },
+    {
+        "id": "parking-garage-039",
+        "kind": "transport",
+        "x": 557.65625,
+        "y": 429.375,
+        "name": "Aichi Condominiums Parking Garage",
+        "type": "Parking Garage",
+        "description": "Multi-storey parking garage with an elevator.",
+        "screenshot": "screenshots/gta6-parking-garage-039.webp"
     }
 ]
