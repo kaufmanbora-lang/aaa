@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-28",
+  "last_checked": "2026-12-29",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -160,6 +160,11 @@
     "date": "2026-12-28",
     "searches": 6,
     "result": "One run for 25-28 December (the session was offline for three days). No update after 01.003.001 (8 December): Rockstar's latest dated entry is still 8 December. God-mode trick at the Vice Beach drone van: guides still list it as working, no hotfix reported. Ladder variant of the stash-bag doubling: last confirmations are from 17-19 December, no fix reported. Hand Over Bag trick and Advanced Tracker bypass: nothing new. Hidden radio message: still unsolved, no place. The radio-tower secret with a hidden cutscene is the Badger R&D Tower questline, already on the map from the community. No new located bug or secret with two sources. Map data: the Draper Island Sovereign guide entry is tied by hand to its community pin."
+   },
+   {
+    "date": "2026-12-29",
+    "searches": 3,
+    "result": "No update after 01.003.001 (8 December): Rockstar's latest dated entry is still 8 December. Nothing new on the god-mode trick, the stash-bag tricks or the tracker bypass - no fix reported, no fresh confirmation either. No new located bug or secret: the egg thrown from a radio mast and the Undead Nightmare garage from this week's lists are already on the map from the community."
    }
   ]
  },
