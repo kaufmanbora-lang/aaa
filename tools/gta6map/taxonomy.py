@@ -244,7 +244,7 @@ TAG_RU = {      # GTADB tag (without the leading '#') -> label
     'fence': 'скупщик', 'guns': 'оружейный', 'food': 'еда', 'vendor': 'торговец', 'tennis': 'теннис',
     'metro': 'метро', 'safehouse': 'убежище', 'racetrack': 'гоночная трасса', 'modshop': 'тюнинг',
     'police': 'полиция', 'hospital': 'больница', 'bar': 'бар', 'electronics': 'электроника',
-    'shoes': 'обувь', 'stripclub': 'стрип-клуб', 'nightclub': 'ночной клуб', "pay'n'spray": "Pay 'n' Spray",
+    'shoes': 'обувь', 'flowers': 'цветы', 'stripclub': 'стрип-клуб', 'nightclub': 'ночной клуб', "pay'n'spray": "Pay 'n' Spray",
     'paynspray': "Pay 'n' Spray",
     'jail': 'тюрьма', 'prison': 'тюрьма', 'fastfood': 'фастфуд', 'tattoos': 'тату', 'drinks': 'напитки', 'blimp': 'дирижабль',
     'carwash': 'автомойка', 'airbase': 'авиабаза', 'ferriswheel': 'колесо обозрения',

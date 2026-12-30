@@ -129,7 +129,7 @@ LM_SIGHT = {'landmark', 'landmarks', 'leisure', 'public', 'government', 'point-o
 LM_TRANSIT = {'bus', 'train', 'metro', 'metromover', 'ferry'}
 LM_SHOP = {'retail', 'restaurant', 'supermarket', 'bank', 'bar', 'bargain', 'beer', 'bikeshop', 'carwash', 'casual', 'clothes',
            'clothing', 'convenience', 'curiosities', 'curiosity', 'deli', 'delit', 'diamonds', 'drinks', 'drivethru', 'electronics', 'fastfood',
-           'fence', 'food', 'formal', 'garage', 'gas', 'guns', 'gym', 'hair', 'ice', 'jewelry', 'jewels', 'juice', 'liquor', 'loans',
+           'fence', 'flowers', 'food', 'formal', 'garage', 'gas', 'guns', 'gym', 'hair', 'ice', 'jewelry', 'jewels', 'juice', 'liquor', 'loans',
            'modshop', 'nightclub', 'pawn', "pay'n'spray", 'paynspray', 'pharmacy', 'service', 'shoes', 'souvenirs', 'sportswear',
            'streetfood', 'streetwear', 'stripclub', 'tattoos', 'thrift', 'vendor'}
 LM_REST = {'enterable', 'events', 'hotel', 'transportation', 'natural', 'statepark', 'naturalfeature', 'property', 'abandoned', 'industrial', 'utilities', 'utility', 'storage', 'construction', 'agriculture',
@@ -756,12 +756,20 @@ if os.path.exists(gp):
     patch = (GJ.get('patches') or [{}])[-1]
     patch_txt = f"{patch.get('version', '')} от {patch.get('date', '')}".strip(' от')
     ANCH = [('apollo aggregates', 'Vapid Rumpo', None), ('donnie', "Donnie's Trailer", None), ('leonida auto world', 'Randy', 'contact'), ("tyrone's apartment", 'Tyrone', 'contact'),
-            ('top fun drones - vice beach', 'Top Fun Drones - St. Vitus Medical Center', 'drone')]
+            ('top fun drones - vice beach', 'Top Fun Drones - St. Vitus Medical Center', 'drone'),
+            # 'id:<pin id>' anchors a bug to a GTADB place or a community pin; if that pin disappears the bug moves to the unpinned list
+            ('center of praise', 'id:L303', None), ('weapon stash (armoury room)', 'id:o-weapon-spawn-246', None),
+            ('swamp car trunk stash', 'id:o-hidden-package-046', None)]
 
     def anchor(text):
         low = text.lower()
         for kw, nm, cat in ANCH:
             if kw in low:
+                if nm.startswith('id:'):
+                    hit = next((q for q in markers + om_markers + ign_markers if q['id'] == nm[3:] and not q.get('_drop')), None)
+                    if hit:
+                        return hit
+                    continue
                 for q in ign_markers:
                     if nm.lower() in q['n'].lower() and (cat is None or q['c'] == cat):
                         return q
@@ -773,7 +781,10 @@ if os.path.exists(gp):
     GK = {'money': 'Денежный глитч', 'duplication': 'Дюп', 'out_of_bounds': 'Выход за карту', 'safe_spot': 'Безопасная точка',
           'infinite': 'Бесконечный ресурс', 'physics': 'Физика', 'interior': 'Закрытый интерьер', 'other': 'Баг',
           'tracker': 'Обход трекера', 'godmode': 'Неуязвимость'}
-    GN = [('god mode', 'Неуязвимость (God Mode) у фургона Top Fun Drones'), ('hand over bag', 'Денежный трюк: дважды передать сумку из укрытия'), ('stash bag duplication', 'Дюп сумки с добычей (Stash Bag)'), ('advanced tracker bypass', 'Обход красного трекера: Jason едет за Lucia'), ('character-switch', 'Глитч Apollo Aggregates: смена персонажа'), ('van drive', 'Глитч Apollo Aggregates: уехать на фургоне'),
+    GN = [('church trucks', 'Добыча в пикапах у церкви появляется заново'),      # the first keyword found in the English name wins
+          ('weapons warehouse', 'Склад с оружием в Bluegrass: вход через смену героя'),
+          ('cottonmouth lake', 'Кокаин в багажнике брошенной машины появляется заново'),
+          ('god mode', 'Неуязвимость (God Mode) у фургона Top Fun Drones'), ('hand over bag', 'Денежный трюк: дважды передать сумку из укрытия'), ('stash bag duplication', 'Дюп сумки с добычей (Stash Bag)'), ('advanced tracker bypass', 'Обход красного трекера: Jason едет за Lucia'), ('character-switch', 'Глитч Apollo Aggregates: смена персонажа'), ('van drive', 'Глитч Apollo Aggregates: уехать на фургоне'),
           ('save and reload', 'Денежный глитч Apollo Aggregates: сохранение и загрузка'),
           ("donnie's payment", 'Баг: плата Донни не появляется у трейлера')]
 
@@ -797,12 +808,15 @@ if os.path.exists(gp):
         if it.get('last_confirmed'):
             facts.append(['Последняя проверка', str(it['last_confirmed'])])
         ang = i * 2.1
+        rad = it.get('offset_m') or 16 + 9 * (i // 3)      # the pin stands beside its anchor, not on top of it
         glitch_markers.append({
             'id': f'xg{i}', 'c': 'glitch', 'n': glitch_name(it['name']), 'r': 4 if it.get('verified') else 2,
-            'x': round(a['x'] + (16 + 9 * (i // 3)) * math.cos(ang)), 'y': round(a['y'] + (16 + 9 * (i // 3)) * math.sin(ang)), 't': it.get('desc_ru'),
+            'x': round(a['x'] + rad * math.cos(ang)), 'y': round(a['y'] + rad * math.sin(ang)), 't': it.get('desc_ru'),
             'f': facts, 'u': links, 's': ['web'], 'v': 3 if it.get('verified') else 1, 'sub': GK.get(it.get('kind'), 'Баг'),
             '_gst': st,
         })
+        if it.get('approx'):
+            glitch_markers[-1]['ap'] = 1
     print('glitches placed:', len(glitch_markers), 'unplaced:', len(glitch_unplaced))
 
 # ----------------------------------------------------------------------------- "what you need" chips

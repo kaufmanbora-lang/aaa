@@ -13,13 +13,13 @@
    "headline_only": "only a video title or one-line mention was found"
   },
   "verified_rule": "items[]: true only if at least two independent sources describe the same glitch at the same place. unplaced[]: true if at least two independent sources describe the same mechanism (there is no fixed place to match).",
-  "extra_fields": "Beyond the requested shape, each entry also carries status_basis, version, patched_in and notes. unplaced[] holds glitches with no fixed map location (or whose location was not found); it uses the same fields.",
+  "extra_fields": "Beyond the requested shape, each entry also carries status_basis, version, patched_in and notes. unplaced[] holds glitches with no fixed map location (or whose location was not found); it uses the same fields. Optional: offset_m (distance in metres between the pin and the place it is anchored to) and approx (true = the place itself is an inference, the card says 'approximate place').",
   "coverage_gaps": [
    "No place-tied out-of-bounds, wall-breach, police safe-spot, infinite ammo/health, physics-launch or broken-interior spot was found in any search. The only out-of-bounds technique found (phone clip) works anywhere there is a tight gap.",
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-29",
+  "last_checked": "2026-12-30",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -165,6 +165,11 @@
     "date": "2026-12-29",
     "searches": 3,
     "result": "No update after 01.003.001 (8 December): Rockstar's latest dated entry is still 8 December. Nothing new on the god-mode trick, the stash-bag tricks or the tracker bypass - no fix reported, no fresh confirmation either. No new located bug or secret: the egg thrown from a radio mast and the Undead Nightmare garage from this week's lists are already on the map from the community."
+   },
+   {
+    "date": "2026-12-30",
+    "searches": 7,
+    "result": "No update after 01.003.001 (8 December). Nothing new on the god-mode trick, the stash-bag tricks or the tracker bypass - no fix reported. Three located finds from mid-December that earlier checks had missed, each described by several outlets, were added: loot cases in pickup trucks by the Port Gellhorn church that refill after driving away (16 December; working); a weapons warehouse in Bluegrass whose doors open after switching characters (15-19 December; working, place approximate - pinned to the community map's armoury-room pin); cocaine that respawns in the trunk of the swamp wreck at Cottonmouth Lake (reports conflict; unclear, place approximate - pinned to the community map's swamp-car pin). The build can now anchor a bug to a GTADB place or a community pin by id. Map data: GTADB tag 'flowers' added to the shop rules; the two aircraft pins on Mile Zero Air Station moved 150 m with the base's label (still approximate)."
    }
   ]
  },
@@ -539,6 +544,86 @@
    "verified": true,
    "desc_ru": "Неуязвимость без чит-кодов. У фургона гонок дронов Top Fun Drones в Vice Beach (район Washington Beach) начните гонку и прервите анимацию старта так, чтобы в этот момент героя толкнул прохожий, — после этого персонаж не получает урона. Ограничения: колесо оружия не открывается (остаётся только оружие в руках), а награбленное в этом режиме нельзя продать. Чтобы выключить, закажите ремонт на заправке — игра вернёт к гонке дронов, выйдите из неё. Гайды советуют именно этот фургон. По сообщениям GamePro и Power Up Gaming, в этом режиме прохожие не сообщают об ограблении и полиция не приезжает — так грабят даже банковские хранилища в Vice City. После патча 01.003.001 (8 декабря) несколько гайдов пишут, что способ перепроверен и работает; одно издание 9 декабря сообщало, что у части игроков он не получается. Перед попыткой сохранитесь вручную. Метка стоит у точки гонок дронов Vice Beach.",
    "notes": "Added 2026-12-12 from search-result summaries (Beebom, PlayDay, Rosenberry Rooms; a Portuguese guide at criticalhits.com.br repeats it); no page was opened. Beebom's own test predates 01.003.001. Rosenberry Rooms says it was re-confirmed after 8 December; PlayDay (9 December) reports conflicting results after that update - hence 'unclear'. The pin is anchored to the map's Vice Beach drone-race point (the open map files that hub under the district Vice Beach; GTADB places the neighbouring Vice Regal Hotel in Washington Beach); the van itself may stand some tens of metres away. 2026-12-13: status moved from 'unclear' to 'working' - GTABase and Rosenberry Rooms both state it was confirmed after the 8 December patch, Power Up Gaming published a how-to on 10 December and GamePro describes it as a money method 'after the current patch'; PlayDay's 9 December caveat (conflicting reports) is kept in the description. Still search-result summaries only."
+  },
+  {
+   "name": "Loot cases in pickup trucks refill - church trucks lot, Port Gellhorn",
+   "kind": "money",
+   "region": "Port Gellhorn",
+   "area": "I-404, Port Gellhorn",
+   "landmark": "Port Gellhorn Center of Praise & Purpose (the church by I-404; GTADB place L303) - the parking lot beside it",
+   "spot": "Pickup trucks parked in the lot beside the church; loot cases lie in the truck beds.",
+   "steps": "Take the loot cases from the truck beds, drive away from the parking lot until the trucks are out of sight, then come back: the cases are reported to have refilled. Between 0 and 3 trucks carry cases; if none does, guides suggest making a save and loading it.",
+   "gives": "Repeatable loot that still has to be sold to a fence. One report claims a player combined it with the stash-bag trick for more than $200,000 - anecdotal.",
+   "status": "working",
+   "status_basis": "post_patch_reports",
+   "last_confirmed": "2026-12-16",
+   "version": "01.003.001",
+   "patched_in": null,
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-loot-glitch-location-port-gellhorn-church-trucks/",
+    "https://powerupgaming.co.uk/2026/12/16/gta-6-players-discover-repeatable-loot-glitches/",
+    "https://www.notebookcheck.net/GTA-6-Rockstar-patches-money-glitch-players-immediately-find-two-new-ones.1480578.0.html"
+   ],
+   "verified": true,
+   "offset_m": 18,
+   "desc_ru": "Найден 16 декабря, уже после патча 01.003.001. На парковке рядом с церковью Port Gellhorn Center of Praise & Purpose в кузовах пикапов иногда лежат кейсы с добычей. Заберите их, отъезжайте, пока пикапы не скроются из виду, и возвращайтесь: по сообщениям игроков, кейсы появляются снова. Пикапов с добычей бывает от 0 до 3; если нет ни одного, гайды советуют сохраниться и загрузить сохранение. Добычу, как обычно, нужно сдать скупщику. Один игрок писал, что вместе с трюком с сумкой собрал так больше $200,000, но это никем не проверено. Rockstar может закрыть баг любым патчем. Метка стоит у церкви: сами пикапы ищите на парковке рядом.",
+   "notes": "Added 2026-12-30 from search-result summaries (games.gg, Power Up Gaming 16 December, Notebookcheck); no page was opened. The sources call the church 'Gellhorn Center of Praise & Purpose'; GTADB and the IGN stunt jump name it 'Port Gellhorn Center of Praise & Purpose'. The pin stands 18 m from the GTADB place; which side of the church the lot is on was not stated. Found after 01.003.001 and no update has shipped since, hence 'working'."
+  },
+  {
+   "name": "Weapons warehouse behind closed blue doors - Bluegrass (character-switch entry)",
+   "kind": "interior",
+   "region": "Bluegrass, South Vice-Dale County",
+   "area": "Bluegrass",
+   "landmark": "A construction site under a railroad bridge in Bluegrass, south-west of Vice City International Airport and north of Hamlet Correctional Institution. Pinned to the community map's 'Weapon Stash (armoury room)' pin in Bluegrass, which by its description looks like the same building.",
+   "spot": "The large blue sliding doors of the warehouse.",
+   "steps": "Stand at the blue doors and switch between Jason and Lucia; after several attempts the doors are reported to open. Character switching is limited during Chapter 4, so one guide advises opening it before then.",
+   "gives": "Body armor, pistols, SMGs, rifles and grenades for free. Several outlets say the weapons respawn daily; one outlet calls them 'modded' - not corroborated.",
+   "status": "working",
+   "status_basis": "post_patch_reports",
+   "last_confirmed": "2026-12-19",
+   "version": "01.003.001",
+   "patched_in": null,
+   "sources": [
+    "https://powerupgaming.co.uk/2026/12/19/gta-6-glitch-enter-warehouse-full-of-weapons/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/",
+    "https://gaminghq.eu/2026/12/15/gta-6-hidden-weapons-warehouse/",
+    "https://www.techjuice.pk/secret-warehouse-in-gta-6-gives-players-free-modded-weapons-tactical-gear/",
+    "https://criticalhits.com.br/games/gta-6-esconde-um-deposito-secreto-com-armas-e-equipamentos/",
+    "https://www.gamingdeputy.com/france/gta-6-entrepot-secret-bluegrass/"
+   ],
+   "verified": true,
+   "offset_m": 18,
+   "approx": true,
+   "desc_ru": "Секретный склад с оружием в Bluegrass, на юге округа Vice-Dale. По описаниям гайдов он стоит на стройплощадке под железнодорожным мостом, к юго-западу от аэропорта VCIA и к северу от тюрьмы Hamlet Correctional Institution. Большие синие раздвижные ворота закрыты. По сообщениям, если встать у них и несколько раз переключиться между Jason и Lucia, ворота открываются. Внутри лежат бронежилеты, пистолеты, пистолеты-пулемёты, винтовки и гранаты; несколько изданий пишут, что оружие появляется заново раз в сутки. В главе 4 переключение героев ограничено, поэтому один гайд советует открыть склад раньше. О складе писали с 15 по 19 декабря, уже после патча 01.003.001; Rockstar может закрыть вход любым патчем. Место примерное: метка стоит у оружейной комнаты, которую карта сообщества отмечает в Bluegrass. По описанию (бронежилет, оружие, пистолеты) это, по-видимому, тот же склад, но в текстах изданий точной точки нет.",
+   "notes": "Added 2026-12-30 from search-result summaries (Power Up Gaming 19 December, games.gg, gaminghq.eu 15 December, TechJuice, Critical Hits, Gaming Deputy); no page was opened. All place it in Bluegrass at a construction site under a railroad bridge; one adds 'south-west of VCIA and north of Hamlet Correctional Institution'. The exact spot is shown only on a picture in one guide. The pin is an inference: Open GTA 6 Map has 'Weapon Stash (armoury room)' in Bluegrass (body armour, a cache of weapons, pistols, a weapon bench) beside the rail line, with an excavator puzzle 90 m away - hence 'approx'. The character-switch entry is described by one guide in detail; the others only say a glitch opens the building."
+  },
+  {
+   "name": "Cocaine in the trunk of the swamp wreck respawns - Cottonmouth Lake",
+   "kind": "money",
+   "region": "Grassrivers, south of Hamlet",
+   "area": "Cottonmouth Lake, Mariana County",
+   "landmark": "A rusted abandoned car in the swamp around Cottonmouth Lake. Pinned to the community map's 'Swamp Car Trunk Stash' pin by the lake.",
+   "spot": "The trunk of the wreck.",
+   "steps": "Take the cocaine packages from the trunk, then either load them into your own vehicle, drive a short way off and return, or walk well into the trees and come back; the trunk is reported to refill. Reports conflict: Notebookcheck says the packages stop respawning once you leave the area entirely, and some players find the trunk will not open on a later visit.",
+   "gives": "Three cocaine packages per trunk according to guides. Reported fence prices differ: $1,200 per package (about $3,600 a trunk) in one guide, $400 per bag ($1,200 a trunk) in another. Alligators live in the swamp.",
+   "status": "unclear",
+   "status_basis": "mixed_reports",
+   "last_confirmed": null,
+   "version": "01.003.001",
+   "patched_in": null,
+   "sources": [
+    "https://www.gtaboom.com/how-to-farm-respawning-cocaine-from-the-swamp-car-near-cottonmouth-in-gta-6-4c22",
+    "https://www.notebookcheck.net/GTA-6-Rockstar-patches-money-glitch-players-immediately-find-two-new-ones.1480578.0.html",
+    "https://guided.news/en/guides/gta-6-cottonmouth-lake-wreck-loot/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-cottonmouth-lake-money-glitch-trailer-safe-code/",
+    "https://www.iggm.com/news/gta-6-cottonmouth-lake-unlimited-money-glitch",
+    "https://bloxodes.com/articles/gta-6-cottonmouth-lake-abandoned-car"
+   ],
+   "verified": true,
+   "offset_m": 18,
+   "approx": true,
+   "desc_ru": "В болоте у озера Cottonmouth Lake (Grassrivers, к югу от Hamlet) стоит ржавая брошенная машина. По описаниям гайдов, в её багажнике лежат три пакета кокаина, и игроки сообщают, что пакеты появляются заново. Одни советуют переложить их в свой транспорт, немного отъехать и вернуться, другие советуют уйти в лес и вернуться. Данные расходятся: Notebookcheck пишет, что пакеты перестают появляться, если совсем покинуть район, а у части игроков багажник при следующем визите не открывается. Один отчёт говорит, что после патча 8 декабря способ ещё работал. Цену у скупщика тоже называют разную: от $400 до $1,200 за пакет. Осторожно: в болоте аллигаторы. Место примерное: метка стоит у брошенной машины с тайником в багажнике, которую карта сообщества отмечает у озера; гайды описывают место по-разному.",
+   "notes": "Added 2026-12-30 from search-result summaries (GTABoom, Notebookcheck, guided.news, games.gg, IGGM, Bloxodes, EZG); no page was opened. Guides disagree on where the wreck is ('roughly north-east of the settlement' against 'south-east of Gullet Marsh and west of Shoeless Keys'), on the reset method and on the payout; some reports describe failed respawns - hence 'unclear'. The pin is an inference: Open GTA 6 Map has 'Swamp Car Trunk Stash' (trunk of an abandoned car in the swamp: ammo, a hunting rifle and bags of drugs) about 320 m from GTADB's Cottonmouth Lake point - hence 'approx'."
   }
  ],
  "unplaced": [
