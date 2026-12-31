@@ -5168,33 +5168,6 @@
   "f": []
  },
  {
-  "merge_any": "o-vehicle-spawn-029",
-  "n": "Grotti RSX",
-  "c": "veh_standout",
-  "u": [
-   [
-    "gtabay.com",
-    "https://gtabay.com/en/guides/gta-6-rare-cars-locations"
-   ],
-   [
-    "games.gg",
-    "https://games.gg/grand-theft-auto-vi/guides/rare-car-locations-grand-theft-auto-6-three-finds/"
-   ],
-   [
-    "tech.yahoo.com",
-    "https://tech.yahoo.com/gaming/articles/dont-steal-another-gta-6-162152473.html"
-   ]
-  ],
-  "v": 2,
-  "fldm": {
-   "Access": "Key Cloner",
-   "Security": "Alarmed",
-   "Tracker": "Advanced",
-   "Cost to Register": "$40,650"
-  },
-  "f": []
- },
- {
   "merge_any": "o-standout-vehicle-115",
   "n": "Pegassi Splattered Vitello",
   "c": "veh_standout",

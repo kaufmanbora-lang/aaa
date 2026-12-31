@@ -43542,16 +43542,6 @@
         "screenshot": "screenshots/gta6-card-los-santos-pounders-009.webp"
     },
     {
-        "id": "card-liberty-city-wrath-008",
-        "kind": "card",
-        "x": 501.25,
-        "y": 441.1875,
-        "name": "Liberty City Wrath card: Atonga Alaatatoa (Standard)",
-        "type": "Liberty City Wrath card",
-        "description": "Star Rookie card.",
-        "screenshot": "screenshots/gta6-card-liberty-city-wrath-008.webp"
-    },
-    {
         "id": "hidden-package-052",
         "kind": "package",
         "x": 306.5625,
@@ -43974,8 +43964,8 @@
     {
         "id": "card-legends-of-ratface-009",
         "kind": "card",
-        "x": 478.71875,
-        "y": 463.5625,
+        "x": 478,
+        "y": 465.84375,
         "name": "Legends of Ratface card: Captain Kreuks (Blue)",
         "type": "Legends Of Ratface card",
         "description": "On the rooftop of the multistorey building, on the wall in the north-east corner (a radio is playing music there).",
@@ -45202,16 +45192,6 @@
         "screenshot": "screenshots/gta6-card-los-santos-panic-010.webp"
     },
     {
-        "id": "card-legends-of-ratface-011",
-        "kind": "card",
-        "x": 485.9375,
-        "y": 458.40625,
-        "name": "Legends of Ratface card: Wokester",
-        "type": "Legends Of Ratface card",
-        "description": "In the garage (break in), in a container.",
-        "screenshot": "screenshots/gta6-card-legends-of-ratface-011.webp"
-    },
-    {
         "id": "random-event-124",
         "kind": "event",
         "x": 312.46875,
@@ -45708,7 +45688,7 @@
         "y": 502.96875,
         "name": "Dazzle",
         "type": "Magazine",
-        "description": "On the 2nd floor.",
+        "description": "On the 3rd floor.",
         "screenshot": "screenshots/gta6-magazine-053.webp"
     },
     {
@@ -46320,16 +46300,6 @@
         "type": "Meteorite",
         "description": "In the little waterhole.",
         "screenshot": "screenshots/gta6-meteorite-038.webp"
-    },
-    {
-        "id": "vehicle-spawn-029",
-        "kind": "vehicle",
-        "x": 338.71875,
-        "y": 441.65625,
-        "name": "Grotti RSX",
-        "type": "Standout vehicle",
-        "description": "A Ferrari-style replica.",
-        "screenshot": "screenshots/gta6-vehicle-spawn-029.webp"
     },
     {
         "id": "yellow-loot-box-003",
@@ -61932,16 +61902,6 @@
         "screenshot": "screenshots/gta6-random-event-358.webp"
     },
     {
-        "id": "vehicle-request-019",
-        "kind": "vehicle",
-        "x": 356.375,
-        "y": 437.1875,
-        "name": "Mamba GT Shell (Wyman's request)",
-        "type": "Vehicle request",
-        "description": "Scan it with WAiNK for Wyman.",
-        "screenshot": "screenshots/gta6-vehicle-request-019.webp"
-    },
-    {
         "id": "vehicle-spawn-095",
         "kind": "vehicle",
         "x": 356.71875,
@@ -64402,16 +64362,6 @@
         "screenshot": "screenshots/gta6-helipad-050.webp"
     },
     {
-        "id": "cocaine-flamingo-020",
-        "kind": "flamingo",
-        "x": 391.8125,
-        "y": 469.78125,
-        "name": "Cocaine Flamingo (small island)",
-        "type": "Cocaine Flamingo",
-        "description": "On a small island.",
-        "screenshot": "screenshots/gta6-cocaine-flamingo-020.webp"
-    },
-    {
         "id": "vehicle-spawn-125",
         "kind": "vehicle",
         "x": 573.90625,
@@ -65468,7 +65418,7 @@
         "y": 469.78125,
         "name": "Cocaine Flamingo (swamp camp)",
         "type": "Cocaine Flamingo",
-        "description": "Next to a chair.",
+        "description": "On a small island, next to a chair.",
         "screenshot": "screenshots/gta6-cocaine-flamingo-022.webp"
     },
     {

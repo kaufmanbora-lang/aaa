@@ -132,5 +132,10 @@
   {"id":"weapon-spawn-096","reason":"Duplicate of unique-weapon-013 (Twin's Laird 350 below the tree stand), 0.23 map units away, reported in #285"},
   {"id":"treasure-062","reason":"Duplicate of treasure-009 (treasure on the seabed under the Burg sea base), 2.8 map units away, reported in #282"},
   {"id":"meteorite-311","reason":"Duplicate of meteorite-116 (on the kitchen table inside the underwater facility), 2.5 map units away, reported in #281"},
-  {"id":"gang-compound-002","reason":"Not in the game where shown and no source (Drumboyz), reported in #280"}
+  {"id":"gang-compound-002","reason":"Not in the game where shown and no source (Drumboyz), reported in #280"},
+  {"id":"cocaine-flamingo-020","reason":"Duplicate of cocaine-flamingo-022 (flamingo on the small island at the swamp camp), 0.16 map units away, reported in #316"},
+  {"id":"vehicle-spawn-029","reason":"Duplicate of standout-vehicle-290 (Grotti Status RSX), 0.53 map units away, reported in #317"},
+  {"id":"vehicle-request-019","reason":"Duplicate of wyman-car-007 ('64 Mamba GT part 1/4 in the farmhouse garage), 0.28 map units away, reported in #318"},
+  {"id":"card-liberty-city-wrath-008","reason":"Wrong place: Atonga Alaalatoa (Standard) is card-liberty-city-wrath-015 in the stands, reported in #319"},
+  {"id":"card-legends-of-ratface-011","reason":"Duplicate of card-legends-of-ratface-019 (Wokester, Purple), 0.25 map units away, reported in #320"}
 ]

@@ -19,7 +19,7 @@
    "No story-mode vehicle, weapon or item duplication glitch was found in written sources; only YouTube video titles claim one.",
    "No respawning-safe, cash-register or ATM exploit other than the Apollo Aggregates warehouse was found."
   ],
-  "last_checked": "2026-12-30",
+  "last_checked": "2026-12-31",
   "check_log": [
    {
     "date": "2026-11-25",
@@ -170,6 +170,11 @@
     "date": "2026-12-30",
     "searches": 7,
     "result": "No update after 01.003.001 (8 December). Nothing new on the god-mode trick, the stash-bag tricks or the tracker bypass - no fix reported. Three located finds from mid-December that earlier checks had missed, each described by several outlets, were added: loot cases in pickup trucks by the Port Gellhorn church that refill after driving away (16 December; working); a weapons warehouse in Bluegrass whose doors open after switching characters (15-19 December; working, place approximate - pinned to the community map's armoury-room pin); cocaine that respawns in the trunk of the swamp wreck at Cottonmouth Lake (reports conflict; unclear, place approximate - pinned to the community map's swamp-car pin). The build can now anchor a bug to a GTADB place or a community pin by id. Map data: GTADB tag 'flowers' added to the shop rules; the two aircraft pins on Mile Zero Air Station moved 150 m with the base's label (still approximate)."
+   },
+   {
+    "date": "2026-12-31",
+    "searches": 3,
+    "result": "No update after 01.003.001 (8 December). Church-truck loot trick in Port Gellhorn: the guide still describes it as unpatched, since it was found after the latest update. Nothing new on the Bluegrass weapons warehouse, the Cottonmouth Lake wreck, the god-mode trick, the stash-bag tricks or the tracker bypass - no fix reported. No new located bug or secret. Map data: the community map removed five duplicate or misplaced pins; the model-level lock facts for 'Grotti RSX' lost their only pin (a duplicate of the Status RSX pin, which carries its own scan data)."
    }
   ]
  },
